@@ -8,6 +8,11 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#12171b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23101c1b'/%3E%3Cpath d='M10 7h12M23 8.5v6M23 17.500v6M10 25h12M9 17.500v6M9 8.500v6' stroke='%233fe0c5' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>
+  // Заставка на телефоне: одна модель на весь экран. Не со ссылки на деталь и не при переходе внутри сайта.
+  if (matchMedia('(max-width: 820px), (max-height: 500px) and (pointer: coarse)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches
+    && !location.hash && !(document.referrer && document.referrer.startsWith(location.origin))) document.documentElement.classList.add('intro');
+</script>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="screen/language.css">
 </head>
@@ -24,6 +29,7 @@
   <svg id="ink" preserveAspectRatio="none" aria-hidden="true"></svg>
   <div id="tags" aria-hidden="true"></div>
   <div id="tip" hidden></div>
+  <button id="enter"><span>Коснитесь экрана</span></button>
 
   <div class="top">
     <div class="seg" id="modes" role="group" aria-label="Режим">

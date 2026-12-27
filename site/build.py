@@ -32,7 +32,6 @@ ASA = 1.07  # г/см3, обычное значение для ASA
 
 FILES = {'face': 'face-1.3', 'frame': 'frame-1.3', 'cover': 'cover'}
 KIT = 'jeep-vfd-print.zip'
-ORIGIN = 'https://www.thingiverse.com/thing:4189318'
 
 # Что писать у деталей. Факты из enclosure/README.md, меняются там — поправить и здесь.
 TEXT = {
@@ -315,7 +314,7 @@ def main():
         if base == 'screw': base += str(round(-p.box[0][2]))  # длина под головкой
         key_of[pd] = base
 
-    data = {'parts': {}, 'texts': part_texts(), 'origin': ORIGIN, 'kit': KIT}
+    data = {'parts': {}, 'texts': part_texts(), 'kit': KIT}
     frame_pd, frame_at = next((pd, o) for pd, o, _, _ in inst if key_of[pd] == 'frame')
     frame_holes = [add(h, frame_at) for h, _ in holes(parts[frame_pd])]
     same = lambda a, b: math.hypot(a[0] - b[0], a[1] - b[1]) < 0.05
@@ -402,10 +401,6 @@ def readme(data, lang):
                      f'  {size} მმ, {volume} სმ³, დაახლოებით {mass} გ სრული შევსებით')]
         if 'warn' in t: lines.append(tr('  ВНИМАНИЕ. ', '  WARNING. ', '  ყურადღება. ') + t['warn'])
         lines += [f'  {a}: {b}' for a, b in t['rows']] + ['']
-    lines += [tr('Внешний контур — по модели MJjeep', 'Outer profile based on a model by MJjeep',
-                 'გარე კონტურის საფუძველია MJjeep-ის მოდელი') + f', {ORIGIN}, CC BY-NC.',
-              tr('Автора указывать, детали не продавать.', 'Credit the author. Do not sell the parts.',
-                 'მიუთითეთ ავტორი. დეტალების გაყიდვა აკრძალულია.')]
     return '\r\n'.join(lines)
 
 

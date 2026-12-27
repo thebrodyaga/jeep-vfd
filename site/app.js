@@ -213,6 +213,7 @@ const boxOf = pts => [0, 1].map(s => [0, 1, 2].map(i => pts.reduce((m, p) => s ?
 
 /* ---------- камера ---------- */
 const FOV = 24 * Math.PI / 180;
+const root = document.documentElement.classList;       // intro — заставка на телефоне
 const cam = { yaw: .62, pitch: .34, at: [48, 60, -18], dist: 500, auto: true };
 let W = 1, H = 1, VP, camR, eye, projB;
 const axesOf = c => {
@@ -261,7 +262,9 @@ function fitted(c, t = S.t) {
   if (S.dims) for (let k = 0; k < 8; k++) pts.push([0, 1, 2].map(i => k >> i & 1 ? hi[i] + 9 : lo[i] - 9));
   let at = mix(lo, hi, .5), dist = 0;
   // Место под кнопки сверху и снизу и поля по бокам.
-  const top = $('.top').offsetHeight + 26, bottom = Math.max($('.bottom').offsetHeight, $('.bar').offsetHeight) + 28, side = 30;
+  const bare = root.contains('intro');
+  const top = bare ? 14 : $('.top').offsetHeight + 26, side = bare ? 12 : 30;
+  const bottom = bare ? 48 : Math.max($('.bottom').offsetHeight, $('.bar').offsetHeight) + 28;
   const ty = Math.tan(FOV / 2), kx = ty * W / H * Math.max(1 - 2 * side / W, .4), ky = ty * Math.max((H - top - bottom) / H, .4);
   for (let n = 0; n < 6; n++) {
     let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; dist = 0;
@@ -287,13 +290,15 @@ function stepDemo(t) {
   // Быстрее проходим вид спереди, плавно замедляемся у боковых ракурсов.
   const angle = demo.time * 2 * Math.PI / cycle;
   const phase = angle + .1 * Math.sin(2 * angle);
-  cam.yaw = 1.03 * Math.sin(phase);
+  // На вертикальной заставке мешает ширина: меньше разворот и раздвижка — крупнее модель.
+  const tall = root.contains('intro') && H > W;
+  cam.yaw = (tall ? .85 : 1.03) * Math.sin(phase);
   cam.pitch = .18 + .14 * Math.sin(2 * phase - .9) + .13 * Math.sin(phase);
 
   // По 2 с на осмотр раздвинутых деталей с каждой стороны.
   const fromSide = Math.abs(demo.time % (cycle / 2) - cycle / 4);
   const k = clamp((3200 - fromSide) / 2200, 0, 1);
-  S.t = .5 - .5 * Math.cos(Math.PI * k);
+  S.t = (tall ? .55 : 1) * (.5 - .5 * Math.cos(Math.PI * k));
   Object.assign(cam, fitted(cam));
   explodeUI();
 }
@@ -939,7 +944,7 @@ function panel() {
     ${S.hidden.size ? `<div class="acts"><button class="btn quiet" id="all">${tr('Показать все детали')}</button></div>` : ''}
     <h3>${tr('Управление')}</h3>
     <p class="muted">${tr('Нажмите на деталь или грань, чтобы увидеть размеры её рёбер. Тяните одним пальцем, чтобы вращать модель, двумя или правой кнопкой мыши — чтобы сдвинуть. Для масштаба сведите или разведите пальцы либо нажмите + или −. Двойное нажатие возвращает вид.')}</p>
-    <p class="muted">${tr('Модель от {0}, размеры в мм. Внешний контур — по {1}, CC BY-NC: детали нельзя продавать.', D.date.split('-').reverse().join('.'), `<a href="${D.origin}">${tr('модели MJjeep')}</a>`)} <a href="https://github.com/thebrodyaga/jeep-vfd">${tr('Проект на GitHub')}</a>.</p>`;
+    <p class="muted">${tr('Модель от {0}, размеры в мм.', D.date.split('-').reverse().join('.'))} <a href="https://github.com/thebrodyaga/jeep-vfd">${tr('Проект на GitHub')}</a>.</p>`;
   wire(el);
 }
 function wire(el) {
@@ -1061,8 +1066,28 @@ if (linked) S.sel = linked;
 if (hash.includes('bed')) { S.mode = 'bed'; S.sel = bedPart(); }
 if (hash.includes('compare')) { S.mode = 'compare'; S.sel = null; }
 Object.assign(cam, LOOK[S.mode]);
-if (gl && !calm && S.mode === 'asm' && !S.sel) {
-  demo = { time: 600, last: null };
+if (gl && !calm && S.mode === 'asm' && !S.sel) demo = { time: 600, last: null };
+if (!demo) root.remove('intro');
+if (root.contains('intro')) {
+  // Кнопки появляются только после отпускания: иначе то же касание нажмёт то, что оказалось под пальцем.
+  const enter = $('#enter');
+  let from = [0, 0];
+  const leave = () => {
+    if (!root.contains('intro')) return;
+    const a = stage.getBoundingClientRect();
+    demo = null;
+    root.replace('intro', 'entered');
+    const b = stage.getBoundingClientRect(), { r, u } = axesOf(cam), k = 2 * Math.tan(FOV / 2) * cam.dist / a.height;
+    // Модель остаётся на том же месте экрана и оттуда плавно встаёт между кнопками.
+    cam.at = add(cam.at, add(mul(r, (b.left + b.width / 2 - a.left - a.width / 2) * k), mul(u, (a.top + a.height / 2 - b.top - b.height / 2) * k)));
+    cam.dist *= b.height / a.height;
+    resize();
+    fly({}, 700);
+  };
+  enter.onpointerdown = e => { from = [e.clientX, e.clientY]; };
+  enter.onpointerup = e => { if (Math.hypot(e.clientX - from[0], e.clientY - from[1]) > 20) leave(); };
+  enter.onclick = leave;
+} else if (demo) {
   // Остановить до обработчика действия, оставив камеру и раздвижку на текущем кадре.
   const events = new AbortController();
   const stop = () => { demo = null; events.abort(); };
@@ -1070,13 +1095,16 @@ if (gl && !calm && S.mode === 'asm' && !S.sel) {
     window.addEventListener(type, stop, { capture: true, passive: true, signal: events.signal });
   }
 }
+function resize() {
+  W = stage.clientWidth; H = stage.clientHeight;
+  $('#ink').setAttribute('viewBox', `0 0 ${W} ${H}`);
+  dirty();
+}
 new ResizeObserver(() => {
   const w = stage.clientWidth, h = stage.clientHeight, first = W === 1;
   if (!w || !h || (w === W && h === H)) return;
-  W = w; H = h;
-  $('#ink').setAttribute('viewBox', `0 0 ${W} ${H}`);
+  resize();
   if (first || cam.auto) Object.assign(cam, fitted(cam));
-  dirty();
 }).observe(stage);
 sync();
 })();

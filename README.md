@@ -37,5 +37,3 @@
 - [design/screen/](design/screen/) — демо экрана
 - [docs/](docs/) — [часы](docs/clock.md), [экран](docs/display.md), [детали](docs/parts.md), [место в машине](docs/panel.md), [контроллеры и прошивка](docs/architecture.md)
 - [site/](site/) — сайт, собирается командой `python3 site/build.py`
-
-Контур корпуса — по [модели MJjeep](https://www.thingiverse.com/thing:4189318), CC BY-NC: детали корпуса продавать нельзя.

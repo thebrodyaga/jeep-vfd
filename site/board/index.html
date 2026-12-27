@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jeep VFD: плата и схема</title>
+<meta name="description" content="Печатная плата и схема часов и экрана для 1988 Jeep Wagoneer XJ: слои, детали, соединения и файлы для завода.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#12171b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23101c1b'/%3E%3Cpath d='M10 7h12M23 8.5v6M23 17.500v6M10 25h12M9 17.500v6M9 8.500v6' stroke='%233fe0c5' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../screen/language.css">
+<link rel="stylesheet" href="board.css">
+</head>
+<body>
+<header>
+  <h1>Jeep VFD <span>плата и схема</span></h1>
+  <a class="btn" data-local href="../index.html">Корпус</a>
+  <a class="btn" data-local href="../screen/index.html">Экран</a>
+  <a href="https://github.com/thebrodyaga/jeep-vfd">GitHub</a>
+</header>
+
+<main id="stage">
+  <div id="pcb" class="sheet" tabindex="0" role="application" aria-label="Плата. Стрелки двигают, плюс и минус меняют масштаб."></div>
+  <div id="sch" class="sheet" tabindex="0" role="application" aria-label="Схема. Стрелки двигают, плюс и минус меняют масштаб." hidden></div>
+  <div id="tip" hidden></div>
+
+  <div class="top">
+    <div class="seg" id="modes" role="group" aria-label="Что показать">
+      <button data-mode="board">Плата</button><button data-mode="schematic">Схема</button>
+    </div>
+    <div class="views" id="zoom" role="group" aria-label="Масштаб">
+      <button data-z="out" aria-label="Уменьшить">−</button><button data-z="in" aria-label="Увеличить">+</button><button data-z="fit">Целиком</button>
+    </div>
+  </div>
+
+  <div class="bottom" id="boardbar">
+    <div class="card legend" id="legend" hidden></div>
+    <div class="card row bar">
+      <div class="seg" id="sides" role="group" aria-label="Сторона платы">
+        <button data-side="F">Сзади</button><button data-side="B">Спереди</button>
+      </div>
+      <div class="seg" id="layers" role="group" aria-label="Слой платы">
+        <button data-layer="">Снаружи</button><button data-layer="F">1 <span>дорожки</span></button><button data-layer="In1">2 <span>минус</span></button><button data-layer="In2">3 <span>питание</span></button><button data-layer="B">4 <span>дорожки</span></button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<aside id="panel"></aside>
+<noscript>Для просмотра платы нужен JavaScript.</noscript>
+<script src="../screen/language.js"></script>
+<script src="locale.js"></script>
+<script src="data.js"></script>
+<script src="board.js"></script>
+</body>
+</html>

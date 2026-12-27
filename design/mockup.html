@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeep VFD — макет экрана</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #16130f; color: #d8d2c6; font: 14px/1.45 -apple-system, Helvetica, Arial, sans-serif; }
+  main { max-width: 1120px; margin: 0 auto; padding: 20px; }
+  h1 { font-size: 20px; margin: 0 0 4px; font-weight: 600; color: #efe8dc; }
+  .sub { color: #9a9286; margin: 0 0 16px; }
+  .controls { display: flex; flex-direction: column; gap: 10px; background: #211c16; border: 1px solid #3a3228; border-radius: 10px; padding: 12px 14px; margin-bottom: 20px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+  .row b { font-weight: 600; color: #bfb6a8; min-width: 64px; }
+  label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
+  select, button { font: inherit; background: #2d261e; color: #e8e0d2; border: 1px solid #4a4034; border-radius: 6px; padding: 4px 8px; }
+  button { cursor: pointer; }
+  button:hover { background: #3a3127; }
+  input[type=range] { width: 150px; }
+  .val { font-variant-numeric: tabular-nums; color: #efe8dc; min-width: 52px; display: inline-block; }
+  .screens { display: flex; flex-wrap: wrap; gap: 32px; justify-content: center; align-items: flex-start; }
+  figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  /* рамка условно «под дерево»: цвет рамки на машине не подтверждён */
+  .bezel { padding: 18px; border-radius: 12px;
+    background:
+      linear-gradient(180deg, rgba(255,255,255,.08), rgba(0,0,0,.25)),
+      repeating-linear-gradient(93deg, #5b3b23 0 3px, #4a2e1a 3px 8px, #654329 8px 10px, #4f321d 10px 16px, #573822 16px 19px);
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,.6), 0 8px 24px rgba(0,0,0,.55); }
+  .glass { padding: 5px; background: #030303; border-radius: 4px; box-shadow: inset 0 0 10px #000, 0 0 0 1px #000; }
+  canvas { display: block; image-rendering: pixelated; image-rendering: crisp-edges; }
+  figcaption { text-align: center; max-width: 320px; color: #bfb6a8; }
+  figcaption b { color: #efe8dc; display: block; }
+  .notes { margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px 32px; color: #bfb6a8; }
+  .notes h2 { font-size: 15px; color: #efe8dc; margin: 0 0 6px; font-weight: 600; }
+  .notes ul { margin: 0; padding-left: 18px; }
+  .notes li { margin: 2px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Jeep VFD — макет экрана в проёме часов</h1>
+  <p class="sub">Рисуется попиксельно, как будет рисовать прошивка: без сглаживания, в родном разрешении экрана, затем увеличено. Экран — Newhaven 4″ через окно лица 60 × 68 мм. Окна и данные ещё не решены.</p>
+
+  <div class="controls">
+    <div class="row">
+      <b>Экран</b>
+      <select id="size"></select>
+      <select id="zoom">
+        <option value="nat">натуральный размер (примерно)</option>
+        <option value="1" selected>×1</option>
+        <option value="2">×2</option>
+        <option value="3">×3</option>
+      </select>
+      <b>Цвет</b>
+      <select id="pal"></select>
+    </div>
+    <div class="row">
+      <b>Справа</b>
+      <label><input type="checkbox" id="o-ghosts" checked> призраки</label>
+      <label><input type="checkbox" id="o-glow" checked> ореол</label>
+      <label><input type="checkbox" id="o-dots" checked> точки с зазором</label>
+      <label><input type="checkbox" id="o-mesh" checked> решётка</label>
+      <label><input type="checkbox" id="o-slant" checked> наклон</label>
+      <label><input type="checkbox" id="o-jitter" checked> неравномерность</label>
+    </div>
+    <div class="row">
+      <b>Машина</b>
+      <button id="ign">⟳ Зажигание</button>
+      <label><input type="checkbox" id="night"> ночь (фары включены)</label>
+      <label><input type="checkbox" id="manual"> значения вручную</label>
+      <span>ОЖ <input type="range" id="cool" min="20" max="125" step="1" value="92"> <span class="val" id="coolv"></span></span>
+      <span>АКБ <input type="range" id="volt" min="9" max="16" step="0.1" value="14.1"> <span class="val" id="voltv"></span></span>
+    </div>
+  </div>
+
+  <div class="screens">
+    <figure>
+      <div class="bezel"><div class="glass"><canvas id="cv-base"></canvas></div></div>
+      <figcaption><b>База Phosphor</b>призраки, ореол в 1 пиксель, точечный шрифт с зазором</figcaption>
+    </figure>
+    <figure>
+      <div class="bezel"><div class="glass"><canvas id="cv-plus"></canvas></div></div>
+      <figcaption><b>С добавками</b><span id="cap-plus"></span></figcaption>
+    </figure>
+  </div>
+
+  <div class="notes">
+    <section>
+      <h2>Приёмы</h2>
+      <ul>
+        <li><b>Призраки</b> — погашенные сегменты и точки видны тусклым цветом, как на настоящей лампе.</li>
+        <li><b>Ореол</b> — один пиксель тусклого цвета вокруг горящего, без размытия.</li>
+        <li><b>Точки с зазором</b> — текст из отдельных квадратиков, а не сплошных линий.</li>
+        <li><b>Решётка</b> — мелкая диагональная сетка поверх цифр и шкал, как управляющая сетка лампы. На мелком тексте её нет, чтобы не было муара.</li>
+        <li><b>Наклон</b> — цифры и шкалы наклонены на ~6°, как в магнитолах и приборах 80-х.</li>
+        <li><b>Неравномерность</b> — каждый сегмент чуть разной яркости. Без мерцания.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Что на экране</h2>
+      <ul>
+        <li>Дни недели, подписи шкал, <b>ECU · REC · LIGHTS</b> — «напечатаны» на стекле: погашенная надпись видна своей формой.</li>
+        <li>Дата — матрица точек: видны все 35 точек каждого знакоместа.</li>
+        <li>Красная зона шкал — «под красным фильтром»: видна и погашенной.</li>
+        <li>ECU — есть связь с блоком, REC — идёт запись логгера, LIGHTS — фары включены (экран притушен). Примеры, ничего не решено.</li>
+        <li>Двоеточие не мигает: на ходу ничего не мигает и не анимируется.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Зажигание</h2>
+      <ul>
+        <li>Накал: тусклая сетка-призрак.</li>
+        <li>Тест: горят все сегменты, как у приборов 80-х.</li>
+        <li>Шкалы опускаются к значениям.</li>
+        <li>Стартер: напряжение в красной зоне, затем мотор завёлся — норма. Температура прогревается (ускорено).</li>
+        <li>Данные условные. В машине они могут идти из логгера jeep-renix — не решено.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<script>
+'use strict';
+
+// ---------- шрифт 5×7, нарисован для проекта ----------
+const FONT_SRC = {
+  ' ': ['.....', '.....', '.....', '.....', '.....', '.....', '.....'],
+  'A': ['.###.', '#...#', '#...#', '#####', '#...#', '#...#', '#...#'],
+  'B': ['####.', '#...#', '#...#', '####.', '#...#', '#...#', '####.'],
+  'C': ['.###.', '#...#', '#....', '#....', '#....', '#...#', '.###.'],
+  'D': ['####.', '#...#', '#...#', '#...#', '#...#', '#...#', '####.'],
+  'E': ['#####', '#....', '#....', '####.', '#....', '#....', '#####'],
+  'F': ['#####', '#....', '#....', '####.', '#....', '#....', '#....'],
+  'G': ['.###.', '#...#', '#....', '#.###', '#...#', '#...#', '.####'],
+  'H': ['#...#', '#...#', '#...#', '#####', '#...#', '#...#', '#...#'],
+  'I': ['.###.', '..#..', '..#..', '..#..', '..#..', '..#..', '.###.'],
+  'J': ['..###', '...#.', '...#.', '...#.', '...#.', '#..#.', '.##..'],
+  'K': ['#...#', '#..#.', '#.#..', '##...', '#.#..', '#..#.', '#...#'],
+  'L': ['#....', '#....', '#....', '#....', '#....', '#....', '#####'],
+  'M': ['#...#', '##.##', '#.#.#', '#.#.#', '#...#', '#...#', '#...#'],
+  'N': ['#...#', '#...#', '##..#', '#.#.#', '#..##', '#...#', '#...#'],
+  'O': ['.###.', '#...#', '#...#', '#...#', '#...#', '#...#', '.###.'],
+  'P': ['####.', '#...#', '#...#', '####.', '#....', '#....', '#....'],
+  'Q': ['.###.', '#...#', '#...#', '#...#', '#.#.#', '#..#.', '.##.#'],
+  'R': ['####.', '#...#', '#...#', '####.', '#.#..', '#..#.', '#...#'],
+  'S': ['.####', '#....', '#....', '.###.', '....#', '....#', '####.'],
+  'T': ['#####', '..#..', '..#..', '..#..', '..#..', '..#..', '..#..'],
+  'U': ['#...#', '#...#', '#...#', '#...#', '#...#', '#...#', '.###.'],
+  'V': ['#...#', '#...#', '#...#', '#...#', '#...#', '.#.#.', '..#..'],
+  'W': ['#...#', '#...#', '#...#', '#.#.#', '#.#.#', '#.#.#', '.#.#.'],
+  'X': ['#...#', '#...#', '.#.#.', '..#..', '.#.#.', '#...#', '#...#'],
+  'Y': ['#...#', '#...#', '.#.#.', '..#..', '..#..', '..#..', '..#..'],
+  'Z': ['#####', '....#', '...#.', '..#..', '.#...', '#....', '#####'],
+  '0': ['.###.', '#...#', '#..##', '#.#.#', '##..#', '#...#', '.###.'],
+  '1': ['..#..', '.##..', '..#..', '..#..', '..#..', '..#..', '.###.'],
+  '2': ['.###.', '#...#', '....#', '...#.', '..#..', '.#...', '#####'],
+  '3': ['####.', '....#', '....#', '.###.', '....#', '....#', '####.'],
+  '4': ['...#.', '..##.', '.#.#.', '#..#.', '#####', '...#.', '...#.'],
+  '5': ['#####', '#....', '####.', '....#', '....#', '#...#', '.###.'],
+  '6': ['.###.', '#....', '#....', '####.', '#...#', '#...#', '.###.'],
+  '7': ['#####', '....#', '...#.', '..#..', '.#...', '.#...', '.#...'],
+  '8': ['.###.', '#...#', '#...#', '.###.', '#...#', '#...#', '.###.'],
+  '9': ['.###.', '#...#', '#...#', '.####', '....#', '....#', '.###.'],
+  '.': ['.....', '.....', '.....', '.....', '.....', '.##..', '.##..'],
+  ':': ['.....', '.##..', '.##..', '.....', '.##..', '.##..', '.....'],
+  '-': ['.....', '.....', '.....', '#####', '.....', '.....', '.....'],
+  '/': ['....#', '...#.', '...#.', '..#..', '.#...', '.#...', '#....'],
+  '°': ['.##..', '#..#.', '#..#.', '.##..', '.....', '.....', '.....'],
+  '?': ['.###.', '#...#', '....#', '...#.', '..#..', '.....', '..#..'],
+};
+const FONT = {};
+for (const [ch, rows] of Object.entries(FONT_SRC)) {
+  FONT[ch] = rows.map(r => [...r].reduce((v, c) => (v << 1) | (c === '#' ? 1 : 0), 0));
+}
+
+// ---------- роли палитры (как у Phosphor, плюс призрак красной зоны) ----------
+const BG = 0, GHOST = 1, GHOT = 2, HALO = 3, HOTH = 4, DIM = 5, LIT = 6, HOT = 7;
+const ROLE_KEY = ['bg', 'ghost', 'ghot', 'halo', 'hoth', 'dim', 'lit', 'hot'];
+
+const PALETTES = {
+  zno:   { name: 'сине-зелёный (лампа)',      bg: '#010806', ghost: '#0b2620', ghot: '#2b0d07', halo: '#00523c', hoth: '#5a1606', dim: '#2fae8a', lit: '#62ffcf', hot: '#ff5b3a' },
+  phos:  { name: 'бирюза + маджента (Phosphor)', bg: '#000808', ghost: '#082021', ghot: '#27091b', halo: '#004942', hoth: '#6b1042', dim: '#42968c', lit: '#73f7e6', hot: '#ff41b5' },
+  amber: { name: 'янтарь (фильтр)',           bg: '#070400', ghost: '#231708', ghot: '#2c0b04', halo: '#5c3000', hoth: '#5e1405', dim: '#b9802e', lit: '#ffbe55', hot: '#ff4b26' },
+  white: { name: 'белый (розовый фильтр)',    bg: '#040507', ghost: '#151a21', ghot: '#2c0d14', halo: '#3c4757', hoth: '#5a1426', dim: '#8d9db2', lit: '#eaf4ff', hot: '#ff5f86' },
+};
+const hexRgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+
+const SCREENS = {
+  // окно лица 60 × 68 мм на Newhaven 4″ (480 × 480, 71.86 × 70.18 мм): видно 400 × 464 точек
+  'nhd': { W: 400, H: 464, diag: 3.57, name: 'Newhaven 4″, окно 60 × 68 мм' },
+};
+
+const SLANT = 0.105; // ~6°
+
+// ---------- кадр: роль, яркость и признак «под решёткой» на каждый пиксель ----------
+class Frame {
+  constructor(W, H) {
+    this.W = W; this.H = H;
+    this.role = new Uint8Array(W * H);
+    this.k = new Float32Array(W * H);
+    this.mesh = new Uint8Array(W * H);
+  }
+  clear() { this.role.fill(BG); this.k.fill(1); this.mesh.fill(0); this.sid = 0; }
+  // яркость очередной фигуры: с неравномерностью — своя у каждого сегмента
+  nextK(o) { this.sid++; return o.jitter ? 0.8 + 0.2 * hash(this.sid) : 1; }
+  put(x, y, r, k, m) {
+    if (x < 0 || y < 0 || x >= this.W || y >= this.H) return;
+    const i = y * this.W + x;
+    if (r >= this.role[i]) { this.role[i] = r; this.k[i] = k; this.mesh[i] = m; }
+  }
+  rect(x, y, w, h, r, k = 1, m = 0) {
+    for (let yy = y; yy < y + h; yy++) for (let xx = x; xx < x + w; xx++) this.put(xx, yy, r, k, m);
+  }
+  // заливка многоугольника по центрам пикселей, без сглаживания
+  poly(pts, r, k = 1, m = 0) {
+    let minY = Infinity, maxY = -Infinity;
+    for (const p of pts) { minY = Math.min(minY, p[1]); maxY = Math.max(maxY, p[1]); }
+    const y0 = Math.max(0, Math.ceil(minY - 0.5)), y1 = Math.min(this.H - 1, Math.floor(maxY - 0.5));
+    const xs = [];
+    for (let y = y0; y <= y1; y++) {
+      const sy = y + 0.5;
+      xs.length = 0;
+      for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+        const [xi, yi] = pts[i], [xj, yj] = pts[j];
+        if ((yi <= sy) !== (yj <= sy)) xs.push(xi + (sy - yi) * (xj - xi) / (yj - yi));
+      }
+      xs.sort((a, b) => a - b);
+      for (let q = 0; q + 1 < xs.length; q += 2) {
+        const xa = Math.max(0, Math.ceil(xs[q] - 0.5)), xb = Math.min(this.W - 1, Math.floor(xs[q + 1] - 0.5));
+        for (let x = xa; x <= xb; x++) this.put(x, y, r, k, m);
+      }
+    }
+  }
+}
+
+function hash(n) {
+  let x = Math.imul(n ^ 0x9e3779b9, 0x85ebca6b);
+  x ^= x >>> 13; x = Math.imul(x, 0xc2b2ae35); x ^= x >>> 16;
+  return (x >>> 0) / 4294967296;
+}
+
+// сдвиг верха вправо: наклон относительно нижнего края фигуры
+const shear = (pts, bottom, sl) => sl ? pts.map(([x, y]) => [x + (bottom - y) * sl, y]) : pts;
+
+// ---------- 7 сегментов со скошенными концами ----------
+const SEGMASK = { '0': 0x3f, '1': 0x06, '2': 0x5b, '3': 0x4f, '4': 0x66, '5': 0x6d, '6': 0x7d, '7': 0x07, '8': 0x7f, '9': 0x6f, '-': 0x40, ' ': 0 };
+
+function segPolys(x, y, w, h, t) {
+  const ht = t / 2, g = Math.max(1, Math.round(t / 5));
+  const xl = ht, xr = w - ht, yt = ht, ym = h / 2, yb = h - ht;
+  const Hs = (x0, x1, yc) => [[x0, yc], [x0 + ht, yc - ht], [x1 - ht, yc - ht], [x1, yc], [x1 - ht, yc + ht], [x0 + ht, yc + ht]];
+  const Vs = (xc, y0, y1) => [[xc, y0], [xc + ht, y0 + ht], [xc + ht, y1 - ht], [xc, y1], [xc - ht, y1 - ht], [xc - ht, y0 + ht]];
+  return [
+    Hs(xl + g, xr - g, yt), Vs(xr, yt + g, ym - g), Vs(xr, ym + g, yb - g), Hs(xl + g, xr - g, yb),
+    Vs(xl, ym + g, yb - g), Vs(xl, yt + g, ym - g), Hs(xl + g, xr - g, ym),
+  ].map(s => s.map(([px, py]) => [x + px, y + py]));
+}
+
+function segWidth(s, w, t, gap) {
+  let n = 0;
+  for (const ch of s) n += (ch === ':' || ch === '.' ? t : w) + gap;
+  return n - gap;
+}
+
+// s: цифры, ' ', '-', ':' и '.' после цифры. role — цвет горящих.
+function segText(f, s, x, y, w, h, t, gap, role, o, allOn = false) {
+  const sl = o.slant ? SLANT : 0, bottom = y + h;
+  let cx = x;
+  for (const ch of s) {
+    if (ch === ':' || ch === '.') {
+      const sq = yy => [[cx, yy], [cx + t, yy], [cx + t, yy + t], [cx, yy + t]];
+      const spots = ch === ':' ? [Math.round(y + h * 0.3 - t / 2), Math.round(y + h * 0.7 - t / 2)] : [y + h - t];
+      const k = f.nextK(o);
+      for (const yy of spots) f.poly(shear(sq(yy), bottom, sl), role, k, 1);
+      cx += t + gap;
+      continue;
+    }
+    const mask = allOn ? 0x7f : (SEGMASK[ch] ?? 0);
+    segPolys(cx, y, w, h, t).forEach((p, i) => {
+      const k = f.nextK(o);
+      if (mask & (1 << i)) f.poly(shear(p, bottom, sl), role, k, 1);
+      else if (o.ghosts) f.poly(shear(p, bottom, sl), GHOST, k, 1);
+    });
+    cx += w + gap;
+  }
+  return cx - gap;
+}
+
+// ---------- точечный текст 5×7 ----------
+const textWidth = (s, p) => s.length ? ([...s].length * 6 - 1) * p : 0;
+
+// mode: 'matrix' — динамический текст, видны все точки знакоместа;
+//       'print'  — надпись на стекле, погашенная видна своей формой.
+function dotText(f, s, x, y, p, role, o, mode = 'print', allOn = false) {
+  const d = o.dots ? Math.max(1, p - 1) : p;
+  for (const ch of s) {
+    const rows = FONT[ch] || FONT['?'];
+    const k = f.nextK(o);
+    for (let r = 0; r < 7; r++) for (let c = 0; c < 5; c++) {
+      const on = allOn || (rows[r] & (16 >> c));
+      const px = x + c * p, py = y + r * p;
+      if (on && role !== GHOST) f.rect(px, py, d, d, role, k, 0);
+      if (o.ghosts && (mode === 'matrix' || on)) f.rect(px, py, d, d, GHOST, k, 0);
+    }
+    x += 6 * p;
+  }
+}
+
+// ряд надписей-ламп, разнесённых по ширине
+function lampRow(f, words, x, y, width, p, isOn, o, allOn) {
+  const widths = words.map(w => textWidth(w, p));
+  const space = words.length > 1 ? (width - widths.reduce((a, b) => a + b, 0)) / (words.length - 1) : 0;
+  let cx = x;
+  words.forEach((w, i) => {
+    const on = allOn || isOn(i);
+    dotText(f, w, Math.round(cx), y, p, on ? LIT : GHOST, o, 'print');
+    cx += widths[i] + space;
+  });
+}
+
+// сегментная шкала: hot — номера сегментов красной зоны (видны красными и погашенными),
+// warn — значение в опасной зоне: тогда вся горящая часть красная
+function bar(f, x, y, w, h, n, frac, hot, warn, o, allOn) {
+  const sl = o.slant ? SLANT : 0, gap = f.W >= 300 ? 3 : 2, sw = (w - (n - 1) * gap) / n;
+  const lit = allOn ? n : Math.round(Math.max(0, Math.min(1, frac)) * n);
+  x -= Math.round(h * sl / 2);
+  for (let i = 0; i < n; i++) {
+    const xa = Math.round(x + i * (sw + gap)), xb = Math.round(x + i * (sw + gap) + sw);
+    const zone = hot(i), on = i < lit;
+    const role = on ? ((allOn ? zone : warn) ? HOT : LIT) : (zone ? GHOT : GHOST);
+    const k = f.nextK(o);
+    if (!on && !o.ghosts) continue;
+    f.poly(shear([[xa, y], [xb, y], [xb, y + h], [xa, y + h]], y + h, sl), role, k, 1);
+  }
+}
+
+// ---------- раскладка под размер экрана ----------
+function makeLayout(W, H) {
+  const u = W >= 300 ? 1.5 : 1;   // крупнее на широких экранах
+  const m = Math.max(6, Math.round(W * 0.05)), p = W >= 300 ? 3 : 2, tH = 7 * p;
+  const innerW = W - 2 * m, narrow = innerW < 200;
+  const gap = Math.max(3, Math.round(innerW * 0.028));
+  let dw = Math.floor(innerW / 4.4), t = 0, dh = 0;
+  const fit = () => { t = Math.max(3, Math.round(dw * 0.19)); dh = Math.round(dw * 1.8); return segWidth('88:88', dw, t, gap) + dh * SLANT <= innerW; };
+  while (!fit()) dw--;
+  const vh = Math.round(30 * u), vw = Math.round(17 * u), vt = Math.round(4 * u), vgap = Math.round(4 * u), bh = Math.round(13 * u);
+  const gaugeH = vh + 7 + bh;
+  const fixed = 2 * m + 3 * tH + 2 * gaugeH;
+  while (H - fixed - dh < 30 && dw > 10) { dw--; fit(); }
+  const s = (H - fixed - dh) / 5;
+  let y = m;
+  const yDays = Math.round(y); y += tH + s;
+  const yClock = Math.round(y); y += dh + s * 0.65;
+  const yDate = Math.round(y); y += tH + s * 1.35;
+  const yG1 = Math.round(y); y += gaugeH + s;
+  const yG2 = Math.round(y); y += gaugeH + s;
+  const yAnn = Math.round(y);
+  const clockW = segWidth('88:88', dw, t, gap);
+  return { W, H, m, p, tH, innerW, narrow, gap, dw, dh, t, vh, vw, vt, vgap, bh,
+           yDays, yClock, yDate, yG1, yG2, yAnn, clockX: Math.round(m + (innerW - clockW) / 2) };
+}
+
+const DOW = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'];
+const MON = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+
+function gauge(f, L, y, label, value, unit, frac, n, hot, warn, o, T) {
+  const { m, innerW, p, tH, vh, vw, vt, vgap, bh } = L;
+  const sl = o.slant ? SLANT : 0;
+  dotText(f, label, m, y + vh - tH, p, DIM, o, 'print');
+  const uw = textWidth(unit, p);
+  dotText(f, unit, m + innerW - uw, y + vh - tH, p, DIM, o, 'print');
+  const valW = segWidth(value, vw, vt, vgap);
+  segText(f, value, m + innerW - uw - 4 - valW - Math.round(vh * sl / 2), y, vw, vh, vt, vgap, warn && !T ? HOT : LIT, o, T);
+  bar(f, m, y + vh + 7, innerW, bh, n, frac, hot, warn, o, T);
+}
+
+function drawScreen(f, L, st, o) {
+  f.clear();
+  const T = st.test;
+  // дни недели всегда мелким шрифтом; двухбуквенные, если помещаются с зазором
+  const days2 = ['MO', 'TU', 'WE', 'TH', 'FR', 'SA', 'SU'], days1 = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
+  const fits = 7 * textWidth('MO', 2) + 6 * 10 <= L.innerW;
+  lampRow(f, fits ? days2 : days1, L.m, L.yDays, L.innerW, 2, i => i === st.wd, o, T);
+
+  const sl = o.slant ? SLANT : 0;
+  segText(f, T ? '88:88' : st.hhmm, L.clockX - Math.round(L.dh * sl / 2), L.yClock, L.dw, L.dh, L.t, L.gap, LIT, o, T);
+
+  const dw = textWidth(st.date, L.p);
+  dotText(f, st.date, Math.round(L.m + (L.innerW - dw) / 2), L.yDate, L.p, LIT, o, 'matrix', T);
+
+  const coolTxt = String(Math.round(st.cool)).padStart(3, ' ');
+  const voltTxt = st.volts.toFixed(1).padStart(4, ' ');
+  gauge(f, L, L.yG1, L.narrow ? 'TEMP' : 'COOLANT', T ? '888' : coolTxt, '°C',
+        st.coolFrac, 16, i => i >= 14, st.cool >= 110, o, T);
+  gauge(f, L, L.yG2, L.narrow ? 'VOLT' : 'VOLTS', T ? '88.8' : voltTxt, 'V',
+        st.voltFrac, 12, i => i < 3 || i >= 11, st.volts < 11.5 || st.volts > 15.5, o, T);
+
+  lampRow(f, ['ECU', 'REC', L.narrow ? 'DIM' : 'LIGHTS'], L.m, L.yAnn, L.innerW, L.p, i => [st.ecu, st.rec, st.lights][i], o, T);
+}
+
+// ---------- сборка цвета: ореол, решётка, притушка ----------
+function compose(f, img, pal, o, lv) {
+  const { W, H, role, k, mesh } = f;
+  if (o.glow) {
+    const src = role.slice();
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      const i = y * W + x, r = src[i];
+      if (r !== LIT && r !== HOT) continue;
+      for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+        const nx = x + dx, ny = y + dy;
+        if (nx < 0 || ny < 0 || nx >= W || ny >= H) continue;
+        const n = ny * W + nx;
+        if (role[n] <= GHOT) { role[n] = r === HOT ? HOTH : HALO; k[n] = k[i]; mesh[n] = 0; }
+      }
+    }
+  }
+  const P = ROLE_KEY.map(key => hexRgb(pal[key]));
+  const bg = P[BG];
+  const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+  const ghostFrom = mix(bg, P[GHOST], o.ghosts ? lv.ghost : 0);
+  const d = img.data;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const i = y * W + x, r = role[i];
+    let c;
+    if (r === BG) c = bg;
+    else if (r === GHOST || r === GHOT) c = mix(bg, P[r], k[i] * lv.ghost);
+    else if (r === HALO || r === HOTH) c = mix(bg, P[r], k[i] * lv.lit);
+    else c = mix(ghostFrom, P[r], k[i] * lv.lit);   // горящее разгорается из своего призрака
+    if (o.mesh && mesh[i] && (((x + y) & 3) === 0 || ((x - y) & 3) === 0)) c = mix(bg, c, 0.72);
+    if (lv.night < 1 && r !== BG) c = mix(bg, c, lv.night);
+    const j = i * 4;
+    d[j] = c[0]; d[j + 1] = c[1]; d[j + 2] = c[2]; d[j + 3] = 255;
+  }
+}
+
+// ---------- состояние машины (условные данные) ----------
+let ignAt = performance.now();
+const $ = id => document.getElementById(id);
+
+function simState(now) {
+  const ti = (now - ignAt) / 1000;
+  const lv = { ghost: 1, lit: 1, night: $('night').checked ? 0.38 : 1 };
+  let test = false, sweep = 0;
+  if (ti < 0.35) { lv.ghost = 0; lv.lit = 0; }                       // темно
+  else if (ti < 1.0) { lv.ghost = (ti - 0.35) / 0.65; lv.lit = 0; }  // накал
+  else if (ti < 1.15) { test = true; lv.lit = (ti - 1.0) / 0.15; }   // вспышка теста
+  else if (ti < 1.9) { test = true; }                                // тест всех сегментов
+  else if (ti < 2.6) { sweep = 1 - (ti - 1.9) / 0.7; }               // шкалы опускаются
+
+  const manual = $('manual').checked;
+  const cool = manual ? +$('cool').value : 90 - 52 * Math.exp(-Math.max(0, ti - 1.9) / 25);
+  const volts = manual ? +$('volt').value : (ti < 4.6 ? 11.2 + 0.12 * Math.sin(ti * 11) : 14.1 + 0.05 * Math.sin(ti * 0.9));
+  const toBar = fr => fr + (1 - fr) * sweep;
+
+  const d = new Date();
+  const wd = (d.getDay() + 6) % 7;
+  return {
+    lv, test,
+    wd,
+    hhmm: String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'),
+    date: `${DOW[wd]} ${String(d.getDate()).padStart(2, '0')} ${MON[d.getMonth()]}`,
+    cool, volts,
+    coolFrac: toBar((cool - 40) / 80),
+    voltFrac: toBar((volts - 10) / 6),
+    ecu: ti > 1.9, rec: ti > 3.2, lights: $('night').checked,
+  };
+}
+
+// ---------- страница ----------
+const BASE = { ghosts: true, glow: true, dots: true, mesh: false, slant: false, jitter: false };
+const OPTS = ['ghosts', 'glow', 'dots', 'mesh', 'slant', 'jitter'];
+const OPT_NAMES = { ghosts: 'призраки', glow: 'ореол', dots: 'точки', mesh: 'решётка', slant: 'наклон', jitter: 'неравномерность' };
+
+for (const [key, s] of Object.entries(SCREENS)) $('size').add(new Option(s.name, key));
+for (const [key, p] of Object.entries(PALETTES)) $('pal').add(new Option(p.name, key));
+
+let views = [];
+function setup() {
+  const s = SCREENS[$('size').value];
+  const L = makeLayout(s.W, s.H);
+  views = ['cv-base', 'cv-plus'].map(id => {
+    const cv = $(id);
+    cv.width = s.W; cv.height = s.H;
+    const z = $('zoom').value;
+    if (z === 'nat') {
+      const dpx = Math.hypot(s.W, s.H);
+      cv.style.width = (s.diag * 25.4 * s.W / dpx).toFixed(1) + 'mm';
+      cv.style.height = (s.diag * 25.4 * s.H / dpx).toFixed(1) + 'mm';
+    } else {
+      cv.style.width = s.W * z + 'px';
+      cv.style.height = s.H * z + 'px';
+    }
+    const ctx = cv.getContext('2d');
+    return { ctx, img: ctx.createImageData(s.W, s.H), f: new Frame(s.W, s.H), L, id };
+  });
+}
+
+function plusOpts() {
+  const o = {};
+  for (const k of OPTS) o[k] = $('o-' + k).checked;
+  return o;
+}
+
+function render() {
+  const st = simState(performance.now());
+  const pal = PALETTES[$('pal').value];
+  const plus = plusOpts();
+  for (const v of views) {
+    const o = v.id === 'cv-base' ? BASE : plus;
+    drawScreen(v.f, v.L, st, o);
+    compose(v.f, v.img, pal, o, st.lv);
+    v.ctx.putImageData(v.img, 0, 0);
+  }
+  $('coolv').textContent = Math.round(st.cool) + ' °C';
+  $('voltv').textContent = st.volts.toFixed(1) + ' В';
+  const added = OPTS.filter(k => plus[k] && !BASE[k]).map(k => OPT_NAMES[k]);
+  const removed = OPTS.filter(k => !plus[k] && BASE[k]).map(k => OPT_NAMES[k]);
+  $('cap-plus').textContent = [added.length ? '+ ' + added.join(', ') : '', removed.length ? '− ' + removed.join(', ') : ''].filter(Boolean).join('; ') || 'то же, что слева';
+}
+
+$('size').onchange = $('zoom').onchange = setup;
+$('ign').onclick = () => { ignAt = performance.now(); };
+$('manual').onchange = () => { if (!$('manual').checked) ignAt = performance.now() - 60000; };
+for (const id of ['cool', 'volt']) $(id).oninput = () => { $('manual').checked = true; };
+
+setup();
+setInterval(render, 50);
+</script>
+</body>
+</html>

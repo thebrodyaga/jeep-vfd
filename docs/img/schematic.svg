@@ -1,0 +1,1050 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2330" height="2730" viewBox="0 0 2330 2730" role="img"><title>Вся схема: плата с S3 и P4, часы, экран</title><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:12px;fill:#222}.h{font-size:21px;font-weight:700}.b{font-size:13px;font-weight:700}.s{font-size:12px;fill:#444}.m{font-family:Menlo,monospace;font-size:11.5px}.f{font-size:11px;font-weight:700}.r{fill:#c0392b;font-weight:600}.t1{fill:#1f6fb2;font-weight:700;font-size:14px}.p{fill:#5e35b1;font-weight:600}.n{fill:#13706d;font-weight:700;font-size:14px}.g{fill:#1b6e3c;font-weight:700;font-size:14px}</style><rect width="2330" height="2730" fill="#fff"/>
+<text x="30" y="36" class="h" text-anchor="start">Вся схема одной картинкой: плата, часы, экран</text>
+<text x="30" y="60" class="s" text-anchor="start">Своя плата одна, часы и экран стоят на ней. Экран подключён через J3. Соединения совпадают с проектом KiCad (hardware/). На железе не проверено.</text>
+<rect x="30" y="76" width="26" height="16" rx="5" fill="#fafcff" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="64" y="89" class="s" text-anchor="start">плата</text>
+<rect x="130" y="76" width="26" height="16" rx="5" fill="#f3faf3" stroke="#1b6e3c" stroke-width="1.5"/>
+<text x="164" y="89" class="s" text-anchor="start">часы на той же плате</text>
+<rect x="350" y="76" width="26" height="16" rx="5" fill="#dcf3f1" stroke="#2a9d9d" stroke-width="1.5"/>
+<text x="384" y="89" class="s" text-anchor="start">экран</text>
+<rect x="450" y="76" width="26" height="16" rx="5" fill="#fdeeec" stroke="#e2a39c" stroke-width="1.5"/>
+<text x="484" y="89" class="s" text-anchor="start">провода машины</text>
+<text x="30" y="116" class="s" text-anchor="start">Линии: красная — 12 В, оранжевая — 3.3 В и подсветка, жёлто-коричневая — 5 В и накал часов, малиновая — 3.3 В с платы S3, синяя — сигналы, зелёная — сегменты, фиолетовая — сетка часов и её опора VFD_RTN, чёрная — минус.</text>
+<text x="30" y="134" class="s" text-anchor="start">Флажки питания (5V, 3V3, 3V3-S3) и жирная чёрная черта (минус) — общие линии: одинаковые знаки соединены, разные — нет. Точка — соединение, перекрестие без точки — нет. У S3 подписан номер GPIO, у P4 в скобках номер ножки, у остальных номер ножки впереди.</text>
+<rect x="20" y="170" width="165" height="830" rx="10" fill="#fdeeec" stroke="#e2a39c" stroke-width="2"/>
+<text x="102" y="192" class="r" text-anchor="middle">ПРОВОДА МАШИНЫ</text>
+<rect x="248" y="170" width="1267" height="1950" rx="10" fill="#fafcff" stroke="#1f6fb2" stroke-width="2"/>
+<text x="345" y="196" class="t1" text-anchor="start">ПЛАТА</text>
+<rect x="1587" y="170" width="723" height="790" rx="10" fill="#f3faf3" stroke="#1b6e3c" stroke-width="2"/>
+<text x="1600" y="196" class="g" text-anchor="start">ЧАСЫ, НА ТОЙ ЖЕ ПЛАТЕ</text>
+<text x="30" y="234" class="s" text-anchor="start">фиолетовый</text>
+<text x="30" y="250" class="m" text-anchor="start">IGN</text>
+<text x="30" y="414" class="s" text-anchor="start">чёрный</text>
+<text x="30" y="430" class="m" text-anchor="start">минус</text>
+<text x="30" y="514" class="s" text-anchor="start">розовый</text>
+<text x="30" y="530" class="m" text-anchor="start">+</text>
+<text x="30" y="784" class="s" text-anchor="start">оранжевый</text>
+<text x="30" y="800" class="m" text-anchor="start">ILL</text>
+<text x="30" y="924" class="s" text-anchor="start">синий</text>
+<text x="30" y="940" class="m" text-anchor="start">PRK LMP</text>
+<text x="30" y="546" class="s" text-anchor="start">не подключать,</text>
+<text x="30" y="561" class="s" text-anchor="start">заизолировать</text>
+<text x="30" y="816" class="s" text-anchor="start">яркость подсветки</text>
+<text x="30" y="831" class="s" text-anchor="start">приборов</text>
+<text x="30" y="956" class="s" text-anchor="start">габариты, фары</text>
+<rect x="258" y="215" width="70" height="740" rx="5" fill="#fff" stroke="#c0392b" stroke-width="1.5"/>
+<text x="293" y="209" class="b" text-anchor="middle">J1</text>
+<text x="266" y="244" class="m" text-anchor="start">1 IGN</text>
+<text x="266" y="424" class="m" text-anchor="start">2 минус</text>
+<text x="266" y="794" class="m" text-anchor="start">3 ILL</text>
+<text x="266" y="934" class="m" text-anchor="start">4 PRK</text>
+<text x="293" y="560" class="s" text-anchor="middle">4 провода</text>
+<text x="293" y="575" class="s" text-anchor="middle">под пайку</text>
+<polyline points="110,240 176,240" fill="none" stroke="#c0392b" stroke-width="2"/>
+<rect x="176" y="229" width="46" height="22" rx="5" fill="#fff" stroke="#c0392b" stroke-width="1.5"/>
+<text x="199" y="244" class="s" text-anchor="middle">2 А</text>
+<text x="199" y="222" class="s" text-anchor="middle">F1, 32 В</text>
+<polyline points="222,240 258,240" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="110,420 258,420" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="110,520 150,520" fill="none" stroke="#777" stroke-width="2"/>
+<polyline points="150,511 150,529" fill="none" stroke="#777" stroke-width="3"/>
+<polyline points="110,790 258,790" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="110,930 258,930" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="328,420 350,420" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="350,411 350,429" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="328,240 560,240" fill="none" stroke="#c0392b" stroke-width="2"/>
+<circle cx="400" cy="240" r="4" fill="#c0392b"/>
+<polyline points="400,240 400,267" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polygon points="391,282 409,282 400,268" fill="#c0392b"/>
+<polyline points="390,267 410,267" fill="none" stroke="#c0392b" stroke-width="3"/>
+<polyline points="400,282 400,308" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="390,308 410,308" fill="none" stroke="#333" stroke-width="3"/>
+<text x="418" y="268" class="s" text-anchor="start">D1 SM8S24A</text>
+<text x="418" y="282" class="s" text-anchor="start">24 В, до 38.9 В</text>
+<text x="418" y="296" class="s" text-anchor="start">при 170 А</text>
+<circle cx="520" cy="240" r="4" fill="#c0392b"/>
+<polygon points="560,231 560,249 578,240" fill="#c0392b"/>
+<polyline points="579,230 579,250" fill="none" stroke="#c0392b" stroke-width="3"/>
+<text x="560" y="268" class="s" text-anchor="start">D3 M7 (1N4007)</text>
+<text x="560" y="283" class="s" text-anchor="start">1 А, 1000 В</text>
+<polyline points="579,240 630,240" fill="none" stroke="#c0392b" stroke-width="2"/>
+<rect x="630" y="229.0" width="86" height="22" rx="5" fill="#fff" stroke="#c0392b" stroke-width="1.5"/>
+<text x="673.0" y="244" class="s" text-anchor="middle">R29 4.7 Ом</text>
+<polyline points="716,240 740,240" fill="none" stroke="#c0392b" stroke-width="2"/>
+<rect x="740" y="229.0" width="86" height="22" rx="5" fill="#fff" stroke="#c0392b" stroke-width="1.5"/>
+<text x="783.0" y="244" class="s" text-anchor="middle">R30 4.7 Ом</text>
+<polyline points="826,240 850,240" fill="none" stroke="#c0392b" stroke-width="2"/>
+<rect x="850" y="229.0" width="100" height="22" rx="5" fill="#fff" stroke="#c0392b" stroke-width="1.5"/>
+<text x="900.0" y="244" class="s" text-anchor="middle">F2 200 мА</text>
+<polyline points="950,240 990,240" fill="none" stroke="#c0392b" stroke-width="2"/>
+<rect x="990" y="218" width="160" height="44" rx="5" fill="#fff" stroke="#c0392b" stroke-width="1.5"/>
+<text x="1070" y="236" class="b" text-anchor="middle">U5  TPS26621</text>
+<text x="1070" y="252" class="s" text-anchor="middle">1  IN           OUT  10</text>
+<polyline points="1150,240 1435,240" fill="none" stroke="#c0392b" stroke-width="2"/>
+<circle cx="1325" cy="240" r="4" fill="#c0392b"/>
+<polyline points="1325,240 1325,260" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="1314,260 1336,260" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1314,267 1336,267" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1325,267 1325,280" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1315,280 1335,280" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1311" y="258" class="b" text-anchor="end">+</text>
+<text x="1342" y="263" class="s" text-anchor="start">C2 100 мкФ</text>
+<text x="1342" y="278" class="s" text-anchor="start">50 В, 105 °C</text>
+<text x="728" y="266" class="s" text-anchor="middle">2 Вт каждый</text>
+<text x="900" y="266" class="s" text-anchor="middle">PPTC 60 В</text>
+<text x="1070" y="210" class="s" text-anchor="middle">Схема U5 внизу</text>
+<text x="1225" y="230" class="r" text-anchor="middle">+12V_VFD</text>
+<polygon points="1159,292 1171,292 1165,283" fill="#8a6d00"/>
+<text x="1165" y="280" class="f" text-anchor="middle" style="fill:#8a6d00">5V</text>
+<polyline points="1165,292 1190,292" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<rect x="1190" y="281.0" width="110" height="22" rx="5" fill="#fff" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="1245.0" y="296" class="s" text-anchor="middle">R1 36 Ом</text>
+<polyline points="1300,292 1435,292" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<text x="1245" y="318" class="s" text-anchor="middle">1 %, 1 Вт, корпус 2512</text>
+<text x="1148" y="282" class="s" text-anchor="end">накал часов: 99 мА,</text>
+<text x="1148" y="297" class="s" text-anchor="end">R1 греется на 0.35 Вт</text>
+<polyline points="520,240 520,370 542,370" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polygon points="542,361 542,379 560,370" fill="#c0392b"/>
+<polyline points="561,360 561,380" fill="none" stroke="#c0392b" stroke-width="3"/>
+<text x="534" y="335" class="s" text-anchor="start">D2 SS510</text>
+<text x="534" y="350" class="s" text-anchor="start">5 А, 100 В</text>
+<polyline points="561,370 820,370" fill="none" stroke="#c0392b" stroke-width="2"/>
+<circle cx="610" cy="370" r="4" fill="#c0392b"/>
+<polyline points="610,370 610,390" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="599,390 621,390" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="599,397 621,397" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="610,397 610,410" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="600,410 620,410" fill="none" stroke="#333" stroke-width="3"/>
+<text x="596" y="388" class="b" text-anchor="end">+</text>
+<text x="610" y="426" class="s" text-anchor="middle">C1 100 мкФ</text>
+<text x="610" y="441" class="s" text-anchor="middle">50 В, 105 °C</text>
+<circle cx="690" cy="370" r="4" fill="#c0392b"/>
+<polyline points="690,370 690,390" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="679,390 701,390" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="679,397 701,397" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="690,397 690,410" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="680,410 700,410" fill="none" stroke="#333" stroke-width="3"/>
+<text x="690" y="426" class="s" text-anchor="middle">C3 4.7 мкФ</text>
+<text x="690" y="441" class="s" text-anchor="middle">100 В</text>
+<circle cx="757" cy="370" r="4" fill="#c0392b"/>
+<polyline points="757,370 757,390" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="746,390 768,390" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="746,397 768,397" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="757,397 757,410" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="747,410 767,410" fill="none" stroke="#333" stroke-width="3"/>
+<text x="757" y="426" class="s" text-anchor="middle">C4 100 нФ</text>
+<text x="757" y="441" class="s" text-anchor="middle">100 В</text>
+<rect x="820" y="340" width="130" height="150" rx="5" fill="#fff8e6" stroke="#b58a00" stroke-width="1.5"/>
+<text x="885" y="412" class="b" text-anchor="middle">U1</text>
+<text x="885" y="428" class="s" text-anchor="middle">LMR38020</text>
+<text x="885" y="442" class="s" text-anchor="middle">12 → 5 В</text>
+<text x="828" y="374" class="m" text-anchor="start">3 VIN</text>
+<text x="828" y="400" class="m" text-anchor="start">2 EN</text>
+<text x="828" y="466" class="m" text-anchor="start">4 RT</text>
+<text x="942" y="364" class="m" text-anchor="end">7 BOOT</text>
+<text x="942" y="400" class="m" text-anchor="end">8 SW</text>
+<text x="942" y="466" class="m" text-anchor="end">5 FB</text>
+<text x="885" y="484" class="m" text-anchor="middle">1, 9 GND</text>
+<circle cx="800" cy="370" r="4" fill="#c0392b"/>
+<polyline points="800,370 800,396 820,396" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="820,462 790,462 790,470" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="782" y="470" width="16" height="28" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<polyline points="790,498 790,508" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="780,508 800,508" fill="none" stroke="#333" stroke-width="3"/>
+<text x="776" y="482" class="s" text-anchor="end">R3 64.9 кОм</text>
+<text x="776" y="497" class="s" text-anchor="end">1 %, 0.1 Вт</text>
+<polyline points="885,490 885,500" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="875,500 895,500" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="950,360 990,360 990,370" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="979,370 1001,370" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="979,377 1001,377" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="990,377 990,396" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="990" cy="396" r="4" fill="#8a6d00"/>
+<text x="1000" y="364" class="s" text-anchor="start">C5 100 нФ, 50 В</text>
+<polyline points="950,396 1110,396" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<rect x="1110" y="385.0" width="56" height="22" rx="5" fill="#fff" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="1138.0" y="400" class="s" text-anchor="middle">L1</text>
+<text x="1138" y="364" class="s" text-anchor="middle">15 мкГн</text>
+<text x="1138" y="379" class="s" text-anchor="middle">5.8 А</text>
+<polyline points="1166,396 1330,396 1330,386" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polygon points="1324,386 1336,386 1330,377" fill="#8a6d00"/>
+<text x="1330" y="374" class="f" text-anchor="middle" style="fill:#8a6d00">5V</text>
+<circle cx="1190" cy="396" r="4" fill="#8a6d00"/>
+<polyline points="1190,396 1190,410" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<rect x="1182" y="410" width="16" height="28" rx="4" fill="#fff" stroke="#8a6d00" stroke-width="1.5"/>
+<polyline points="1190,438 1190,474" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="1190" cy="462" r="4" fill="#333"/>
+<polyline points="950,462 1190,462" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="1182" y="474" width="16" height="28" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<polyline points="1190,502 1190,512" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1180,512 1200,512" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1176" y="420" class="s" text-anchor="end">R4 100 кОм</text>
+<text x="1176" y="435" class="s" text-anchor="end">1 %, 0.1 Вт</text>
+<text x="1176" y="484" class="s" text-anchor="end">R5 24.9 кОм</text>
+<text x="1176" y="499" class="s" text-anchor="end">1 %, 0.1 Вт</text>
+<circle cx="1222" cy="396" r="4" fill="#8a6d00"/>
+<polyline points="1222,396 1222,416" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polyline points="1211,416 1233,416" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1211,423 1233,423" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1222,423 1222,436" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1212,436 1232,436" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="1252" cy="396" r="4" fill="#8a6d00"/>
+<polyline points="1252,396 1252,416" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polyline points="1241,416 1263,416" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1241,423 1263,423" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1252,423 1252,436" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1242,436 1262,436" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="1282" cy="396" r="4" fill="#8a6d00"/>
+<polyline points="1282,396 1282,416" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polyline points="1271,416 1293,416" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1271,423 1293,423" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1282,423 1282,436" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1272,436 1292,436" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="1312" cy="396" r="4" fill="#8a6d00"/>
+<polyline points="1312,396 1312,416" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polyline points="1301,416 1323,416" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1301,423 1323,423" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1312,423 1312,436" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1302,436 1322,436" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1268" y="453" class="s" text-anchor="middle">C6–C8 по 22 мкФ, 16 В</text>
+<text x="1268" y="468" class="s" text-anchor="middle">C9 100 нФ, 50 В</text>
+<circle cx="1206" cy="396" r="4" fill="#8a6d00"/>
+<circle cx="1206" cy="396" r="5" fill="#fff" stroke="#8a6d00" stroke-width="2"/>
+<text x="1206" y="384" class="s" text-anchor="middle">TP1</text>
+<text x="1215" y="498" class="s" text-anchor="start">5 В до 2 А:</text>
+<text x="1215" y="513" class="s" text-anchor="start">S3, U2,</text>
+<text x="1215" y="528" class="s" text-anchor="start">накал часов</text>
+<polyline points="380,560 380,580 540,580" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polygon points="374,560 386,560 380,551" fill="#8a6d00"/>
+<text x="380" y="548" class="f" text-anchor="middle" style="fill:#8a6d00">5V</text>
+<circle cx="425" cy="580" r="4" fill="#8a6d00"/>
+<polyline points="425,580 425,600" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polyline points="414,600 436,600" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="414,607 436,607" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="425,607 425,620" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="415,620 435,620" fill="none" stroke="#333" stroke-width="3"/>
+<text x="441" y="604" class="s" text-anchor="start">C10 10 мкФ</text>
+<text x="441" y="619" class="s" text-anchor="start">25 В</text>
+<rect x="540" y="554" width="150" height="96" rx="5" fill="#fff8e6" stroke="#b58a00" stroke-width="1.5"/>
+<text x="615" y="574" class="b" text-anchor="middle">U2</text>
+<text x="615" y="590" class="s" text-anchor="middle">AP63200</text>
+<text x="615" y="605" class="s" text-anchor="middle">5 → 3.3 В</text>
+<text x="615" y="620" class="s" text-anchor="middle">до 2 А</text>
+<text x="548" y="584" class="m" text-anchor="start">3 VIN</text>
+<text x="548" y="610" class="m" text-anchor="start">2 EN</text>
+<text x="682" y="576" class="m" text-anchor="end">6 BST</text>
+<text x="682" y="604" class="m" text-anchor="end">5 SW</text>
+<text x="682" y="638" class="m" text-anchor="end">1 FB</text>
+<text x="615" y="644" class="m" text-anchor="middle">4 GND</text>
+<circle cx="520" cy="580" r="4" fill="#8a6d00"/>
+<polyline points="520,580 520,606 540,606" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polyline points="615,650 615,660" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="605,660 625,660" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="690,572 725,572 725,579" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="714,579 736,579" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="714,586 736,586" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="725,586 725,600" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="725" cy="600" r="4" fill="#d35400"/>
+<text x="742" y="582" class="s" text-anchor="start">C11 100 нФ, 50 В</text>
+<polyline points="690,600 850,600" fill="none" stroke="#d35400" stroke-width="2"/>
+<rect x="850" y="589.0" width="56" height="22" rx="5" fill="#fff" stroke="#d35400" stroke-width="1.5"/>
+<text x="878.0" y="604" class="s" text-anchor="middle">L2</text>
+<text x="878" y="568" class="s" text-anchor="middle">6.8 мкГн</text>
+<text x="878" y="583" class="s" text-anchor="middle">3.6 А</text>
+<polyline points="906,600 1210,600 1210,590" fill="none" stroke="#d35400" stroke-width="2"/>
+<polygon points="1204,590 1216,590 1210,581" fill="#d35400"/>
+<text x="1210" y="578" class="f" text-anchor="middle" style="fill:#d35400">3V3</text>
+<polyline points="690,634 960,634" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="930" cy="600" r="4" fill="#d35400"/>
+<polyline points="930,600 930,613" fill="none" stroke="#d35400" stroke-width="2"/>
+<polyline points="919,613 941,613" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="919,620 941,620" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="930,620 930,634" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="930" cy="634" r="4" fill="#333"/>
+<text x="914" y="625" class="s" text-anchor="end">C30 100 пФ, 50 В</text>
+<circle cx="960" cy="600" r="4" fill="#d35400"/>
+<polyline points="960,600 960,606" fill="none" stroke="#d35400" stroke-width="2"/>
+<rect x="952" y="606" width="16" height="22" rx="4" fill="#fff" stroke="#d35400" stroke-width="1.5"/>
+<polyline points="960,628 960,644" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="960" cy="634" r="4" fill="#333"/>
+<rect x="952" y="644" width="16" height="28" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<polyline points="960,672 960,680" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="950,680 970,680" fill="none" stroke="#333" stroke-width="3"/>
+<text x="974" y="621" class="s" text-anchor="start">R27 200 кОм, 1 %</text>
+<text x="946" y="656" class="s" text-anchor="end">R28 64.9 кОм</text>
+<text x="946" y="671" class="s" text-anchor="end">1 %, 0.1 Вт</text>
+<circle cx="1105" cy="600" r="4" fill="#d35400"/>
+<polyline points="1105,600 1105,620" fill="none" stroke="#d35400" stroke-width="2"/>
+<polyline points="1094,620 1116,620" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1094,627 1116,627" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1105,627 1105,640" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1095,640 1115,640" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="1155" cy="600" r="4" fill="#d35400"/>
+<polyline points="1155,600 1155,620" fill="none" stroke="#d35400" stroke-width="2"/>
+<polyline points="1144,620 1166,620" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1144,627 1166,627" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1155,627 1155,640" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1145,640 1165,640" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1130" y="658" class="s" text-anchor="middle">C12, C13 по 22 мкФ, 16 В</text>
+<circle cx="1185" cy="600" r="4" fill="#d35400"/>
+<circle cx="1185" cy="600" r="5" fill="#fff" stroke="#d35400" stroke-width="2"/>
+<text x="1185" y="588" class="s" text-anchor="middle">TP2</text>
+<text x="1228" y="596" class="s" text-anchor="start">питает P4 и экран,</text>
+<text x="1228" y="611" class="s" text-anchor="start">у S3 свои 3.3 В</text>
+<polyline points="1435,240 1669,240" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="1435,292 1669,292" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polyline points="1435,344 1669,344" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polyline points="1435,370 1669,370" fill="none" stroke="#a8206b" stroke-width="2"/>
+<polyline points="1435,396 1669,396" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polyline points="1435,448 1669,448" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polyline points="1435,474 1669,474" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1455" y="232" class="s" text-anchor="start">+12 В</text>
+<text x="1455" y="284" class="s" text-anchor="start">накал +</text>
+<text x="1455" y="336" class="s" text-anchor="start">BLANK</text>
+<text x="1455" y="388" class="s" text-anchor="start">LOAD</text>
+<text x="1455" y="440" class="s" text-anchor="start">CLK</text>
+<text x="1455" y="466" class="s" text-anchor="start">DIN</text>
+<polyline points="1408,370 1435,370" fill="none" stroke="#a8206b" stroke-width="2"/>
+<polygon points="1402,370 1414,370 1408,361" fill="#a8206b"/>
+<text x="1408" y="358" class="f" text-anchor="middle" style="fill:#a8206b">3V3-S3</text>
+<rect x="790" y="700" width="220" height="500" rx="5" fill="#e3eef8" stroke="#1f6fb2" stroke-width="2"/>
+<text x="900" y="836" class="h" text-anchor="middle">S3</text>
+<text x="900" y="856" class="s" text-anchor="middle">A1, плата YD-ESP32-23,</text>
+<text x="900" y="871" class="s" text-anchor="middle">в гнёздах</text>
+<text x="1002" y="744" class="m" text-anchor="end">7 BLANK</text>
+<polyline points="1010,740 1050,740" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="1050" y="730.0" width="92" height="20" rx="5" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="1096.0" y="744" class="s" text-anchor="middle">R6 100 Ом</text>
+<polyline points="1142,740 1350,740 1350,344 1435,344" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1002" y="769" class="m" text-anchor="end">6 LOAD</text>
+<polyline points="1010,765 1050,765" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="1050" y="755.0" width="92" height="20" rx="5" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="1096.0" y="769" class="s" text-anchor="middle">R7 100 Ом</text>
+<polyline points="1142,765 1366,765 1366,396 1435,396" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1002" y="794" class="m" text-anchor="end">5 CLK</text>
+<polyline points="1010,790 1050,790" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="1050" y="780.0" width="92" height="20" rx="5" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="1096.0" y="794" class="s" text-anchor="middle">R8 100 Ом</text>
+<polyline points="1142,790 1382,790 1382,448 1435,448" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1002" y="819" class="m" text-anchor="end">4 DIN</text>
+<polyline points="1010,815 1050,815" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="1050" y="805.0" width="92" height="20" rx="5" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="1096.0" y="819" class="s" text-anchor="middle">R9 100 Ом</text>
+<polyline points="1142,815 1398,815 1398,474 1435,474" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1096" y="840" class="s" text-anchor="middle">R6–R9: по 0.1 Вт</text>
+<text x="1002" y="909" class="m" text-anchor="end">3V3</text>
+<polyline points="1010,905 1050,905 1050,895" fill="none" stroke="#a8206b" stroke-width="2"/>
+<polygon points="1044,895 1056,895 1050,886" fill="#a8206b"/>
+<text x="1050" y="883" class="f" text-anchor="middle" style="fill:#a8206b">3V3-S3</text>
+<text x="1085" y="878" class="s" text-anchor="start">выход платы S3: только драйверы</text>
+<text x="1085" y="893" class="s" text-anchor="start">часов и защита входов</text>
+<text x="1002" y="944" class="m" text-anchor="end">5Vin</text>
+<polyline points="1010,940 1150,940 1150,930" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polygon points="1144,930 1156,930 1150,921" fill="#8a6d00"/>
+<text x="1150" y="918" class="f" text-anchor="middle" style="fill:#8a6d00">5V</text>
+<circle cx="1090" cy="940" r="4" fill="#8a6d00"/>
+<polyline points="1090,940 1090,960" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polyline points="1079,960 1101,960" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1079,967 1101,967" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1090,967 1090,980" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1080,980 1100,980" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1106" y="968" class="s" text-anchor="start">C14 22 мкФ, 16 В</text>
+<text x="1002" y="1038" class="m" text-anchor="end">минус</text>
+<polyline points="1010,1034 1032,1034" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1032,1025 1032,1043" fill="none" stroke="#333" stroke-width="3"/>
+<rect x="1060" y="1050" width="190" height="34" rx="5" fill="#fff" stroke="#1f6fb2" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1155" y="1071" class="s" text-anchor="middle">iPhone: Bluetooth, время, трек</text>
+<rect x="360" y="1046" width="170" height="92" rx="5" fill="#fff" stroke="#1f6fb2" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="445" y="1088" class="b" text-anchor="middle">Mac</text>
+<text x="445" y="1106" class="s" text-anchor="middle">обновляет прошивку</text>
+<polyline points="530,1072 790,1072" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="660" y="1062" class="t1" text-anchor="middle">Wi-Fi: все обновления</text>
+<text x="798" y="1076" class="m" text-anchor="start">Wi-Fi</text>
+<polyline points="530,1118 790,1118" fill="none" stroke="#777" stroke-width="2"/>
+<text x="660" y="1108" class="s" text-anchor="middle">USB-C: первый раз и запас</text>
+<text x="798" y="1122" class="m" text-anchor="start">USB-C</text>
+<text x="360" y="1158" class="s" text-anchor="start">Перемычку IN-OUT на YD не запаивать: диод на 5 В у неё свой.</text>
+<polyline points="328,790 350,790" fill="none" stroke="#c0392b" stroke-width="2"/>
+<rect x="350" y="779.0" width="70" height="22" rx="5" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="385.0" y="794" class="s" text-anchor="middle">100 кОм</text>
+<text x="385" y="774" class="s" text-anchor="middle">R10</text>
+<text x="385" y="815" class="s" text-anchor="middle">0.125 Вт, 150 В</text>
+<polyline points="420,790 715,790" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="470" cy="790" r="4" fill="#1f6fb2"/>
+<polyline points="470,790 470,804" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="462" y="804" width="16" height="28" rx="4" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<polyline points="470,832 470,844" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="460,844 480,844" fill="none" stroke="#333" stroke-width="3"/>
+<text x="484" y="820" class="s" text-anchor="start">R11 22 кОм</text>
+<text x="484" y="835" class="s" text-anchor="start">0.1 Вт</text>
+<circle cx="580" cy="790" r="4" fill="#1f6fb2"/>
+<polyline points="580,790 580,810" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polyline points="569,810 591,810" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="569,817 591,817" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="580,817 580,830" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="570,830 590,830" fill="none" stroke="#333" stroke-width="3"/>
+<text x="596" y="820" class="s" text-anchor="start">C15 100 нФ</text>
+<text x="596" y="835" class="s" text-anchor="start">50 В</text>
+<circle cx="680" cy="790" r="4" fill="#1f6fb2"/>
+<polyline points="680,790 680,778" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polygon points="671,778 689,778 680,764" fill="#1f6fb2"/>
+<polyline points="670,763 690,763" fill="none" stroke="#1f6fb2" stroke-width="3"/>
+<polyline points="680,763 680,754" fill="none" stroke="#a8206b" stroke-width="2"/>
+<polygon points="674,754 686,754 680,745" fill="#a8206b"/>
+<text x="680" y="742" class="f" text-anchor="middle" style="fill:#a8206b">3V3-S3</text>
+<text x="664" y="764" class="s" text-anchor="end">D5 BAV199</text>
+<text x="664" y="779" class="s" text-anchor="end">(два диода)</text>
+<polyline points="680,790 680,805" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polygon points="671,820 689,820 680,806" fill="#1f6fb2"/>
+<polyline points="670,805 690,805" fill="none" stroke="#1f6fb2" stroke-width="3"/>
+<polyline points="680,820 680,834" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="670,834 690,834" fill="none" stroke="#333" stroke-width="3"/>
+<rect x="715" y="779.0" width="56" height="22" rx="5" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="743.0" y="794" class="s" text-anchor="middle">1 кОм</text>
+<text x="743" y="774" class="s" text-anchor="middle">R12</text>
+<text x="743" y="815" class="s" text-anchor="middle">0.1 Вт</text>
+<polyline points="771,790 790,790" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="798" y="794" class="m" text-anchor="start">1</text>
+<polyline points="328,930 350,930" fill="none" stroke="#c0392b" stroke-width="2"/>
+<rect x="350" y="919.0" width="70" height="22" rx="5" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="385.0" y="934" class="s" text-anchor="middle">100 кОм</text>
+<text x="385" y="914" class="s" text-anchor="middle">R13</text>
+<text x="385" y="955" class="s" text-anchor="middle">0.125 Вт, 150 В</text>
+<polyline points="420,930 715,930" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="470" cy="930" r="4" fill="#1f6fb2"/>
+<polyline points="470,930 470,944" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="462" y="944" width="16" height="28" rx="4" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<polyline points="470,972 470,984" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="460,984 480,984" fill="none" stroke="#333" stroke-width="3"/>
+<text x="484" y="960" class="s" text-anchor="start">R14 22 кОм</text>
+<text x="484" y="975" class="s" text-anchor="start">0.1 Вт</text>
+<circle cx="580" cy="930" r="4" fill="#1f6fb2"/>
+<polyline points="580,930 580,950" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polyline points="569,950 591,950" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="569,957 591,957" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="580,957 580,970" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="570,970 590,970" fill="none" stroke="#333" stroke-width="3"/>
+<text x="596" y="960" class="s" text-anchor="start">C16 100 нФ</text>
+<text x="596" y="975" class="s" text-anchor="start">50 В</text>
+<circle cx="680" cy="930" r="4" fill="#1f6fb2"/>
+<polyline points="680,930 680,918" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polygon points="671,918 689,918 680,904" fill="#1f6fb2"/>
+<polyline points="670,903 690,903" fill="none" stroke="#1f6fb2" stroke-width="3"/>
+<polyline points="680,903 680,894" fill="none" stroke="#a8206b" stroke-width="2"/>
+<polygon points="674,894 686,894 680,885" fill="#a8206b"/>
+<text x="680" y="882" class="f" text-anchor="middle" style="fill:#a8206b">3V3-S3</text>
+<text x="664" y="904" class="s" text-anchor="end">D6 BAV199</text>
+<text x="664" y="919" class="s" text-anchor="end">(два диода)</text>
+<polyline points="680,930 680,945" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polygon points="671,960 689,960 680,946" fill="#1f6fb2"/>
+<polyline points="670,945 690,945" fill="none" stroke="#1f6fb2" stroke-width="3"/>
+<polyline points="680,960 680,974" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="670,974 690,974" fill="none" stroke="#333" stroke-width="3"/>
+<rect x="715" y="919.0" width="56" height="22" rx="5" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="743.0" y="934" class="s" text-anchor="middle">1 кОм</text>
+<text x="743" y="914" class="s" text-anchor="middle">R15</text>
+<text x="743" y="955" class="s" text-anchor="middle">0.1 Вт</text>
+<polyline points="771,930 790,930" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="798" y="934" class="m" text-anchor="start">2</text>
+<text x="820" y="1192" class="m" text-anchor="middle">17</text>
+<text x="820" y="1446" class="m" text-anchor="middle">50 RXD</text>
+<polyline points="820,1200 820,1222" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="812" y="1222" width="16" height="28" rx="4" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<polyline points="820,1250 820,1430" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="820" cy="1405" r="5" fill="#fff" stroke="#1f6fb2" stroke-width="2"/>
+<text x="809" y="1240" class="s" text-anchor="end">R20</text>
+<text x="811" y="1398" class="s" text-anchor="end">TP5</text>
+<text x="880" y="1192" class="m" text-anchor="middle">18</text>
+<text x="880" y="1446" class="m" text-anchor="middle">49 TXD</text>
+<polyline points="880,1200 880,1222" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="872" y="1222" width="16" height="28" rx="4" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<polyline points="880,1250 880,1430" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="880" cy="1405" r="5" fill="#fff" stroke="#1f6fb2" stroke-width="2"/>
+<text x="869" y="1240" class="s" text-anchor="end">R21</text>
+<text x="871" y="1398" class="s" text-anchor="end">TP6</text>
+<text x="935" y="1192" class="m" text-anchor="middle">8</text>
+<text x="935" y="1446" class="m" text-anchor="middle">47</text>
+<polyline points="935,1200 935,1222" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="927" y="1222" width="16" height="28" rx="4" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<polyline points="935,1250 935,1430" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="935" cy="1405" r="5" fill="#fff" stroke="#1f6fb2" stroke-width="2"/>
+<text x="924" y="1240" class="s" text-anchor="end">R18</text>
+<text x="926" y="1398" class="s" text-anchor="end">TP4</text>
+<text x="985" y="1192" class="m" text-anchor="middle">9</text>
+<text x="985" y="1446" class="m" text-anchor="middle">1 EN</text>
+<polyline points="985,1200 985,1222" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="977" y="1222" width="16" height="28" rx="4" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<polyline points="985,1250 985,1430" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="985" cy="1405" r="5" fill="#fff" stroke="#1f6fb2" stroke-width="2"/>
+<text x="974" y="1240" class="s" text-anchor="end">R16</text>
+<text x="976" y="1398" class="s" text-anchor="end">TP3</text>
+<text x="770" y="1234" class="s" text-anchor="end">R16, R18, R20, R21: по 1 кОм, 0.1 Вт</text>
+<text x="770" y="1249" class="s" text-anchor="end">Через GPIO8 и 9 плата S3 сама прошивает P4</text>
+<circle cx="935" cy="1285" r="4" fill="#1f6fb2"/>
+<polyline points="935,1285 1070,1285 1070,1275" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="1062" y="1247" width="16" height="28" rx="4" fill="#fff" stroke="#d35400" stroke-width="1.5"/>
+<polyline points="1070,1247 1070,1237" fill="none" stroke="#d35400" stroke-width="2"/>
+<polygon points="1064,1237 1076,1237 1070,1228" fill="#d35400"/>
+<text x="1070" y="1225" class="f" text-anchor="middle" style="fill:#d35400">3V3</text>
+<text x="1084" y="1258" class="s" text-anchor="start">R19 10 кОм</text>
+<text x="1084" y="1273" class="s" text-anchor="start">0.1 Вт</text>
+<circle cx="985" cy="1335" r="4" fill="#1f6fb2"/>
+<polyline points="985,1335 1260,1335" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="1190" cy="1335" r="4" fill="#1f6fb2"/>
+<polyline points="1190,1335 1190,1325" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="1182" y="1297" width="16" height="28" rx="4" fill="#fff" stroke="#d35400" stroke-width="1.5"/>
+<polyline points="1190,1297 1190,1287" fill="none" stroke="#d35400" stroke-width="2"/>
+<polygon points="1184,1287 1196,1287 1190,1278" fill="#d35400"/>
+<text x="1190" y="1275" class="f" text-anchor="middle" style="fill:#d35400">3V3</text>
+<text x="1204" y="1308" class="s" text-anchor="start">R17 10 кОм</text>
+<text x="1204" y="1323" class="s" text-anchor="start">0.1 Вт</text>
+<polyline points="1260,1335 1260,1355" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polyline points="1249,1355 1271,1355" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1249,1362 1271,1362" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1260,1362 1260,1375" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1250,1375 1270,1375" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1276" y="1362" class="s" text-anchor="start">C17 1 мкФ</text>
+<text x="1276" y="1377" class="s" text-anchor="start">25 В</text>
+<text x="1000" y="1329" class="s" text-anchor="start">сброс P4</text>
+<text x="770" y="1384" class="s" text-anchor="end">TP3–TP6: площадки, запасная прошивка P4</text>
+<text x="770" y="1399" class="s" text-anchor="end">TP7 — минус для них</text>
+<polyline points="560,1412 580,1412" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="560" cy="1412" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<polyline points="580,1403 580,1421" fill="none" stroke="#333" stroke-width="3"/>
+<text x="548" y="1416" class="s" text-anchor="end">TP7</text>
+<rect x="790" y="1430" width="220" height="632" rx="5" fill="#e3eef8" stroke="#1f6fb2" stroke-width="2"/>
+<text x="900" y="1740" class="h" text-anchor="middle">P4</text>
+<text x="900" y="1756" class="s" text-anchor="middle">U3, модуль</text>
+<text x="900" y="1771" class="s" text-anchor="middle">Waveshare</text>
+<text x="900" y="1786" class="s" text-anchor="middle">ESP32-P4-Core</text>
+<text x="900" y="1801" class="s" text-anchor="middle">24 × 20 мм</text>
+<rect x="1385" y="1454" width="115" height="592" rx="5" fill="#fff" stroke="#2a9d9d" stroke-width="1.5"/>
+<text x="1442" y="1433" class="s" text-anchor="middle">Hirose FH12A-24S</text>
+<text x="1442" y="1448" class="b" text-anchor="middle">J3, 24 конт.</text>
+<text x="1002" y="1500" class="m" text-anchor="end">DSI_D0_P (25)</text>
+<text x="1393" y="1500" class="m" text-anchor="start">7 DP0</text>
+<polyline points="1010,1496 1385,1496" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1002" y="1522" class="m" text-anchor="end">DSI_D0_N (26)</text>
+<text x="1393" y="1522" class="m" text-anchor="start">6 DN0</text>
+<polyline points="1010,1518 1385,1518" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1002" y="1548" class="m" text-anchor="end">DSI_D1_P (21)</text>
+<text x="1393" y="1548" class="m" text-anchor="start">13 DP1</text>
+<polyline points="1010,1544 1385,1544" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1002" y="1570" class="m" text-anchor="end">DSI_D1_N (22)</text>
+<text x="1393" y="1570" class="m" text-anchor="start">12 DN1</text>
+<polyline points="1010,1566 1385,1566" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1002" y="1596" class="m" text-anchor="end">DSI_CLK_P (24)</text>
+<text x="1393" y="1596" class="m" text-anchor="start">10 CP</text>
+<polyline points="1010,1592 1385,1592" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1002" y="1618" class="m" text-anchor="end">DSI_CLK_N (23)</text>
+<text x="1393" y="1618" class="m" text-anchor="start">9 CN</text>
+<polyline points="1010,1614 1385,1614" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1198" y="1486" class="s" text-anchor="middle">3 пары: короткие, 100 Ом,</text>
+<text x="1198" y="1534" class="s" text-anchor="middle">одинаковой длины</text>
+<text x="1393" y="1646" class="m" text-anchor="start">5,8,11,14 GND</text>
+<polyline points="1385,1642 1368,1642" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1368,1633 1368,1651" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1393" y="1674" class="m" text-anchor="start">4 VDD</text>
+<polyline points="1200,1660 1200,1670 1385,1670" fill="none" stroke="#d35400" stroke-width="2"/>
+<polygon points="1194,1660 1206,1660 1200,1651" fill="#d35400"/>
+<text x="1200" y="1648" class="f" text-anchor="middle" style="fill:#d35400">3V3</text>
+<polyline points="1360,1670 1360,1740" fill="none" stroke="#d35400" stroke-width="2"/>
+<circle cx="1360" cy="1670" r="4" fill="#d35400"/>
+<polyline points="1360,1696 1385,1696" fill="none" stroke="#d35400" stroke-width="2"/>
+<text x="1393" y="1700" class="m" text-anchor="start">16 CSX</text>
+<circle cx="1360" cy="1696" r="4" fill="#d35400"/>
+<polyline points="1360,1718 1385,1718" fill="none" stroke="#d35400" stroke-width="2"/>
+<text x="1393" y="1722" class="m" text-anchor="start">21 IM0</text>
+<circle cx="1360" cy="1718" r="4" fill="#d35400"/>
+<polyline points="1360,1740 1385,1740" fill="none" stroke="#d35400" stroke-width="2"/>
+<text x="1393" y="1744" class="m" text-anchor="start">24 LANSEL</text>
+<polyline points="1360,1766 1385,1766" fill="none" stroke="#333" stroke-width="2"/>
+<text x="1393" y="1770" class="m" text-anchor="start">17 SCL</text>
+<polyline points="1360,1788 1385,1788" fill="none" stroke="#333" stroke-width="2"/>
+<text x="1393" y="1792" class="m" text-anchor="start">18 SDA</text>
+<circle cx="1360" cy="1788" r="4" fill="#333"/>
+<polyline points="1360,1810 1385,1810" fill="none" stroke="#333" stroke-width="2"/>
+<text x="1393" y="1814" class="m" text-anchor="start">22 IM1</text>
+<circle cx="1360" cy="1810" r="4" fill="#333"/>
+<polyline points="1360,1832 1385,1832" fill="none" stroke="#333" stroke-width="2"/>
+<text x="1393" y="1836" class="m" text-anchor="start">23 IM3, корпус</text>
+<circle cx="1360" cy="1832" r="4" fill="#333"/>
+<polyline points="1360,1766 1360,1844" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1350,1844 1370,1844" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="1240" cy="1670" r="4" fill="#d35400"/>
+<polyline points="1240,1670 1240,1690" fill="none" stroke="#d35400" stroke-width="2"/>
+<polyline points="1229,1690 1251,1690" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1229,1697 1251,1697" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1240,1697 1240,1710" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1230,1710 1250,1710" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1240" y="1726" class="s" text-anchor="middle">C22</text>
+<text x="1240" y="1741" class="s" text-anchor="middle">100 нФ</text>
+<text x="1240" y="1756" class="s" text-anchor="middle">50 В</text>
+<circle cx="1305" cy="1670" r="4" fill="#d35400"/>
+<polyline points="1305,1670 1305,1690" fill="none" stroke="#d35400" stroke-width="2"/>
+<polyline points="1294,1690 1316,1690" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1294,1697 1316,1697" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1305,1697 1305,1710" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1295,1710 1315,1710" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1305" y="1726" class="s" text-anchor="middle">C21</text>
+<text x="1305" y="1741" class="s" text-anchor="middle">1 мкФ</text>
+<text x="1305" y="1756" class="s" text-anchor="middle">25 В</text>
+<text x="1002" y="1872" class="m" text-anchor="end">GPIO22 (18)</text>
+<polyline points="1010,1868 1385,1868" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1393" y="1872" class="m" text-anchor="start">15 RESETX</text>
+<text x="1020" y="1861" class="s" text-anchor="start">сброс экрана</text>
+<circle cx="1350" cy="1868" r="4" fill="#1f6fb2"/>
+<polyline points="1350,1868 1350,1878" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="1342" y="1878" width="16" height="28" rx="4" fill="#fff" stroke="#1f6fb2" stroke-width="1.5"/>
+<polyline points="1350,1906 1350,1914" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1340,1914 1360,1914" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1336" y="1890" class="s" text-anchor="end">R22 10 кОм</text>
+<text x="1336" y="1905" class="s" text-anchor="end">0.1 Вт</text>
+<text x="1393" y="1898" class="m" text-anchor="start">3, 19, 20</text>
+<text x="1393" y="1913" class="s" text-anchor="start">не подключать</text>
+<polyline points="1138,1955 1138,1965 1176,1965" fill="none" stroke="#d35400" stroke-width="2"/>
+<polygon points="1132,1955 1144,1955 1138,1946" fill="#d35400"/>
+<text x="1138" y="1943" class="f" text-anchor="middle" style="fill:#d35400">3V3</text>
+<polyline points="1138,1965 1138,1985" fill="none" stroke="#d35400" stroke-width="2"/>
+<polyline points="1127,1985 1149,1985" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1127,1992 1149,1992" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1138,1992 1138,2005" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1128,2005 1148,2005" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="1138" cy="1965" r="4" fill="#d35400"/>
+<text x="1124" y="1987" class="s" text-anchor="end">C23 10 мкФ</text>
+<text x="1124" y="2002" class="s" text-anchor="end">16 В</text>
+<circle cx="1166" cy="1965" r="4" fill="#d35400"/>
+<polyline points="1166,1965 1166,1981 1184,1981 1184,2013 1196,2013" fill="none" stroke="#d35400" stroke-width="2"/>
+<rect x="1176" y="1955.0" width="44" height="20" rx="5" fill="#fff" stroke="#d35400" stroke-width="1.5"/>
+<text x="1198.0" y="1969" class="s" text-anchor="middle">L3</text>
+<text x="1198" y="1933" class="s" text-anchor="middle">4.7 мкГн</text>
+<text x="1198" y="1948" class="s" text-anchor="middle">2.35 А</text>
+<polyline points="1220,1965 1262,1965" fill="none" stroke="#d35400" stroke-width="2"/>
+<circle cx="1248" cy="1965" r="4" fill="#d35400"/>
+<polyline points="1248,1965 1248,1997" fill="none" stroke="#d35400" stroke-width="2"/>
+<polygon points="1262,1956 1262,1974 1280,1965" fill="#d35400"/>
+<polyline points="1281,1955 1281,1975" fill="none" stroke="#d35400" stroke-width="3"/>
+<text x="1240" y="1933" class="s" text-anchor="start">D7 SS16</text>
+<text x="1240" y="1948" class="s" text-anchor="start">1 А, 60 В</text>
+<polyline points="1281,1965 1385,1965" fill="none" stroke="#d35400" stroke-width="2"/>
+<text x="1393" y="1969" class="m" text-anchor="start">2 LED_A</text>
+<rect x="1196" y="1997" width="94" height="66" rx="5" fill="#fff8e6" stroke="#b58a00" stroke-width="1.5"/>
+<text x="1201" y="2017" class="m" text-anchor="start">5 VIN</text>
+<text x="1254" y="2010" class="m" text-anchor="start">1 SW</text>
+<text x="1285" y="2027" class="m" text-anchor="end">3 FB</text>
+<text x="1201" y="2051" class="m" text-anchor="start">4 CTRL</text>
+<text x="1262" y="2041" class="b" text-anchor="middle">U4</text>
+<text x="1285" y="2059" class="m" text-anchor="end">2 GND</text>
+<circle cx="1315" cy="1965" r="4" fill="#d35400"/>
+<polyline points="1315,1965 1315,1985" fill="none" stroke="#d35400" stroke-width="2"/>
+<polyline points="1304,1985 1326,1985" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1304,1992 1326,1992" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1315,1992 1315,2005" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1305,2005 1325,2005" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1331" y="1984" class="s" text-anchor="start">C24</text>
+<text x="1331" y="1998" class="s" text-anchor="start">2.2 мкФ</text>
+<text x="1331" y="2012" class="s" text-anchor="start">50 В</text>
+<polyline points="1290,2023 1385,2023" fill="none" stroke="#333" stroke-width="2"/>
+<text x="1393" y="2027" class="m" text-anchor="start">1 LED_K</text>
+<circle cx="1306" cy="2023" r="4" fill="#333"/>
+<polyline points="1306,2023 1306,2033" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="1298" y="2033" width="16" height="28" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<polyline points="1306,2061 1306,2071" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1296,2071 1316,2071" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1322" y="2059" class="s" text-anchor="start">R23 1.47 Ом, 1 %</text>
+<text x="1322" y="2074" class="s" text-anchor="start">0.125 Вт</text>
+<polyline points="1265,2063 1265,2071" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1255,2071 1275,2071" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1010,2047 1196,2047" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1002" y="2051" class="m" text-anchor="end">GPIO23 (19)</text>
+<text x="1016" y="2041" class="s" text-anchor="start">яркость</text>
+<text x="1020" y="2076" class="s" text-anchor="start">U4 TPS61169: ток подсветки 139 мА</text>
+<polyline points="790,1690 560,1690 560,1680" fill="none" stroke="#d35400" stroke-width="2"/>
+<polygon points="554,1680 566,1680 560,1671" fill="#d35400"/>
+<text x="560" y="1668" class="f" text-anchor="middle" style="fill:#d35400">3V3</text>
+<text x="798" y="1694" class="m" text-anchor="start">3V3 (75, 76)</text>
+<text x="798" y="1710" class="m" text-anchor="start">VBAT (74)</text>
+<polyline points="790,1706 774,1706 774,1690" fill="none" stroke="#d35400" stroke-width="2"/>
+<circle cx="774" cy="1690" r="4" fill="#d35400"/>
+<circle cx="600" cy="1690" r="4" fill="#d35400"/>
+<polyline points="600,1690 600,1710" fill="none" stroke="#d35400" stroke-width="2"/>
+<polyline points="589,1710 611,1710" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="589,1717 611,1717" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="600,1717 600,1730" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="590,1730 610,1730" fill="none" stroke="#333" stroke-width="3"/>
+<text x="600" y="1746" class="s" text-anchor="middle">C18</text>
+<text x="600" y="1761" class="s" text-anchor="middle">22 мкФ</text>
+<text x="600" y="1776" class="s" text-anchor="middle">16 В</text>
+<circle cx="665" cy="1690" r="4" fill="#d35400"/>
+<polyline points="665,1690 665,1710" fill="none" stroke="#d35400" stroke-width="2"/>
+<polyline points="654,1710 676,1710" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="654,1717 676,1717" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="665,1717 665,1730" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="655,1730 675,1730" fill="none" stroke="#333" stroke-width="3"/>
+<text x="665" y="1746" class="s" text-anchor="middle">C19</text>
+<text x="665" y="1761" class="s" text-anchor="middle">22 мкФ</text>
+<text x="665" y="1776" class="s" text-anchor="middle">16 В</text>
+<circle cx="730" cy="1690" r="4" fill="#d35400"/>
+<polyline points="730,1690 730,1710" fill="none" stroke="#d35400" stroke-width="2"/>
+<polyline points="719,1710 741,1710" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="719,1717 741,1717" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="730,1717 730,1730" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="720,1730 740,1730" fill="none" stroke="#333" stroke-width="3"/>
+<text x="730" y="1746" class="s" text-anchor="middle">C20</text>
+<text x="730" y="1761" class="s" text-anchor="middle">100 нФ</text>
+<text x="730" y="1776" class="s" text-anchor="middle">50 В</text>
+<text x="798" y="1824" class="m" text-anchor="start">GND (20, 27, 34,</text>
+<text x="798" y="1839" class="m" text-anchor="start">55, 73)</text>
+<polyline points="790,1820 768,1820" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="768,1811 768,1829" fill="none" stroke="#333" stroke-width="3"/>
+<text x="345" y="1800" class="s" text-anchor="start">Внутри P4-Core уже есть память,</text>
+<text x="345" y="1815" class="s" text-anchor="start">кварцы, питание линий экрана.</text>
+<text x="345" y="1830" class="s" text-anchor="start">Остальные ножки свободны, не подключать.</text>
+<text x="345" y="1965" class="r" text-anchor="start">Без экрана на J3 держать GPIO23 в нуле:</text>
+<text x="345" y="1982" class="r" text-anchor="start">подсветка U4 поднимает LED_A до 39 В.</text>
+<polyline points="1669,240 2050,240" fill="none" stroke="#c0392b" stroke-width="2"/>
+<rect x="2050" y="229.0" width="64" height="22" rx="5" fill="#fff" stroke="#5e35b1" stroke-width="1.5"/>
+<text x="2082.0" y="244" class="s" text-anchor="middle">200 Ом</text>
+<text x="2082" y="222" class="s" text-anchor="middle">R101, 1 %, 0.25 Вт</text>
+<polyline points="2114,240 2150,240" fill="none" stroke="#5e35b1" stroke-width="2"/>
+<circle cx="1800" cy="240" r="4" fill="#c0392b"/>
+<polyline points="1800,240 1800,260" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="1789,260 1811,260" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1789,267 1811,267" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1800,267 1800,280" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1790,280 1810,280" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1814" y="260" class="s" text-anchor="start">C101</text>
+<text x="1814" y="275" class="s" text-anchor="start">100 нФ</text>
+<circle cx="1890" cy="240" r="4" fill="#c0392b"/>
+<polyline points="1890,240 1890,260" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="1879,260 1901,260" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1879,267 1901,267" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1890,267 1890,280" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1880,280 1900,280" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1904" y="260" class="s" text-anchor="start">C103</text>
+<text x="1904" y="275" class="s" text-anchor="start">100 нФ</text>
+<polyline points="1669,292 2150,292" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<circle cx="2085" cy="292" r="4" fill="#8a6d00"/>
+<polyline points="2085,292 2085,300" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polygon points="2076,300 2094,300 2085,314" fill="#8a6d00"/>
+<polyline points="2075,315 2095,315" fill="none" stroke="#8a6d00" stroke-width="3"/>
+<polyline points="2085,315 2085,325" fill="none" stroke="#8a6d00" stroke-width="2"/>
+<polygon points="2076,325 2094,325 2085,339" fill="#8a6d00"/>
+<polyline points="2075,340 2095,340" fill="none" stroke="#8a6d00" stroke-width="3"/>
+<polyline points="2085,340 2085,350" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="2075,350 2095,350" fill="none" stroke="#333" stroke-width="3"/>
+<text x="2099" y="312" class="b" text-anchor="start">D101</text>
+<text x="2099" y="338" class="b" text-anchor="start">D102</text>
+<text x="2085" y="368" class="s" text-anchor="middle">M7, по 1 А</text>
+<rect x="1810" y="324" width="200" height="224" rx="5" fill="#fff8e6" stroke="#b58a00" stroke-width="1.5"/>
+<rect x="1810" y="630" width="200" height="204" rx="5" fill="#fff8e6" stroke="#b58a00" stroke-width="1.5"/>
+<text x="1816" y="318" class="b" text-anchor="start">U101 MAX6921AUI+</text>
+<text x="1816" y="624" class="b" text-anchor="start">U102 MAX6921AUI+</text>
+<text x="2002" y="345" class="m" text-anchor="end">8 VBB</text>
+<text x="2002" y="651" class="m" text-anchor="end">8 VBB</text>
+<circle cx="1992" cy="240" r="4" fill="#c0392b"/>
+<polyline points="1992,240 1992,324" fill="none" stroke="#c0392b" stroke-width="2"/>
+<circle cx="2030" cy="240" r="4" fill="#c0392b"/>
+<polyline points="2030,240 2030,590 1992,590 1992,630" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="1669,344 1810,344" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="1712" cy="344" r="4" fill="#1f6fb2"/>
+<polyline points="1712,344 1712,664" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polyline points="1712,664 1810,664" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1818" y="348" class="m" text-anchor="start">20 BLANK</text>
+<text x="1818" y="668" class="m" text-anchor="start">20 BLANK</text>
+<polyline points="1669,370 1810,370" fill="none" stroke="#a8206b" stroke-width="2"/>
+<circle cx="1730" cy="370" r="4" fill="#a8206b"/>
+<polyline points="1730,370 1730,870" fill="none" stroke="#a8206b" stroke-width="2"/>
+<polyline points="1730,690 1810,690" fill="none" stroke="#a8206b" stroke-width="2"/>
+<text x="1818" y="374" class="m" text-anchor="start">7 VCC</text>
+<text x="1818" y="694" class="m" text-anchor="start">7 VCC</text>
+<circle cx="1730" cy="690" r="4" fill="#a8206b"/>
+<polyline points="1669,396 1810,396" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="1748" cy="396" r="4" fill="#1f6fb2"/>
+<polyline points="1748,396 1748,716" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polyline points="1748,716 1810,716" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1818" y="400" class="m" text-anchor="start">23 LOAD</text>
+<text x="1818" y="720" class="m" text-anchor="start">23 LOAD</text>
+<polyline points="1669,448 1810,448" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="1766" cy="448" r="4" fill="#1f6fb2"/>
+<polyline points="1766,448 1766,742" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polyline points="1766,742 1810,742" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1818" y="452" class="m" text-anchor="start">22 CLK</text>
+<text x="1818" y="746" class="m" text-anchor="start">22 CLK</text>
+<polyline points="1669,474 1810,474" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1818" y="478" class="m" text-anchor="start">6 DIN</text>
+<text x="1818" y="504" class="m" text-anchor="start">21 GND</text>
+<polyline points="1810,500 1796,500" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1796,491 1796,509" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1818" y="530" class="m" text-anchor="start">9 DOUT</text>
+<polyline points="1810,526 1784,526 1784,768 1810,768" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1818" y="772" class="m" text-anchor="start">6 DIN</text>
+<text x="1818" y="798" class="m" text-anchor="start">21 GND</text>
+<polyline points="1810,794 1796,794" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1796,785 1796,803" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1818" y="824" class="m" text-anchor="start">9 DOUT свободна</text>
+<circle cx="1696" cy="344" r="4" fill="#1f6fb2"/>
+<circle cx="1696" cy="370" r="4" fill="#a8206b"/>
+<polyline points="1696,344 1696,348" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="1690" y="348" width="12" height="18" rx="3" fill="#fff" stroke="#a8206b" stroke-width="1.5"/>
+<polyline points="1696,366 1696,370" fill="none" stroke="#a8206b" stroke-width="2"/>
+<text x="1696" y="334" class="s" text-anchor="start">R102 10 кОм</text>
+<polyline points="1640,870 1880,870" fill="none" stroke="#a8206b" stroke-width="2"/>
+<circle cx="1730" cy="870" r="4" fill="#a8206b"/>
+<polyline points="1640,870 1640,890" fill="none" stroke="#a8206b" stroke-width="2"/>
+<polyline points="1629,890 1651,890" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1629,897 1651,897" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1640,897 1640,910" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1630,910 1650,910" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1655" y="892" class="s" text-anchor="start">C102</text>
+<text x="1655" y="907" class="s" text-anchor="start">100 нФ</text>
+<polyline points="1760,870 1760,890" fill="none" stroke="#a8206b" stroke-width="2"/>
+<polyline points="1749,890 1771,890" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1749,897 1771,897" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1760,897 1760,910" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1750,910 1770,910" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="1760" cy="870" r="4" fill="#a8206b"/>
+<text x="1775" y="892" class="s" text-anchor="start">C104</text>
+<text x="1775" y="907" class="s" text-anchor="start">100 нФ</text>
+<polyline points="1880,870 1880,890" fill="none" stroke="#a8206b" stroke-width="2"/>
+<polyline points="1869,890 1891,890" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1869,897 1891,897" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1880,897 1880,910" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1870,910 1890,910" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1895" y="892" class="s" text-anchor="start">C105</text>
+<text x="1895" y="907" class="s" text-anchor="start">1 мкФ</text>
+<text x="1980" y="880" class="s" text-anchor="start">C101–C104: 100 В, X7R. C105: 25 В.</text>
+<text x="1980" y="895" class="s" text-anchor="start">C101, C102 у U101, C103, C104 у U102.</text>
+<text x="1980" y="910" class="s" text-anchor="start">R102: 0.1 Вт, гасит часы без S3.</text>
+<rect x="2150" y="215" width="145" height="619" rx="5" fill="#eef6ee" stroke="#1b6e3c" stroke-width="1.5"/>
+<text x="2222" y="850" class="b" text-anchor="middle">DS101, Futaba 4-BT-02</text>
+<text x="2160" y="238" class="p" text-anchor="start">сетка</text>
+<text x="2160" y="254" class="p" text-anchor="start">Н2, В1, В9, В16</text>
+<text x="2160" y="296" class="b" text-anchor="start">накал + Н1</text>
+<text x="2160" y="804" class="s" text-anchor="start">накал − Н18</text>
+<polyline points="2150,800 2132,800" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="2132,791 2132,809" fill="none" stroke="#333" stroke-width="3"/>
+<text x="2160" y="822" class="s" text-anchor="start">Н17 не подключать</text>
+<text x="1600" y="935" class="r" text-anchor="start">Стекло включать только вместе с D101 и D102: без них нить сгорит.</text>
+<text x="1600" y="951" class="s" text-anchor="start">Н и В — нижний и верхний ряд ножек стекла, счёт слева, если смотреть со стороны пайки.</text>
+<polyline points="2010,396 2150,396" fill="none" stroke="#1b6e3c" stroke-width="5"/>
+<text x="2002" y="390" class="m" text-anchor="end">OUT0–3</text>
+<text x="2002" y="404" class="m" text-anchor="end">5…2</text>
+<text x="2160" y="401" class="g" text-anchor="start">В5–В8</text>
+<polyline points="2010,432 2150,432" fill="none" stroke="#1b6e3c" stroke-width="5"/>
+<text x="2002" y="426" class="m" text-anchor="end">OUT4–6</text>
+<text x="2002" y="440" class="m" text-anchor="end">1…27</text>
+<text x="2160" y="437" class="g" text-anchor="start">В10–В12</text>
+<polyline points="2010,468 2150,468" fill="none" stroke="#1b6e3c" stroke-width="5"/>
+<text x="2002" y="462" class="m" text-anchor="end">OUT7–9</text>
+<text x="2002" y="476" class="m" text-anchor="end">26…24</text>
+<text x="2160" y="473" class="g" text-anchor="start">В13–В15</text>
+<polyline points="2010,504 2150,504" fill="none" stroke="#1b6e3c" stroke-width="5"/>
+<text x="2002" y="498" class="m" text-anchor="end">OUT17–19</text>
+<text x="2002" y="512" class="m" text-anchor="end">12…10</text>
+<text x="2160" y="509" class="g" text-anchor="start">В2–В4</text>
+<polyline points="2010,690 2150,690" fill="none" stroke="#1b6e3c" stroke-width="5"/>
+<text x="2002" y="684" class="m" text-anchor="end">OUT0–4</text>
+<text x="2002" y="698" class="m" text-anchor="end">5…1</text>
+<text x="2160" y="695" class="g" text-anchor="start">Н12–Н8</text>
+<polyline points="2010,726 2150,726" fill="none" stroke="#1b6e3c" stroke-width="5"/>
+<text x="2002" y="720" class="m" text-anchor="end">OUT5–9</text>
+<text x="2002" y="734" class="m" text-anchor="end">28…24</text>
+<text x="2160" y="731" class="g" text-anchor="start">Н7–Н3</text>
+<polyline points="2010,762 2150,762" fill="none" stroke="#1b6e3c" stroke-width="5"/>
+<text x="2002" y="756" class="m" text-anchor="end">OUT16–19</text>
+<text x="2002" y="770" class="m" text-anchor="end">13…10</text>
+<text x="2160" y="767" class="g" text-anchor="start">Н16–Н13</text>
+<rect x="1587" y="985" width="723" height="225" rx="5" fill="#fafafa" stroke="#bbb" stroke-width="1.5"/>
+<text x="1602" y="1009" class="b" text-anchor="start">Яркость экрана и часов, день и ночь (предложение)</text>
+<text x="1602" y="1031" class="s" text-anchor="start">Синий PRK LMP: включены габариты или фары. Оранжевый ILL: положение ручки подсветки приборов.</text>
+<text x="1602" y="1048" class="s" text-anchor="start">S3 читает оба и сама притушивает часы (BLANK), а экрану передаёт уровень через P4 (GPIO23 → U4).</text>
+<text x="1602" y="1078" class="b" text-anchor="start">Когда</text>
+<text x="1860" y="1078" class="b" text-anchor="start">Яркость экрана</text>
+<text x="1990" y="1078" class="b" text-anchor="start">Ток подсветки</text>
+<polyline points="1602,1086 2295,1086" fill="none" stroke="#bbb" stroke-width="1"/>
+<text x="1602" y="1106" class="s" text-anchor="start">Свет выключен</text>
+<text x="1860" y="1106" class="b" text-anchor="start">100 %</text>
+<text x="1990" y="1106" class="s" text-anchor="start">139 мА, около 1000 кд/м²</text>
+<text x="1602" y="1128" class="s" text-anchor="start">Свет включён, ручка на максимум</text>
+<text x="1860" y="1128" class="b" text-anchor="start">30 %</text>
+<text x="1990" y="1128" class="s" text-anchor="start">около 42 мА</text>
+<text x="1602" y="1150" class="s" text-anchor="start">Свет включён, ручка на минимум</text>
+<text x="1860" y="1150" class="b" text-anchor="start">2 %</text>
+<text x="1990" y="1150" class="s" text-anchor="start">около 3 мА</text>
+<text x="1602" y="1180" class="s" text-anchor="start">30 % и 2 % — начальные значения, подобрать ночью в машине и менять в приложении.</text>
+<text x="1602" y="1198" class="s" text-anchor="start">Переход плавный, около секунды.</text>
+<rect x="1587" y="1230" width="723" height="120" rx="5" fill="#fafafa" stroke="#bbb" stroke-width="1.5"/>
+<text x="1602" y="1254" class="b" text-anchor="start">Прошивка</text>
+<text x="1602" y="1276" class="s" text-anchor="start">1. Обновления — с Mac по Wi-Fi, на стоянке: S3 включает свою сеть, принимает файл, файл для P4 передаёт по TX и RX.</text>
+<text x="1602" y="1294" class="s" text-anchor="start">2. Первый раз — кабелем USB-C от Mac в плату S3. Для P4 нужны ещё 12 В на J1: S3 прижимает BOOT и дёргает EN.</text>
+<text x="1602" y="1312" class="s" text-anchor="start">3. Запасной путь: тот же USB-C, для P4 — USB-UART на 3.3 В к площадкам TP3–TP7.</text>
+<rect x="1587" y="1400" width="723" height="400" rx="10" fill="#dcf3f1" stroke="#2a9d9d" stroke-width="2"/>
+<text x="1600" y="1426" class="n" text-anchor="start">ЭКРАН: NEWHAVEN 4″</text>
+<text x="1630" y="1450" class="b" text-anchor="start">NHD-4.0-480480AF-MSXP</text>
+<text x="1630" y="1468" class="s" text-anchor="start">480 × 480, цветной, 3.3 В, подсветка 139 мА. Вид условный: окна в лице закроют часть картинки.</text>
+<polyline points="1500,1600 1640,1600" fill="none" stroke="#1f6fb2" stroke-width="5"/>
+<text x="1551" y="1570" class="s" text-anchor="middle">шлейф</text>
+<text x="1551" y="1585" class="s" text-anchor="middle">30 мм</text>
+<rect x="1640" y="1500" width="230" height="230" rx="5" fill="#2b2b2b" stroke="#111" stroke-width="1.5"/>
+<rect x="1650" y="1510" width="210" height="210" fill="#0b1412"/>
+<text x="1662" y="1536" text-anchor="start" style="font-family:Menlo,monospace;font-size:12px;font-weight:600;fill:#6ff2dc">RPM</text>
+<text x="1848" y="1540" text-anchor="end" style="font-family:Menlo,monospace;font-size:24px;font-weight:600;fill:#6ff2dc">750</text>
+<rect x="1662" y="1548" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1671" y="1548" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1680" y="1548" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1689" y="1548" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1698" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1707" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1716" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1725" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1734" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1743" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1752" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1761" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1770" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1779" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1788" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1797" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1806" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1815" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1824" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1833" y="1548" width="6" height="10" fill="#1d3a35"/>
+<rect x="1842" y="1548" width="6" height="10" fill="#1d3a35"/>
+<text x="1662" y="1584" text-anchor="start" style="font-family:Menlo,monospace;font-size:12px;font-weight:600;fill:#6ff2dc">TEMP °C</text>
+<text x="1848" y="1588" text-anchor="end" style="font-family:Menlo,monospace;font-size:24px;font-weight:600;fill:#6ff2dc">86</text>
+<rect x="1662" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1671" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1680" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1689" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1698" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1707" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1716" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1725" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1734" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1743" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1752" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1761" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1770" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1779" y="1596" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1788" y="1596" width="6" height="10" fill="#1d3a35"/>
+<rect x="1797" y="1596" width="6" height="10" fill="#1d3a35"/>
+<rect x="1806" y="1596" width="6" height="10" fill="#1d3a35"/>
+<rect x="1815" y="1596" width="6" height="10" fill="#1d3a35"/>
+<rect x="1824" y="1596" width="6" height="10" fill="#1d3a35"/>
+<rect x="1833" y="1596" width="6" height="10" fill="#1d3a35"/>
+<rect x="1842" y="1596" width="6" height="10" fill="#1d3a35"/>
+<text x="1662" y="1632" text-anchor="start" style="font-family:Menlo,monospace;font-size:12px;font-weight:600;fill:#6ff2dc">VOLT</text>
+<text x="1848" y="1636" text-anchor="end" style="font-family:Menlo,monospace;font-size:24px;font-weight:600;fill:#6ff2dc">14.2</text>
+<rect x="1662" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1671" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1680" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1689" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1698" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1707" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1716" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1725" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1734" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1743" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1752" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1761" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1770" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1779" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1788" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1797" y="1644" width="6" height="10" fill="#6ff2dc"/>
+<rect x="1806" y="1644" width="6" height="10" fill="#1d3a35"/>
+<rect x="1815" y="1644" width="6" height="10" fill="#1d3a35"/>
+<rect x="1824" y="1644" width="6" height="10" fill="#1d3a35"/>
+<rect x="1833" y="1644" width="6" height="10" fill="#1d3a35"/>
+<rect x="1842" y="1644" width="6" height="10" fill="#1d3a35"/>
+<polyline points="1662,1666 1848,1666" fill="none" stroke="#1d3a35" stroke-width="1"/>
+<text x="1662" y="1686" text-anchor="start" style="font-family:Menlo,monospace;font-size:12px;font-weight:600;fill:#6ff2dc">▶ исполнитель</text>
+<text x="1662" y="1706" text-anchor="start" style="font-family:Menlo,monospace;font-size:14px;font-weight:600;fill:#6ff2dc">название трека</text>
+<text x="1900" y="1530" class="s" text-anchor="start">Шлейф экрана короткий, поэтому</text>
+<text x="1900" y="1548" class="s" text-anchor="start">плата стоит сразу за экраном.</text>
+<rect x="20" y="2140" width="740" height="170" rx="5" fill="#fafafa" stroke="#bbb" stroke-width="1.5"/>
+<text x="32" y="2164" class="b" text-anchor="start">Чтобы не сжечь</text>
+<text x="32" y="2190" class="r" text-anchor="start">12 В не должно попасть на 5V, 3V3, на ножки S3 и P4 и напрямую на Н1.</text>
+<text x="32" y="2212" class="r" text-anchor="start">Стекло часов — только с D101 и D102 и только через R1.</text>
+<text x="32" y="2234" class="r" text-anchor="start">Шлейф экрана и плату S3 вставлять и вынимать при выключенном питании.</text>
+<text x="32" y="2256" class="r" text-anchor="start">D101 и D102 — как на старой плате, там оба проверены мультиметром 2026-12-24.</text>
+<rect x="785" y="2140" width="740" height="170" rx="5" fill="#fafafa" stroke="#bbb" stroke-width="1.5"/>
+<text x="797" y="2164" class="b" text-anchor="start">Порядок включения</text>
+<text x="797" y="2190" class="s" text-anchor="start">1. Плата без S3, стекла и шлейфа, 12 В на J1, предел 0.3 А: TP1 4.9–5.15 В, TP2 около 3.3 В.</text>
+<text x="797" y="2212" class="s" text-anchor="start">2. Там же, стекла ещё нет: между Н1 и Н18 ждём 1.3–1.6 В. Больше 1.7 В — стоп.</text>
+<text x="797" y="2234" class="s" text-anchor="start">3. Припаять стекло, повторить замер. Потом плата S3, потом экран.</text>
+<text x="797" y="2256" class="s" text-anchor="start">4. В машину — после замеров проводов мультиметром.</text>
+<rect x="1550" y="2140" width="760" height="170" rx="5" fill="#fafafa" stroke="#bbb" stroke-width="1.5"/>
+<text x="1562" y="2164" class="b" text-anchor="start">Не проверено</text>
+<text x="1562" y="2190" class="s" text-anchor="start">Вся схема на железе. Провода этой машины мультиметром.</text>
+<text x="1562" y="2212" class="s" text-anchor="start">Ток P4 и температура за панелью. Место и крепление.</text>
+<text x="1562" y="2234" class="s" text-anchor="start">Полный список — docs/status.md, детали с запасами — docs/parts.md.</text>
+<rect x="20" y="2330" width="2290" height="380" rx="10" fill="#fafcff" stroke="#1f6fb2" stroke-width="2"/>
+<text x="45" y="2365" class="h" text-anchor="start">U5   /   Защита сетки и анодов VFD</text>
+<rect x="770" y="2390" width="260" height="200" rx="5" fill="#fff" stroke="#c0392b" stroke-width="1.5"/>
+<text x="900" y="2380" class="b" text-anchor="middle">U5  TPS26621DRCR</text>
+<text x="781" y="2424" class="b" text-anchor="start">1  IN</text>
+<text x="1019" y="2424" class="b" text-anchor="end">OUT  10</text>
+<text x="781" y="2464" class="b" text-anchor="start">2  UVLO</text>
+<text x="1019" y="2464" class="b" text-anchor="end">FLT  9  ×</text>
+<text x="781" y="2504" class="b" text-anchor="start">3  OVP</text>
+<text x="1019" y="2504" class="b" text-anchor="end">dVdT  8</text>
+<text x="781" y="2544" class="b" text-anchor="start">4  SHDN  ×</text>
+<text x="1019" y="2544" class="b" text-anchor="end">ILIM  7</text>
+<text x="830" y="2579" class="s" text-anchor="middle">5 RTN</text>
+<text x="900" y="2579" class="s" text-anchor="middle">11 EP</text>
+<text x="980" y="2579" class="s" text-anchor="middle">6 GND</text>
+<polyline points="310,2420 770,2420" fill="none" stroke="#c0392b" stroke-width="2"/>
+<text x="300" y="2410" class="r" text-anchor="start">После F2</text>
+<text x="310" y="2480" class="s" text-anchor="middle">C31  4.7 мкФ 100 В</text>
+<polyline points="310,2420 310,2440" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="299,2440 321,2440" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="299,2447 321,2447" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="310,2447 310,2460" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="300,2460 320,2460" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="620" cy="2420" r="4" fill="#c0392b"/>
+<polyline points="620,2420 620,2460 640,2460" fill="none" stroke="#c0392b" stroke-width="2"/>
+<rect x="640" y="2449.0" width="100" height="22" rx="5" fill="#fff" stroke="#c0392b" stroke-width="1.5"/>
+<text x="690.0" y="2464" class="s" text-anchor="middle">R31 1 МОм</text>
+<polyline points="740,2460 770,2460" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="500" cy="2420" r="4" fill="#c0392b"/>
+<polyline points="500,2420 500,2440" fill="none" stroke="#c0392b" stroke-width="2"/>
+<rect x="492" y="2440" width="16" height="40" rx="4" fill="#fff" stroke="#c0392b" stroke-width="1.5"/>
+<text x="520" y="2465" class="s" text-anchor="start">R32  12.1 кОм</text>
+<polyline points="500,2480 500,2500 770,2500" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="500" cy="2500" r="4" fill="#1f6fb2"/>
+<polyline points="500,2500 500,2550" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="492" y="2550" width="16" height="40" rx="4" fill="#fff" stroke="#5e35b1" stroke-width="1.5"/>
+<text x="520" y="2574" class="s" text-anchor="start">R33  1 кОм</text>
+<polyline points="500,2590 500,2650 1300,2650" fill="none" stroke="#5e35b1" stroke-width="2"/>
+<polyline points="830,2590 830,2650" fill="none" stroke="#5e35b1" stroke-width="2"/>
+<circle cx="830" cy="2650" r="4" fill="#5e35b1"/>
+<polyline points="900,2590 900,2650" fill="none" stroke="#5e35b1" stroke-width="2"/>
+<circle cx="900" cy="2650" r="4" fill="#5e35b1"/>
+<polyline points="980,2590 980,2610" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="970,2610 990,2610" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1030,2420 1300,2420" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="1300,2420 1300,2440" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polyline points="1289,2440 1311,2440" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1289,2447 1311,2447" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1300,2447 1300,2460" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="1290,2460 1310,2460" fill="none" stroke="#333" stroke-width="3"/>
+<text x="1300" y="2410" class="r" text-anchor="middle">К C2 и +12V_VFD</text>
+<text x="1320" y="2450" class="s" text-anchor="start">C32  22 мкФ 25 В</text>
+<polyline points="1030,2500 1300,2500 1300,2555" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<polyline points="1289,2555 1311,2555" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1289,2562 1311,2562" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1300,2562 1300,2650" fill="none" stroke="#5e35b1" stroke-width="2"/>
+<text x="1320" y="2563" class="s" text-anchor="start">C33  470 нФ</text>
+<polyline points="1030,2540 1110,2540 1110,2560" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="1102" y="2560" width="16" height="40" rx="4" fill="#fff" stroke="#5e35b1" stroke-width="1.5"/>
+<text x="1130" y="2584" class="s" text-anchor="start">R34  44.2 кОм</text>
+<polyline points="1110,2600 1110,2650" fill="none" stroke="#5e35b1" stroke-width="2"/>
+<circle cx="1110" cy="2650" r="4" fill="#5e35b1"/>
+<text x="900" y="2677" class="b" text-anchor="middle">VFD_RTN    •    изолировать от GND, включая площадку 11</text>
+<text x="1560" y="2420" class="b" text-anchor="start">Вход U5 на C31, выход на C32. Выводы 4 и 9 свободны.</text>
+<text x="1560" y="2454" class="b" text-anchor="start">Вывод 4 подтянут внутри микросхемы.</text>
+<text x="1560" y="2488" class="b" text-anchor="start">При 12 В и нагрузке 50 мА на C32 ожидается 10.6–10.7 В.</text>
+<text x="1560" y="2522" class="b" text-anchor="start">Отсечка около 15.72 В на IN, возврат около 14.67 В.</text>
+<text x="1560" y="2556" class="b" text-anchor="start">Граничные напряжения зависят от допусков и температуры.</text>
+<text x="1560" y="2590" class="b" text-anchor="start">Сначала проверить на стенде без стекла.</text></svg>

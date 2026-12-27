@@ -1,0 +1,8 @@
+stderr Warning: can't find the initialization file spinit.
+stdout ** ngspice-45.2 shared library
+135 nF ramp mA incl 50mA load + 1.7mA 116.94
+330 nF ramp mA incl 50mA load + 1.7mA 78.38909090909091
+423 nF ramp mA incl 50mA load + 1.7mA 72.52127659574468
+ms at 13.73V nominal 470nF 132.48542333908188
+1.4 VBB max with PPTC 16.73497921027807 step error 0.0006442993210953318
+4.4 VBB max with PPTC 16.394883478184408 step error 0.0006442993210953318

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Экран для Wagoneer</title>
+<meta name="claude:search" content="Демо-сайт с шестнадцатью вариантами экрана в стиле VFD: живой пиксельный внедорожник едет, скачет, спит на стоянке, всё в рамке корпуса с часами, сверху скорость и передача, а внизу по очереди трек и погода с датой. Можно выбрать, где едет машина и что она делает, смотреть сбоку, сзади или по кругу, менять цвет, точки, свечение, место и погоду, отмечать понравившиеся и копировать настройки. Галерея вариантов дизайна приборного экрана, конфигуратор, ретро-дисплей.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Tektur:wght@600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="language.css">
+</head>
+<body>
+<header id="top" class="strip">
+  <a data-local href="../index.html" id="home" class="ico" aria-label="На общий сайт" title="На общий сайт"><svg viewBox="0 0 9 9" aria-hidden="true"><path d="M4 0h1v1h1v1h1v1h1v1h1v1H8v4H6V6H3v3H1V5H0V4h1V3h1V2h1V1h1z"/></svg></a>
+  <a href="#all" id="title"><h1>Экран для Wagoneer</h1></a>
+  <nav class="row" aria-label="Разделы">
+    <button type="button" id="nav-all"><span>Все<i> варианты</i></span></button><button type="button" id="nav-fav" aria-label="Отмеченные" hidden><span>♥<i> Отмеченные</i></span></button>
+  </nav>
+  <div class="row" id="view" role="group" aria-label="Обзор"></div>
+</header>
+
+<main>
+  <section id="wall" aria-label="Все варианты"></section>
+  <p id="nofav" hidden>Пока ничего не отмечено. Нажмите на название или сердечко под экраном, чтобы добавить вариант.</p>
+
+  <section id="one" hidden aria-label="Один вариант">
+    <div class="stage">
+      <div id="dev" class="dev big"></div>
+      <div class="bar"><button type="button" id="prev" class="round" aria-label="Предыдущий вариант">‹</button><button type="button" id="tune" aria-expanded="false" aria-controls="panel">Настроить</button><button type="button" id="next" class="round" aria-label="Следующий вариант">›</button></div>
+    </div>
+    <aside id="panel" hidden aria-label="Настройки">
+      <div id="sets"></div>
+      <div class="links">
+        <button type="button" id="all-sets" aria-expanded="false" aria-controls="sets">Все настройки</button>
+        <span id="more" hidden><button type="button" id="dice">Случайный вид</button><button type="button" id="copy">Скопировать</button><button type="button" id="real" aria-pressed="false">Размер как в машине</button></span>
+        <button type="button" id="reset" hidden>Сбросить</button>
+      </div>
+      <textarea id="out" hidden readonly rows="5" aria-label="Настройки для копирования"></textarea>
+    </aside>
+  </section>
+</main>
+
+<footer id="dock" class="strip" aria-label="Место и машина">
+  <div class="row" id="scn" role="group" aria-label="Место"></div>
+  <div class="row" id="st" role="group" aria-label="Что делает машина"></div>
+</footer>
+
+<svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="clock" viewBox="0 0 61 16"><g id="lit"></g><g class="print"><text x="46" y="4.200">HRS.</text><text x="46" y="12.900">MIN.</text><text x="40" y="9.100" class="q">QUARTZ</text><circle cx="54.300" cy="3.200" r="1"/><circle cx="54.300" cy="12" r="1"/></g></symbol></svg>
+<script src="language.js"></script>
+<script src="locale.js"></script>
+<script src="core.js"></script>
+<script src="display.js"></script>
+<script src="state.js"></script>
+<script src="car.js"></script>
+<script src="side.js"></script>
+<script src="solid.js"></script>
+<script src="screen.js"></script>
+<script src="variants.js"></script>
+<script src="likes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
++3V3 C12.1 C13.1 C18.1 C19.1 C20.1 C21.1 C22.1 C23.1 C28.1 C29.1 C30.1 J3.16 J3.21 J3.24 J3.4 J4.11 J4.12 J4.16 J4.7 L2.2 L3.1 R17.1 R19.1 R27.1 TP2.1 U3.74 U3.75 U3.76 U4.5
++3V3_S3 A1.P1-1 A1.P1-2 D5.2 D6.2 J2.6
++5V A1.P1-21 C10.1 C14.1 C6.1 C7.1 C8.1 C9.1 L1.2 R1.1 R24.1 R4.1 TP1.1 U2.2 U2.3
++12V_VFD C2.1 D3.1 J2.1
+/1 · Питание/FIL+ J2.3 R1.2
+/1 · Питание/IGN_F D1.1 D2.2 D3.2 J1.1
+/1 · Питание/ILL J1.3 R10.1
+/1 · Питание/PRK J1.4 R13.1
+/1 · Питание/VIN_BUCK C1.1 C3.1 C4.1 D2.1 U1.2 U1.3
+/2 · Главный S3/ILL_ADC A1.P2-4 R12.2
+/2 · Главный S3/PRK_ADC A1.P2-5 R15.2
+/2 · Главный S3/S3_BOOT A1.P1-12 R18.1
+/2 · Главный S3/S3_EN A1.P1-15 R16.1
+/2 · Главный S3/S3_RX A1.P1-11 R21.1
+/2 · Главный S3/S3_TX A1.P1-10 R20.1
+/2 · Главный S3/VFD_BLANK A1.P1-7 R6.1
+/2 · Главный S3/VFD_CLK A1.P1-5 R8.1
+/2 · Главный S3/VFD_DIN A1.P1-4 R9.1
+/2 · Главный S3/VFD_LOAD A1.P1-6 R7.1
+/3 · Экранный P4/DSI_CLKN J3.9 U3.23
+/3 · Экранный P4/DSI_CLKP J3.10 U3.24
+/3 · Экранный P4/DSI_D0N J3.6 U3.26
+/3 · Экранный P4/DSI_D0P J3.7 U3.25
+/3 · Экранный P4/DSI_D1N J3.12 U3.22
+/3 · Экранный P4/DSI_D1P J3.13 U3.21
+/3 · Экранный P4/LCD1_BL U3.19 U4.4
+/3 · Экранный P4/LCD1_RST J3.15 R22.1 U3.18
+/3 · Экранный P4/LCD2_BL R25.1 U3.17
+/3 · Экранный P4/LCD2_CD J4.13 U3.41
+/3 · Экранный P4/LCD2_CS J4.14 U3.42
+/3 · Экранный P4/LCD2_RST J4.15 U3.43
+/3 · Экранный P4/LCD2_SCK J4.23 U3.39
+/3 · Экранный P4/LCD2_SDA J4.20 U3.40
+/3 · Экранный P4/P4_BOOT R18.2 R19.2 TP4.1 U3.47
+/3 · Экранный P4/P4_EN C17.1 R16.2 R17.2 TP3.1 U3.1
+/3 · Экранный P4/P4_RXD R20.2 TP5.1 U3.50
+/3 · Экранный P4/P4_TXD R21.2 TP6.1 U3.49
+/4 · Экраны/BL_A C24.1 D7.1 J3.2
+/4 · Экраны/BL_K J3.1 R23.1 U4.3
+/4 · Экраны/VLCD C25.1 J4.2 R26.1
+GND A1.P1-22 A1.P2-1 A1.P2-21 A1.P2-22 C1.2 C10.2 C12.2 C13.2 C14.2 C15.2 C16.2 C17.2 C18.2 C19.2 C2.2 C20.2 C21.2 C22.2 C23.2 C24.2 C25.2 C28.2 C29.2 C3.2 C4.2 C6.2 C7.2 C8.2 C9.2 D1.2 D5.1 D6.1 J1.2 J2.2 J2.4 J2.8 J3.11 J3.14 J3.17 J3.18 J3.22 J3.23 J3.5 J3.8 J3.MP J4.10 J4.17 J4.18 J4.19 J4.21 J4.22 J4.8 J4.9 J4.MP Q1.2 R11.2 R14.2 R22.2 R23.2 R26.2 R28.2 R3.2 R5.2 TP7.1 U1.1 U1.9 U2.4 U3.20 U3.27 U3.34 U3.55 U3.73 U4.2
+Net-(C15-Pad1) C15.1 D5.3 R10.2 R11.1 R12.1
+Net-(C16-Pad1) C16.1 D6.3 R13.2 R14.1 R15.1
+Net-(D7-A) D7.2 L3.2 U4.1
+Net-(J2-BLANK) J2.5 R6.2
+Net-(J2-CLK) J2.9 R8.2
+Net-(J2-DIN) J2.10 R9.2
+Net-(J2-LOAD) J2.7 R7.2
+Net-(J4-LED+) J4.24 R24.2
+Net-(J4-LED−) J4.25 Q1.3
+Net-(J4-VB0+) C26.1 J4.3
+Net-(J4-VB0−) C26.2 J4.6
+Net-(J4-VB1+) C27.1 J4.4
+Net-(J4-VB1−) C27.2 J4.5
+Net-(Q1-B) Q1.1 R25.2
+Net-(U1-BOOT) C5.1 U1.7
+Net-(U1-FB) R4.2 R5.1 U1.5
+Net-(U1-RT) R3.1 U1.4
+Net-(U1-SW) C5.2 L1.1 U1.8
+Net-(U2-BST) C11.1 U2.6
+Net-(U2-FB) C30.2 R27.2 R28.1 U2.1
+Net-(U2-SW) C11.2 L2.1 U2.5
+unconnected-(A1B-EN-PadP1-3) A1.P1-3
+unconnected-(A1B-IO0-PadP2-14) A1.P2-14
+unconnected-(A1B-IO3-PadP1-13) A1.P1-13
+unconnected-(A1B-IO10-PadP1-16) A1.P1-16
+unconnected-(A1B-IO11-PadP1-17) A1.P1-17
+unconnected-(A1B-IO12-PadP1-18) A1.P1-18
+unconnected-(A1B-IO13-PadP1-19) A1.P1-19
+unconnected-(A1B-IO14-PadP1-20) A1.P1-20
+unconnected-(A1B-IO15-PadP1-8) A1.P1-8
+unconnected-(A1B-IO16-PadP1-9) A1.P1-9
+unconnected-(A1B-IO19-PadP2-20) A1.P2-20
+unconnected-(A1B-IO20-PadP2-19) A1.P2-19
+unconnected-(A1B-IO21-PadP2-18) A1.P2-18
+unconnected-(A1B-IO35-PadP2-13) A1.P2-13
+unconnected-(A1B-IO36-PadP2-12) A1.P2-12
+unconnected-(A1B-IO37-PadP2-11) A1.P2-11
+unconnected-(A1B-IO38-PadP2-10) A1.P2-10
+unconnected-(A1B-IO39-PadP2-9) A1.P2-9
+unconnected-(A1B-IO40-PadP2-8) A1.P2-8
+unconnected-(A1B-IO41-PadP2-7) A1.P2-7
+unconnected-(A1B-IO42-PadP2-6) A1.P2-6
+unconnected-(A1B-IO45-PadP2-15) A1.P2-15
+unconnected-(A1B-IO46-PadP1-14) A1.P1-14
+unconnected-(A1B-IO47-PadP2-17) A1.P2-17
+unconnected-(A1B-IO48-PadP2-16) A1.P2-16
+unconnected-(A1B-RX-PadP2-3) A1.P2-3
+unconnected-(A1B-TX-PadP2-2) A1.P2-2
+unconnected-(J3-NC-Pad3) J3.3
+unconnected-(J3-SDO-Pad19) J3.19
+unconnected-(J3-TE_L-Pad20) J3.20
+unconnected-(J4-VBIAS-Pad1) J4.1
+unconnected-(U1-PG-Pad6) U1.6
+unconnected-(U3B-CSI_CLKN-Pad31) U3.31
+unconnected-(U3B-CSI_CLKP-Pad30) U3.30
+unconnected-(U3B-CSI_D0N-Pad28) U3.28
+unconnected-(U3B-CSI_D0P-Pad29) U3.29
+unconnected-(U3B-CSI_D1N-Pad32) U3.32
+unconnected-(U3B-CSI_D1P-Pad33) U3.33
+unconnected-(U3B-GPIO0-Pad2) U3.2
+unconnected-(U3B-GPIO1-Pad3) U3.3
+unconnected-(U3B-GPIO2-Pad4) U3.4
+unconnected-(U3B-GPIO3-Pad5) U3.5
+unconnected-(U3B-GPIO4-Pad6) U3.6
+unconnected-(U3B-GPIO5-Pad7) U3.7
+unconnected-(U3B-GPIO6-Pad8) U3.8
+unconnected-(U3B-GPIO7-Pad9) U3.9
+unconnected-(U3B-GPIO8-Pad10) U3.10
+unconnected-(U3B-GPIO9-Pad11) U3.11
+unconnected-(U3B-GPIO10-Pad12) U3.12
+unconnected-(U3B-GPIO11-Pad13) U3.13
+unconnected-(U3B-GPIO12-Pad14) U3.14
+unconnected-(U3B-GPIO13-Pad15) U3.15
+unconnected-(U3B-GPIO20-Pad16) U3.16
+unconnected-(U3B-GPIO24-Pad37) U3.37
+unconnected-(U3B-GPIO25-Pad38) U3.38
+unconnected-(U3B-GPIO26-Pad56) U3.56
+unconnected-(U3B-GPIO32-Pad44) U3.44
+unconnected-(U3B-GPIO33-Pad45) U3.45
+unconnected-(U3B-GPIO34-Pad46) U3.46
+unconnected-(U3B-GPIO36-Pad48) U3.48
+unconnected-(U3B-GPIO39-Pad57) U3.57
+unconnected-(U3B-GPIO40-Pad58) U3.58
+unconnected-(U3B-GPIO41-Pad59) U3.59
+unconnected-(U3B-GPIO42-Pad60) U3.60
+unconnected-(U3B-GPIO43-Pad61) U3.61
+unconnected-(U3B-GPIO44-Pad62) U3.62
+unconnected-(U3B-GPIO45-Pad63) U3.63
+unconnected-(U3B-GPIO46-Pad64) U3.64
+unconnected-(U3B-GPIO47-Pad65) U3.65
+unconnected-(U3B-GPIO48-Pad66) U3.66
+unconnected-(U3B-GPIO49-Pad67) U3.67
+unconnected-(U3B-GPIO50-Pad68) U3.68
+unconnected-(U3B-GPIO51-Pad69) U3.69
+unconnected-(U3B-GPIO52-Pad70) U3.70
+unconnected-(U3B-GPIO53-Pad71) U3.71
+unconnected-(U3B-GPIO54-Pad72) U3.72
+unconnected-(U3B-LDO_VO1-Pad51) U3.51
+unconnected-(U3B-LDO_VO2-Pad52) U3.52
+unconnected-(U3B-LDO_VO3-Pad53) U3.53
+unconnected-(U3B-LDO_VO4-Pad54) U3.54
+unconnected-(U3B-USB_DM-Pad35) U3.35
+unconnected-(U3B-USB_DP-Pad36) U3.36

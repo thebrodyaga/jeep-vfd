@@ -1,0 +1,19 @@
+.language { position:relative; flex:none; z-index:10; }
+.language button, .language a {
+  display:flex; align-items:center; justify-content:center; gap:7px; min-height:38px;
+  border:0; padding:0 7px; border-radius:7px; color:var(--ink); background:transparent;
+}
+.language button::after {
+  content:""; width:5px; height:5px; border:solid currentColor; border-width:0 1.5px 1.5px 0;
+  transform:translateY(-2px) rotate(45deg);
+}
+.language button[aria-expanded=true]::after { transform:translateY(1px) rotate(225deg); }
+.language button[aria-expanded=true], .language button:hover, .language a:hover { background:#ffffff12; }
+.language svg { flex:none; width:24px; height:16px; border-radius:2px; shape-rendering:geometricPrecision; }
+#languages {
+  position:absolute; top:100%; right:0; padding:5px; border:1px solid #ffffff24; border-radius:10px;
+  background:var(--paper, var(--soft)); box-shadow:0 6px 20px #0007; font:15px/1.4 system-ui,sans-serif;
+}
+.language a { justify-content:flex-start; gap:10px; padding:0 12px; text-decoration:none; }
+.language a[aria-current] { color:var(--vfd, var(--gold)); }
+.language a[aria-current]::after { content:"✓"; margin-left:auto; }

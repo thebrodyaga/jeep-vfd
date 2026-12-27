@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1185" height="615" viewBox="0 0 790 410" role="img"><title>Ноги VFD на обороте платы</title><desc>Вид со стороны пайки. Накал Н1 и Н18, сетка Н2, В1, В9, В16, сегменты первой цифры без подключения В14 и В15, вероятно также Н15 и Н16; 23 сегмента подписаны.</desc>
+<style>text{font-family:-apple-system,Helvetica,Arial,sans-serif;fill:#2c2c2c;font-size:12px}.th{font-weight:600;font-size:14px}.ts{font-size:11px;fill:#5e5e5e}.n{font-size:10px;text-anchor:middle}.m{font-size:10px;text-anchor:middle;fill:#555;font-weight:600}.g{font-size:11px;text-anchor:middle;fill:#1b6e3c;font-weight:700}.v{font-size:10px;text-anchor:middle;fill:#a33}</style><rect width="790" height="410" fill="#fff"/>
+<text x="30" y="26" class="th">Ноги VFD — вид со стороны пайки (как на фото оборота)</text>
+<text x="30" y="42" class="ts">Красное — замеры, вольты относительно минуса. Зелёное — сегмент и номер цифры (1 — левая спереди), по таблице выводов SCL5463E.</text>
+<rect x="20" y="50" width="750" height="245" rx="6" fill="#e3eef8" stroke="#2f6fa0"/>
+<rect x="38" y="140" width="700" height="90" rx="4" fill="#fff" stroke="#999" stroke-dasharray="5 3"/>
+<text x="388" y="189" class="ts" text-anchor="middle">родная микросхема SCL5463E, DIP-40, под стеклом VFD; на новой плате здесь две MAX6921</text>
+<rect x="83.25" y="91" width="24" height="24" rx="4" fill="#b39ddb" stroke="#5e35b1" stroke-width="1.5"/>
+<text x="95.25" y="107" class="n">В1</text>
+<text x="95.25" y="68" class="m">«20»</text>
+<text x="95.25" y="82" class="v">10.5</text>
+<line x1="133.5" y1="115" x2="133.5" y2="140" stroke="#777" stroke-width="3"/>
+<rect x="121.5" y="91" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="133.5" y="107" class="n">В2</text>
+<text x="133.5" y="82" class="g">b4</text>
+<line x1="171.75" y1="115" x2="171.75" y2="140" stroke="#777" stroke-width="3"/>
+<rect x="159.75" y="91" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="171.75" y="107" class="n">В3</text>
+<text x="171.75" y="82" class="g">a4</text>
+<line x1="214.25" y1="115" x2="214.25" y2="140" stroke="#777" stroke-width="3"/>
+<rect x="202.25" y="91" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="214.25" y="107" class="n">В4</text>
+<text x="214.25" y="82" class="g">f4</text>
+<line x1="252.5" y1="115" x2="252.5" y2="140" stroke="#777" stroke-width="3"/>
+<rect x="240.5" y="91" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="252.5" y="107" class="n">В5</text>
+<text x="252.5" y="82" class="g">b3</text>
+<line x1="295.0" y1="115" x2="295.0" y2="140" stroke="#777" stroke-width="3"/>
+<rect x="283.0" y="91" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="295.0" y="107" class="n">В6</text>
+<text x="295.0" y="82" class="g">a3+d3</text>
+<line x1="333.25" y1="115" x2="333.25" y2="140" stroke="#777" stroke-width="3"/>
+<rect x="321.25" y="91" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="333.25" y="107" class="n">В7</text>
+<text x="333.25" y="82" class="g">f3</text>
+<line x1="371.5" y1="115" x2="371.5" y2="140" stroke="#777" stroke-width="3"/>
+<rect x="359.5" y="91" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="371.5" y="107" class="n">В8</text>
+<text x="371.5" y="82" class="g">« : »</text>
+<rect x="402.0" y="91" width="24" height="24" rx="4" fill="#b39ddb" stroke="#5e35b1" stroke-width="1.5"/>
+<text x="414.0" y="107" class="n">В9</text>
+<text x="414.0" y="68" class="m">«32»</text>
+<text x="414.0" y="82" class="v">10.5</text>
+<line x1="452.25" y1="115" x2="452.25" y2="140" stroke="#777" stroke-width="3"/>
+<rect x="440.25" y="91" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="452.25" y="107" class="n">В10</text>
+<text x="452.25" y="82" class="g">b2</text>
+<line x1="490.5" y1="115" x2="490.5" y2="140" stroke="#777" stroke-width="3"/>
+<rect x="478.5" y="91" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="490.5" y="107" class="n">В11</text>
+<text x="490.5" y="82" class="g">a2</text>
+<line x1="533.0" y1="115" x2="533.0" y2="140" stroke="#777" stroke-width="3"/>
+<rect x="521.0" y="91" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="533.0" y="107" class="n">В12</text>
+<text x="533.0" y="82" class="g">f2</text>
+<line x1="571.25" y1="115" x2="571.25" y2="140" stroke="#777" stroke-width="3"/>
+<rect x="559.25" y="91" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="571.25" y="107" class="n">В13</text>
+<text x="571.25" y="82" class="g">b1</text>
+<rect x="601.75" y="91" width="24" height="24" rx="4" fill="#ffd966" stroke="#b58a00" stroke-width="1.5"/>
+<text x="613.75" y="107" class="n">В14</text>
+<text x="613.75" y="68" class="m">«33»</text>
+<rect x="640.0" y="91" width="24" height="24" rx="4" fill="#ffd966" stroke="#b58a00" stroke-width="1.5"/>
+<text x="652.0" y="107" class="n">В15</text>
+<rect x="682.5" y="91" width="24" height="24" rx="4" fill="#b39ddb" stroke="#5e35b1" stroke-width="1.5"/>
+<text x="694.5" y="107" class="n">В16</text>
+<text x="694.5" y="82" class="v">10.5</text>
+<rect x="28.0" y="255" width="24" height="24" rx="4" fill="#e06666" stroke="#a33" stroke-width="1.5"/>
+<text x="40.0" y="271" class="n">Н1</text>
+<text x="40.0" y="292" class="v">1.47</text>
+<rect x="70.5" y="255" width="24" height="24" rx="4" fill="#b39ddb" stroke="#5e35b1" stroke-width="1.5"/>
+<text x="82.5" y="271" class="n">Н2</text>
+<text x="82.5" y="292" class="v">10.5</text>
+<line x1="125.0" y1="230" x2="125.0" y2="255" stroke="#777" stroke-width="3"/>
+<rect x="113.0" y="255" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="125.0" y="271" class="n">Н3</text>
+<text x="125.0" y="291" class="g">c4</text>
+<line x1="167.5" y1="230" x2="167.5" y2="255" stroke="#777" stroke-width="3"/>
+<rect x="155.5" y="255" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="167.5" y="271" class="n">Н4</text>
+<text x="167.5" y="291" class="g">d4</text>
+<line x1="205.75" y1="230" x2="205.75" y2="255" stroke="#777" stroke-width="3"/>
+<rect x="193.75" y="255" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="205.75" y="271" class="n">Н5</text>
+<text x="205.75" y="291" class="g">e4</text>
+<line x1="248.25" y1="230" x2="248.25" y2="255" stroke="#777" stroke-width="3"/>
+<rect x="236.25" y="255" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="248.25" y="271" class="n">Н6</text>
+<text x="248.25" y="291" class="g">g4</text>
+<line x1="286.5" y1="230" x2="286.5" y2="255" stroke="#777" stroke-width="3"/>
+<rect x="274.5" y="255" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="286.5" y="271" class="n">Н7</text>
+<text x="286.5" y="291" class="g">c3</text>
+<line x1="329.0" y1="230" x2="329.0" y2="255" stroke="#777" stroke-width="3"/>
+<rect x="317.0" y="255" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="329.0" y="271" class="n">Н8</text>
+<text x="329.0" y="291" class="g">e3</text>
+<line x1="371.5" y1="230" x2="371.5" y2="255" stroke="#777" stroke-width="3"/>
+<rect x="359.5" y="255" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="371.5" y="271" class="n">Н9</text>
+<text x="371.5" y="291" class="g">g3</text>
+<line x1="409.75" y1="230" x2="409.75" y2="255" stroke="#777" stroke-width="3"/>
+<rect x="397.75" y="255" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="409.75" y="271" class="n">Н10</text>
+<text x="409.75" y="291" class="g">c2</text>
+<line x1="452.25" y1="230" x2="452.25" y2="255" stroke="#777" stroke-width="3"/>
+<rect x="440.25" y="255" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="452.25" y="271" class="n">Н11</text>
+<text x="452.25" y="291" class="g">d2</text>
+<line x1="490.5" y1="230" x2="490.5" y2="255" stroke="#777" stroke-width="3"/>
+<rect x="478.5" y="255" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="490.5" y="271" class="n">Н12</text>
+<text x="490.5" y="291" class="g">e2</text>
+<line x1="533.0" y1="230" x2="533.0" y2="255" stroke="#777" stroke-width="3"/>
+<rect x="521.0" y="255" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="533.0" y="271" class="n">Н13</text>
+<text x="533.0" y="291" class="g">g2</text>
+<line x1="571.25" y1="230" x2="571.25" y2="255" stroke="#777" stroke-width="3"/>
+<rect x="559.25" y="255" width="24" height="24" rx="4" fill="#c9c9c9" stroke="#777" stroke-width="1.5"/>
+<text x="571.25" y="271" class="n">Н14</text>
+<text x="571.25" y="291" class="g">c1</text>
+<rect x="601.75" y="255" width="24" height="24" rx="4" fill="#fff8dc" stroke="#b58a00" stroke-dasharray="3 2"/>
+<text x="613.75" y="271" class="n">Н15</text>
+<rect x="640.0" y="255" width="24" height="24" rx="4" fill="#fff8dc" stroke="#b58a00" stroke-dasharray="3 2"/>
+<text x="652.0" y="271" class="n">Н16</text>
+<rect x="678.25" y="255" width="24" height="24" rx="4" fill="#f3eefb" stroke="#5e35b1" stroke-dasharray="3 2"/>
+<text x="690.25" y="271" class="n">Н17</text>
+<rect x="720.75" y="255" width="24" height="24" rx="4" fill="#e06666" stroke="#a33" stroke-width="1.5"/>
+<text x="732.75" y="271" class="n">Н18</text>
+<text x="732.75" y="292" class="v">0.02</text>
+<text x="702.75" y="292" class="m">«1E»</text>
+<rect x="30" y="305" width="14" height="14" rx="3" fill="#e06666" stroke="#a33"/>
+<text x="52" y="316">накал (катод), Н1 и Н18: два конца нитей, между ними 1.47 В постоянного</text>
+<rect x="30" y="322" width="14" height="14" rx="3" fill="#b39ddb" stroke="#5e35b1"/>
+<text x="52" y="333">сетка, Н2, В1, В9, В16: около +10.5 В, всегда включена, одна на все цифры</text>
+<rect x="30" y="339" width="14" height="14" rx="3" fill="#c9c9c9" stroke="#777"/>
+<text x="52" y="350">сегменты (аноды), 23 ноги: идут прямо к микросхеме, горят при +10.5 В, гаснут при 0</text>
+<rect x="30" y="356" width="14" height="14" rx="3" fill="#ffd966" stroke="#b58a00"/>
+<text x="52" y="367">сегменты первой цифры без подключения, В14 и В15: зажглись от +10.5 В через 10 кОм</text>
+<rect x="30" y="373" width="14" height="14" rx="3" fill="#fff8dc" stroke="#b58a00" stroke-dasharray="3 2"/>
+<text x="52" y="384">Н15, Н16: не впаяны, по фото стекла — сегменты первой цифры. Н17: не сегмент, вероятно, сетка (не проверено)</text>
+<text x="30" y="406" class="ts">Родная микросхема зажигает в первой цифре только «1»; с МК — и другие цифры. В кавычках — надписи на плате.</text>
+</svg>

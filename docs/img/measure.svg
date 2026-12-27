@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="600" viewBox="0 0 680 400" role="img"><title>Что измерить в проёме часов</title><desc>Вид спереди на проём часов в рамке приборов и разрез сбоку. Буквами A–H обозначены размеры, которые нужно снять штангенциркулем.</desc>
+<style>text{font-family:-apple-system,Helvetica,Arial,sans-serif;fill:#2c2c2c;font-size:13px}.th{font-weight:600;font-size:14px}.ts{font-size:11px;fill:#5e5e5e}.dim{fill:#D85A30;font-weight:600}
+.d{stroke:#D85A30;stroke-width:1.2;fill:none;marker-start:url(#a);marker-end:url(#a)}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#D85A30"/></marker></defs>
+<rect width="680" height="400" fill="#fff"/>
+
+<text x="20" y="24" class="th">Вид спереди (со стороны водителя)</text>
+<rect x="30" y="40" width="300" height="275" rx="6" fill="#efe7da" stroke="#8a7a62"/>
+<text x="40" y="58" class="ts">рамка приборов (cluster bezel)</text>
+<text x="40" y="72" class="ts">← слева приборы, спидометр</text>
+<rect x="110" y="85" width="140" height="190" rx="8" fill="#0b1414" stroke="#2c2c2c"/>
+<text x="180" y="175" text-anchor="middle" style="fill:#73F7E6">проём часов</text>
+<text x="180" y="193" text-anchor="middle" class="ts" style="fill:#42968C">(или заглушка)</text>
+<path class="d" d="M110 293H250"/><text x="180" y="309" text-anchor="middle" class="dim">A</text>
+<path class="d" d="M92 85V275"/><text x="80" y="184" text-anchor="middle" class="dim">B</text>
+<path d="M250 101A16 16 0 0 0 234 85" stroke="#D85A30" stroke-width="1.2" fill="none"/><text x="262" y="90" class="dim">C</text>
+<path class="d" d="M250 235H330"/><text x="290" y="229" text-anchor="middle" class="dim">G</text>
+
+<text x="370" y="24" class="th">Разрез сбоку</text>
+<text x="372" y="44" class="ts">← водитель</text><text x="636" y="44" text-anchor="end" class="ts">к мотору →</text>
+<path d="M430 60L444 330" stroke="#8a7a62" stroke-width="10" fill="none"/>
+<path d="M434 120L440 250" stroke="#fff" stroke-width="14" fill="none"/>
+<rect x="452" y="128" width="16" height="114" fill="#cfc6b6" stroke="#8a7a62"/>
+<text x="476" y="150" class="ts">крепление</text><text x="476" y="164" class="ts">заглушки</text><text x="476" y="178" class="ts">или часов</text>
+<rect x="590" y="100" width="46" height="170" fill="#e6e6e6" stroke="#878787" stroke-dasharray="4 3"/>
+<text x="613" y="290" text-anchor="middle" class="ts">первое препятствие</text>
+<text x="613" y="304" text-anchor="middle" class="ts">(каркас, провода)</text>
+<path class="d" d="M437 262H590"/><text x="512" y="256" text-anchor="middle" class="dim">E</text>
+<path class="d" d="M437 108H452"/><text x="444" y="98" text-anchor="middle" class="dim">F</text>
+<path class="d" d="M418 74H442"/><text x="404" y="78" text-anchor="middle" class="dim">D</text>
+<path d="M430 60V170" stroke="#878787" stroke-dasharray="3 3"/>
+<path d="M430 160A100 100 0 0 0 435 160" stroke="#D85A30" stroke-width="1.5" fill="none"/>
+<text x="412" y="170" class="dim">H</text>
+
+<text x="20" y="340" class="ts"><tspan class="dim">A</tspan> ширина и <tspan class="dim">B</tspan> высота проёма в свету · <tspan class="dim">C</tspan> радиус углов · <tspan class="dim">D</tspan> толщина рамки по краю проёма</text>
+<text x="20" y="356" class="ts"><tspan class="dim">E</tspan> свободная глубина за проёмом · <tspan class="dim">F</tspan> от лица рамки до плоскости крепления</text>
+<text x="20" y="372" class="ts"><tspan class="dim">G</tspan> от проёма до соседних проёмов справа и слева · <tspan class="dim">H</tspan> наклон лицевой плоскости от вертикали</text>
+<text x="20" y="388" class="ts">Плюс фото: где и сколько винтов (с линейкой), разъём за проёмом, что стоит сейчас — часы или заглушка, цвет рамки.</text>
+</svg>

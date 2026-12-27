@@ -1,0 +1,9 @@
+ratio_pct step difference 0.0005622890000003267
+peak (9.005030396, 'edge', 'pass')
+VBBpk step difference 0.0006442989999975168
+peak (16.953866775, 'edge', 'minR')
+IF2pk step difference 0.00012275399999994718
+peak (2.493430103, 'edge', 'corner')
+Cin RC only, peak A, tau us, A^2s, percent of typical, mJ each: 1.6655920911240059 48.11202 6.67361111111111e-05 2.301245210727969 0.31052312499999996
+Ramp with load, mA: 116.93999999999998
+At 0.50 A, W each (+1%): 1.18675

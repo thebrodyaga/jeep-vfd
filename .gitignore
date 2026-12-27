@@ -1,0 +1,17 @@
+.DS_Store
+.pio/
+.vscode/
+__pycache__/
+*.pyc
+.venv/
+build/
+node_modules/
+*.kicad_prl
+*-backups/
+fp-info-cache
+
+# чужое, только локально: вырезки из мануалов и даташиты
+docs/datasheets/
+docs/img/catalog-*
+docs/img/haynes-*
+docs/img/fsm-*

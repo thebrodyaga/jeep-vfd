@@ -1,0 +1,7 @@
+(version 1)
+(rule "12 В у ножек S3"
+  (condition "A.memberOfFootprint('A1') && (B.NetName == '/1 · Питание/IGN_F' || B.NetName == '/1 · Питание/VIN_BUCK' || B.NetName == '/1 · Питание/ILL' || B.NetName == '/1 · Питание/PRK' || B.NetName == '+12V_VFD' || B.NetName == '/VFD_RAW' || B.NetName == '/6 · Защита VFD/VFD_R' || B.NetName == '/6 · Защита VFD/VFD_F' || B.NetName == '/6 · Защита VFD/VFD_IN')")
+  (constraint clearance (min 0.4mm)))
+(rule "площадки 12 В и площадки соседних деталей"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Parent != B.Parent && (A.NetName == '/1 · Питание/IGN_F' || A.NetName == '/1 · Питание/VIN_BUCK' || A.NetName == '/1 · Питание/ILL' || A.NetName == '/1 · Питание/PRK' || A.NetName == '+12V_VFD' || A.NetName == '/VFD_RAW' || A.NetName == '/6 · Защита VFD/VFD_R' || A.NetName == '/6 · Защита VFD/VFD_F' || A.NetName == '/6 · Защита VFD/VFD_IN') && !(B.NetName == '/1 · Питание/IGN_F' || B.NetName == '/1 · Питание/VIN_BUCK' || B.NetName == '/1 · Питание/ILL' || B.NetName == '/1 · Питание/PRK' || B.NetName == '+12V_VFD' || B.NetName == '/VFD_RAW' || B.NetName == '/6 · Защита VFD/VFD_R' || B.NetName == '/6 · Защита VFD/VFD_F' || B.NetName == '/6 · Защита VFD/VFD_IN')")
+  (constraint clearance (min 0.4mm)))

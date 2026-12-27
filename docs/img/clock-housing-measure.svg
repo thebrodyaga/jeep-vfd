@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" role="img"><title>Что измерить на родном корпусе часов</title><desc>Слева вид на лицо часов, справа вид на правый бок: глубины от лица. Номерами отмечены размеры, которые нужно снять. Форма условная, не чертёж.</desc>
+<style>text{font-family:-apple-system,Helvetica,Arial,sans-serif;fill:#2c2c2c;font-size:15px}.h{font-weight:600;font-size:19px}.s{font-size:14px;fill:#5e5e5e}.n{fill:#fff;font-weight:700;font-size:15px;text-anchor:middle}.o{stroke:#2c2c2c;stroke-width:2;fill:#e9e9e6}.b{stroke:#2c2c2c;stroke-width:1.6;fill:#cfd3d6}.w{stroke:#8a8a8a;stroke-width:1.2;fill:#f7f7f5}.k{stroke:#3b6ea5;stroke-width:1.6;stroke-dasharray:7 5;fill:none}.e{stroke:#D85A30;stroke-width:1;fill:none;opacity:.65}.d{stroke:#D85A30;stroke-width:1.8;fill:none;marker-start:url(#a);marker-end:url(#a)}.c{fill:#D85A30}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#D85A30"/></marker></defs>
+<rect width="1240" height="800" fill="#fff"/>
+<text class="h" x="40" y="36">Вид на лицо</text>
+<text class="s" x="40" y="58">Синий пунктир — края глубокой части сзади</text>
+<!-- вид спереди: 4 px = 1 мм, левый верхний угол лица 170,150 -->
+<g>
+<rect class="b" x="254" y="640" width="254" height="84"/>
+<path class="b" d="M350 162V116H382V142A12 12 0 0 0 406 142V116H422V162Z"/>
+<path class="o" d="M196 150H543L568 175V648H211V556H170V175Z"/>
+<rect class="w" x="258" y="190" width="240" height="60"/><rect class="w" x="258" y="280" width="240" height="224"/><rect class="w" x="258" y="534" width="240" height="56"/>
+<circle cx="306" cy="684" r="9" fill="#fff" stroke="#2c2c2c" stroke-width="1.6"/><circle cx="462" cy="684" r="9" fill="#fff" stroke="#2c2c2c" stroke-width="1.6"/>
+<path class="k" d="M182 160H508V520H182Z"/>
+</g>
+<!-- 7 ширина -->
+<path class="e" d="M170 175V84M568 175V84"/><path class="d" d="M170 90H568"/><circle class="c" cx="480" cy="90" r="13"/><text class="n" x="480" y="95">7</text>
+<!-- 9 левый край - середина выреза -->
+<path class="e" d="M394 154V108"/><path class="d" d="M170 120H394"/><circle class="c" cx="270" cy="120" r="13"/><text class="n" x="270" y="125">9</text>
+<!-- 10 дно выреза - верхний край лица -->
+<path class="e" d="M422 150H456"/><path class="e" d="M422 116H456"/><path class="d" d="M446 116V150"/><circle class="c" cx="470" cy="131" r="13"/><text class="n" x="470" y="136">10</text>
+<!-- 8 высота -->
+<path class="e" d="M543 150H632M568 648H632"/><path class="d" d="M622 150V648"/><circle class="c" cx="622" cy="400" r="13"/><text class="n" x="622" y="405">8</text>
+<!-- 11 правый край - глубокая часть -->
+<path class="d" d="M508 266H568"/><circle class="c" cx="538" cy="246" r="13"/><text class="n" x="538" y="251">11</text>
+<!-- 12 высота мелкой части -->
+<path class="d" d="M538 520V648"/><circle class="c" cx="538" cy="584" r="13"/><text class="n" x="538" y="589">12</text>
+<!-- 16 вырез -->
+<path class="d" d="M170 616H211"/><path class="d" d="M150 556V648"/><path class="e" d="M170 556H140M211 648H140M170 556V630"/><circle class="c" cx="124" cy="602" r="13"/><text class="n" x="124" y="607">16</text>
+<!-- 13 между отверстиями -->
+<path class="e" d="M306 684V752M462 684V752"/><path class="d" d="M306 746H462"/><circle class="c" cx="384" cy="746" r="13"/><text class="n" x="384" y="751">13</text>
+<!-- 14 левый край - левое отверстие -->
+<path class="e" d="M170 556V752"/><path class="d" d="M170 746H306"/><circle class="c" cx="238" cy="746" r="13"/><text class="n" x="238" y="751">14</text>
+<!-- 15 низ лица - центр отверстий -->
+<path class="e" d="M462 684H584M568 648H584"/><path class="d" d="M562 648V684"/><circle class="c" cx="588" cy="668" r="13"/><text class="n" x="588" y="673">15</text>
+<!-- вид сбоку -->
+<text class="h" x="720" y="36">Вид на правый бок, глубины от лица</text>
+<text class="s" x="720" y="58">Положить лицом на стол и мерить от стола вверх</text>
+<g>
+<path class="b" d="M770 160H945L985 172V500L945 520H770Z"/>
+<path class="b" d="M770 520H900V640H770Z"/>
+<rect class="b" x="886" y="640" width="20" height="84"/>
+<rect class="b" x="928" y="116" width="22" height="46"/>
+<rect x="770" y="170" width="70" height="470" fill="#b9c4cc" stroke="#2c2c2c" stroke-width="1.6"/>
+<rect class="o" x="756" y="150" width="20" height="498"/>
+</g>
+<text class="s" transform="translate(746 440) rotate(-90)">лицо</text>
+<text class="s" transform="translate(812 500) rotate(-90)">ступенька справа</text>
+<text class="s" transform="translate(925 440) rotate(-90)">глубокая часть</text>
+<text class="s" x="920" y="700">лапка с отверстиями</text>
+<text class="s" x="964" y="118">язычок</text>
+<!-- 1 -->
+<path class="e" d="M756 150V84M950 116V84"/><path class="d" d="M756 90H950"/><circle class="c" cx="850" cy="90" r="13"/><text class="n" x="850" y="95">1</text>
+<!-- 2 -->
+<path class="e" d="M928 140H1030M950 140H1030"/><circle class="c" cx="1044" cy="140" r="13"/><text class="n" x="1044" y="145">2</text><text class="s" x="1064" y="145">толщина</text>
+<!-- 3 -->
+<path class="d" d="M756 330H985"/><circle class="c" cx="905" cy="330" r="13"/><text class="n" x="905" y="335">3</text>
+<!-- 4 -->
+<path class="d" d="M756 250H840"/><circle class="c" cx="800" cy="228" r="13"/><text class="n" x="800" y="233">4</text>
+<!-- 5 -->
+<path class="d" d="M756 590H900"/><circle class="c" cx="868" cy="568" r="13"/><text class="n" x="868" y="573">5</text>
+<!-- 6 -->
+<path class="e" d="M756 648V752M906 724V752"/><path class="d" d="M756 746H906"/><circle class="c" cx="832" cy="746" r="13"/><text class="n" x="832" y="751">6</text>
+<text class="s" x="1020" y="250">Форма условная,</text><text class="s" x="1020" y="270">не чертёж</text>
+</svg>

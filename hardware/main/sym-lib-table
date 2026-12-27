@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "jeep") (type "KiCad") (uri "${KIPRJMOD}/../lib/jeep.kicad_sym") (options "") (descr "Детали проекта Jeep VFD"))
+)

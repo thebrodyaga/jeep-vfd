@@ -1,0 +1,17 @@
+OK 277 runs, paired 30 base peak matches prior results.
+step delta VBBpk 0.0015452
+step delta D1_J 0.0007338
+step delta local_J 8.8e-06
+step delta Rextra_J 2.7e-06
+step delta D1_A 0.0013086
+step delta local_W 0.0003633
+short A min,max VBB and max local W, R W 16.735 22.445 0.0 0.0
+short B18 min,max VBB and max local W, R W 12.38 13.658 0.0 13.126
+clip35 A min,max VBB and max local W, R W 16.398 20.77 0.0 0.0
+clip35 B18 min,max VBB and max local W, R W 15.797 20.194 13.667 12.074
+ld80 A min,max VBB and max local W, R W 17.009 21.382 0.0 0.0
+ld80 B18 min,max VBB and max local W, R W 15.806 20.203 15.041 14.592
+ld101 A min,max VBB and max local W, R W 17.295 22.196 0.0 0.0
+ld101 B18 min,max VBB and max local W, R W 15.809 20.206 16.685 17.914
+hard A min,max VBB and max local W, R W 20.233 29.755 0.0 0.0
+hard B18 min,max VBB and max local W, R W 15.843 20.237 29.03 49.925

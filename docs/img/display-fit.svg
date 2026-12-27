@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 830" width="1000" height="830" font-family="Helvetica, Arial, sans-serif"><title>Окна лица, в масштабе</title><rect width="100%" height="100%" fill="#fff"/>
+<text x="60.0" y="38.0" font-size="21" font-weight="bold" fill="#222" text-anchor="start">Окна лица, вид спереди</text>
+<text x="60.0" y="60.0" font-size="13" fill="#555" text-anchor="start">По готовой модели, в масштабе. На машине не примерено.</text>
+<path d="M188.5 615.7 L188.5 735.3 L652.3 735.3 L652.3 126.5 L620.5 94.7 L605.0 94.7 L605.0 104.3 L616.5 104.3 L642.7 130.5 L642.7 725.7 L198.1 725.7 L198.1 606.1 L161.7 606.1 L161.7 130.5 L187.9 104.3 L228.0 104.3 L228.0 94.7 L183.9 94.7 L152.1 126.5 L152.1 615.7 Z" fill="#8d949c"/>
+<path d="M199.4 604.8 L199.4 724.4 L641.4 724.4 L641.4 131.0 L616.0 105.6 L603.7 105.6 L603.7 92.6 L229.3 92.6 L229.3 105.6 L188.4 105.6 L163.0 131.0 L163.0 604.8 Z" fill="#e4e4e4" stroke="#555" stroke-width="1.5"/>
+<rect x="267.0" y="149.8" width="317.2" height="83.2" fill="#222"/>
+<rect x="267.0" y="274.6" width="317.2" height="364.0" fill="#1565c0" fill-opacity=".85"/>
+<rect x="219.3" y="258.8" width="404.9" height="425.6" fill="none" stroke="#1565c0" stroke-width="2.5" stroke-dasharray="10 6"/>
+<rect x="226.7" y="124.0" width="286.0" height="130.0" fill="none" stroke="#00897b" stroke-width="2.5"/>
+<rect x="250.1" y="134.4" width="343.2" height="109.2" fill="none" stroke="#222" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="425.6" y="193.4" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">часы 61 × 16</text>
+<text x="425.6" y="456.6" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle">экран 61 × 70</text>
+<line x1="163.0" y1="529.4" x2="267.0" y2="529.4" stroke="#c62828" stroke-width="1.5"/><line x1="163.0" y1="524.4" x2="163.0" y2="534.4" stroke="#c62828" stroke-width="1.5"/><line x1="267.0" y1="524.4" x2="267.0" y2="534.4" stroke="#c62828" stroke-width="1.5"/><text x="215.0" y="522.4" font-size="16" font-weight="bold" fill="#c62828" text-anchor="middle" stroke="#e4e4e4" stroke-width="5" paint-order="stroke">20</text>
+<line x1="584.2" y1="529.4" x2="641.4" y2="529.4" stroke="#c62828" stroke-width="1.5"/><line x1="584.2" y1="524.4" x2="584.2" y2="534.4" stroke="#c62828" stroke-width="1.5"/><line x1="641.4" y1="524.4" x2="641.4" y2="534.4" stroke="#c62828" stroke-width="1.5"/><text x="612.8" y="522.4" font-size="16" font-weight="bold" fill="#c62828" text-anchor="middle" stroke="#e4e4e4" stroke-width="5" paint-order="stroke">11</text>
+<line x1="555.1" y1="92.6" x2="555.1" y2="149.8" stroke="#c62828" stroke-width="1.5"/><line x1="550.1" y1="92.6" x2="560.1" y2="92.6" stroke="#c62828" stroke-width="1.5"/><line x1="550.1" y1="149.8" x2="560.1" y2="149.8" stroke="#c62828" stroke-width="1.5"/><text x="564.1" y="127.2" font-size="16" font-weight="bold" fill="#c62828" text-anchor="start" stroke="#e4e4e4" stroke-width="5" paint-order="stroke">11</text>
+<line x1="555.1" y1="233.0" x2="555.1" y2="274.6" stroke="#c62828" stroke-width="1.5"/><line x1="550.1" y1="233.0" x2="560.1" y2="233.0" stroke="#c62828" stroke-width="1.5"/><line x1="550.1" y1="274.6" x2="560.1" y2="274.6" stroke="#c62828" stroke-width="1.5"/><text x="564.1" y="259.8" font-size="16" font-weight="bold" fill="#c62828" text-anchor="start" stroke="#e4e4e4" stroke-width="5" paint-order="stroke">8</text>
+<line x1="555.1" y1="638.6" x2="555.1" y2="724.4" stroke="#c62828" stroke-width="1.5"/><line x1="550.1" y1="638.6" x2="560.1" y2="638.6" stroke="#c62828" stroke-width="1.5"/><line x1="550.1" y1="724.4" x2="560.1" y2="724.4" stroke="#c62828" stroke-width="1.5"/><text x="564.1" y="687.5" font-size="16" font-weight="bold" fill="#c62828" text-anchor="start" stroke="#e4e4e4" stroke-width="5" paint-order="stroke">16.5</text>
+<line x1="163.0" y1="758.2" x2="641.4" y2="758.2" stroke="#c62828" stroke-width="1.5"/><line x1="163.0" y1="753.2" x2="163.0" y2="763.2" stroke="#c62828" stroke-width="1.5"/><line x1="641.4" y1="753.2" x2="641.4" y2="763.2" stroke="#c62828" stroke-width="1.5"/><text x="402.2" y="751.2" font-size="16" font-weight="bold" fill="#c62828" text-anchor="middle" stroke="#e4e4e4" stroke-width="5" paint-order="stroke">лицо 92</text>
+<line x1="150.0" y1="789.4" x2="654.4" y2="789.4" stroke="#c62828" stroke-width="1.5"/><line x1="150.0" y1="784.4" x2="150.0" y2="794.4" stroke="#c62828" stroke-width="1.5"/><line x1="654.4" y1="784.4" x2="654.4" y2="794.4" stroke="#c62828" stroke-width="1.5"/><text x="402.2" y="782.4" font-size="16" font-weight="bold" fill="#c62828" text-anchor="middle" stroke="#e4e4e4" stroke-width="5" paint-order="stroke">снаружи 97</text>
+<rect x="710" y="130" width="24" height="16" fill="#8d949c"/>
+<text x="746.0" y="143.0" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Рамка крышки</text>
+<text x="746.0" y="162.0" font-size="13" fill="#555" text-anchor="start">2.25 мм и щель 0.25 на сторону</text>
+<rect x="710" y="192" width="24" height="16" fill="none" stroke="#1565c0" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text x="746.0" y="205.0" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Модуль Newhaven</text>
+<text x="746.0" y="224.0" font-size="13" fill="#555" text-anchor="start">за лицом, 77.86 × 81.84</text>
+<rect x="710" y="254" width="24" height="16" fill="none" stroke="#00897b" stroke-width="2.5"/>
+<text x="746.0" y="267.0" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Стекло часов</text>
+<text x="746.0" y="286.0" font-size="13" fill="#555" text-anchor="start">55 × 25</text>
+<rect x="710" y="316" width="24" height="16" fill="none" stroke="#222" stroke-width="1.8" stroke-dasharray="5 3"/>
+<text x="746.0" y="329.0" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Светофильтр</text>
+<text x="746.0" y="348.0" font-size="13" fill="#555" text-anchor="start">66 × 21, родной</text></svg>

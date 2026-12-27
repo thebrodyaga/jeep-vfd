@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jeep VFD: корпус в 3D</title>
+<meta name="description" content="Корпус часов и экрана для 1988 Jeep Wagoneer XJ: сборка в 3D, размеры и файлы для печати.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#12171b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23101c1b'/%3E%3Cpath d='M10 7h12M23 8.5v6M23 17.500v6M10 25h12M9 17.500v6M9 8.500v6' stroke='%233fe0c5' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="screen/language.css">
+</head>
+<body>
+<header>
+  <h1>Jeep VFD <span>корпус часов и экрана</span></h1>
+  <a class="btn" data-local href="board/index.html"><span class="wide">Плата и схема</span><span class="slim">Плата</span></a>
+  <a class="btn" data-local href="screen/index.html"><span class="wide">Дизайн экрана</span><span class="slim">Экран</span></a>
+  <a href="https://github.com/thebrodyaga/jeep-vfd">GitHub</a>
+</header>
+
+<main id="stage">
+  <canvas id="gl" tabindex="0" aria-label="3D-модель. Стрелки поворачивают, плюс и минус меняют масштаб."></canvas>
+  <svg id="ink" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div id="tags" aria-hidden="true"></div>
+  <div id="tip" hidden></div>
+
+  <div class="top">
+    <div class="seg" id="modes" role="group" aria-label="Режим">
+      <button data-mode="asm">Сборка</button><button data-mode="bed">На столе</button>
+      <button data-mode="compare">Сравнить</button>
+    </div>
+    <div class="seg" id="bedparts" role="group" aria-label="Деталь на столе" hidden></div>
+    <div class="views" id="views" role="group" aria-label="Вид"></div>
+  </div>
+
+  <div class="bottom">
+    <div id="readout" class="card" role="status" hidden></div>
+    <div id="clipbox" class="card row" hidden>
+      <div class="seg" id="axes" role="group" aria-label="Плоскость разреза">
+        <button data-axis="0">Ширина</button><button data-axis="1">Высота</button><button data-axis="2">Глубина</button>
+      </div>
+      <input type="range" id="clip" min="0" max="1000" value="500" aria-label="Место разреза">
+      <output id="clipmm"></output>
+    </div>
+    <div class="card row bar">
+      <div class="row grow" id="explodebox">
+        <button id="play" class="solid">Раздвинуть</button>
+        <input type="range" id="explode" min="0" max="1000" value="0" aria-label="Насколько раздвинуты детали">
+      </div>
+      <label class="row check" id="overbox" hidden><input type="checkbox" id="over" checked> Нависания круче 45°</label>
+      <div class="row grow" id="comparison" hidden>
+        <span class="original">Родной</span>
+        <label class="row check"><input type="checkbox" id="guides" checked> Линии</label>
+        <button id="stack" aria-pressed="false">Наложить</button>
+        <span class="current">Новый</span>
+      </div>
+      <div class="row tools">
+        <button id="ruler" aria-pressed="false">Линейка</button>
+        <button id="dims" aria-pressed="false">Габариты</button>
+        <button id="cut" aria-pressed="false">Разрез</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<aside id="panel"></aside>
+<noscript>Для просмотра модели нужен JavaScript.</noscript>
+<script src="screen/language.js"></script>
+<script src="locale.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

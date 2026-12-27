@@ -1,0 +1,8 @@
+(footprint "Littelfuse_1812L020_60DR" (version 20240108) (generator "pcb_main.py") (layer "F.Cu") (descr "Littelfuse 1812L p.6, gap 3.45 mm") (attr smd)
+(property "Reference" "REF**" (at 0 0 0) (layer "F.SilkS") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
+(property "Value" "Littelfuse_1812L020_60DR" (at 0 2 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+(pad "1" smd rect (at -2.615 0.000) (size 1.78 3.15) (layers "F.Cu" "F.Paste" "F.Mask"))
+(pad "2" smd rect (at 2.615 0.000) (size 1.78 3.15) (layers "F.Cu" "F.Paste" "F.Mask"))
+(fp_rect (start -3.505 -1.705) (end 3.505 1.705) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab"))
+(fp_rect (start -3.755 -1.955) (end 3.755 1.955) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+)

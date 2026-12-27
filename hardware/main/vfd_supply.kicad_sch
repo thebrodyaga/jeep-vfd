@@ -1,0 +1,958 @@
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "2921c1e2-bb6e-5fbb-97d5-1fd1c5037d16") (paper "A4") (title_block (title "Защита питания часов") (date "2026-12-26") (rev "3") (company "Jeep VFD · 1988 Wagoneer Limited XJ") (comment 1 "Номиналы рассчитаны по даташитам, на железе не проверено"))
+(lib_symbols
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:Polyfuse"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "F"
+			(at -2.54 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Polyfuse"
+			(at 2.54 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 1.27 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*polyfuse* *PTC*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Polyfuse_0_1"
+			(polyline
+				(pts
+					(xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -0.762 2.54)
+				(end 0.762 -2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Polyfuse_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "jeep:TPS26621" (pin_names (offset 0.6)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no)
+(property "Reference" "U" (at 0 2.54 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "Value" "TPS26621" (at 0 5.08 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "TI TPS26621DRCR, DRC0010J, EP соединить с RTN" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(symbol "TPS26621_1_1" (rectangle (start 0 0) (end 30.48 -38.1) (stroke (width 0.25) (type default)) (fill (type background)))(pin power_in line (at -2.54 -5.08 0) (length 2.54)  (name "IN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.1 1.1)))))(pin input line (at -2.54 -12.7 0) (length 2.54)  (name "UVLO" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.1 1.1)))))(pin input line (at -2.54 -22.86 0) (length 2.54)  (name "OVP" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.1 1.1)))))(pin input line (at -2.54 -30.48 0) (length 2.54)  (name "~{SHDN}" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.1 1.1)))))(pin power_out line (at 33.02 -5.08 180) (length 2.54)  (name "OUT" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.1 1.1)))))(pin open_collector line (at 33.02 -12.7 180) (length 2.54)  (name "~{FLT}" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.1 1.1)))))(pin passive line (at 33.02 -22.86 180) (length 2.54)  (name "dVdT" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.1 1.1)))))(pin passive line (at 33.02 -30.48 180) (length 2.54)  (name "ILIM" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.1 1.1)))))(pin passive line (at 5.08 -40.64 90) (length 2.54)  (name "RTN" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.1 1.1)))))(pin passive line (at 12.7 -40.64 90) (length 2.54)  (name "EP" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.1 1.1)))))(pin power_in line (at 25.4 -40.64 90) (length 2.54)  (name "GND" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.1 1.1))))))(embedded_fonts no))
+(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "power:GND"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "jeep:+12V_VFD" (power global) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no)(property "Reference" "#PWR" (at 0 -3.81 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Value" "+12V_VFD" (at 0 3.556 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "power" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(symbol "+12V_VFD_0_1" (polyline (pts (xy -0.762 1.27) (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none)))(polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none))))(symbol "+12V_VFD_1_1" (pin power_in line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))))(embedded_fonts no))
+(symbol "Device:C_Polarized"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Polarized"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "CP_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_Polarized_0_1"
+			(rectangle
+				(start -2.286 0.508)
+				(end 2.286 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 2.286) (xy -0.762 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 2.794) (xy -1.27 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.286 -0.508)
+				(end -2.286 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "C_Polarized_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(rectangle (start 12.7 15.24) (end 281.94 106.68) (stroke (width 0.2) (type dash) (color 190 40 30 1)) (fill (type none)) (uuid "bbe77e14-8f64-50a0-819b-1a3e451dde55"))
+(text "Питание VBB обеих MAX6921 и сетки через R101" (exclude_from_sim no) (at 13.97 16.51 0) (effects (font (size 1.6 1.6)(bold yes)(color 190 40 30 1))(justify left top)) (uuid "76e6a3a0-34f1-5d68-9173-fa4a62ead1ad"))
+(hierarchical_label "VFD_RAW" (shape bidirectional) (at 22.86 43.18 180) (effects (font (size 1.27 1.27))(justify right)) (uuid "527f76b8-59f8-50f4-b221-f9f940a9e3af"))
+(symbol (lib_id "Device:R") (at 43.18 43.18 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "354fdf1e-9d32-564b-9317-3e698eb39b2c")
+(property "Reference" "R29" (at 43.18 38.735 90) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "Value" "4.7 Ом" (at 43.18 40.64 90) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 43.18 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 43.18 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 43.18 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Rating" "1 %, 2 Вт" (at 43.18 45.847 90) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "MPN" "WF25P4R70FTL" (at 43.18 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C305271" (at 43.18 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "b64fffd3-d75b-51d0-9546-d0ee6a37f50a"))(pin "2" (uuid "b1a31cc5-17f8-56b5-bfae-fdee58c46067"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "R29") (unit 1)))))
+(label "VFD_R" (at 48.26 43.18 0) (effects (font (size 1.27 1.27))(justify left bottom)) (uuid "28ddcc62-e94b-5fa8-85d2-06915c2ebef4"))
+(symbol (lib_id "Device:R") (at 63.5 43.18 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "0118e0c4-c596-5900-b623-9f2ee5d722bf")
+(property "Reference" "R30" (at 63.5 38.735 90) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "Value" "4.7 Ом" (at 63.5 40.64 90) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 63.5 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 63.5 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 63.5 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Rating" "1 %, 2 Вт" (at 63.5 45.847 90) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "MPN" "WF25P4R70FTL" (at 63.5 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C305271" (at 63.5 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "e73e8d43-16bc-51c5-bda1-cd37caa4f1c2"))(pin "2" (uuid "2e64f6b5-6185-50b8-afde-660f088abceb"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "R30") (unit 1)))))
+(label "VFD_F" (at 68.58 43.18 0) (effects (font (size 1.27 1.27))(justify left bottom)) (uuid "ef61c471-4211-54c2-b421-c863924789a2"))
+(symbol (lib_id "Device:Polyfuse") (at 83.82 43.18 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "235fc79c-f2d5-53a7-9b23-d28a43b91dfd")
+(property "Reference" "F2" (at 83.82 38.735 90) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "Value" "200 mA" (at 83.82 40.64 90) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "Footprint" "jeep:Littelfuse_1812L020_60DR" (at 83.82 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 83.82 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 83.82 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Rating" "60 В PPTC" (at 83.82 45.847 90) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "MPN" "1812L020/60DR" (at 83.82 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C315900" (at 83.82 43.18 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "2a9815ff-e5e5-5853-8fc7-324a38833503"))(pin "2" (uuid "ddae6092-fd88-5ccc-96b0-bfa241b1f769"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "F2") (unit 1)))))
+(symbol (lib_id "jeep:TPS26621") (at 152.4 38.1 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "3c5c45d5-97fd-5836-adf0-6ae15e36c03e")
+(property "Reference" "U5" (at 152.4 34.671 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Value" "TPS26621DRCR" (at 152.4 36.576 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Footprint" "jeep:TI_DRC0010J" (at 152.4 38.1 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 152.4 38.1 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 152.4 38.1 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "TPS26621DRCR" (at 152.4 38.1 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C1848341" (at 152.4 38.1 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "d2e6efab-6ac4-51aa-935d-f5f8e8e48c65"))(pin "2" (uuid "814f8797-3f50-5f15-989d-521e04fb1645"))(pin "3" (uuid "4398ed61-d7c4-5d24-bce0-64a8f029031d"))(pin "4" (uuid "3e39725a-3365-5f0a-91f4-f0b4d26659ef"))(pin "10" (uuid "86212cd7-b902-53f5-be66-cba09d2b122e"))(pin "9" (uuid "a8f6e909-9dc8-5a72-8933-5724f69fdd9f"))(pin "8" (uuid "ef6e7d31-14a6-5973-a290-cef7428fb3cf"))(pin "7" (uuid "93e72a56-e5bb-50af-be31-0f2510996ba8"))(pin "5" (uuid "aa8843e8-20af-5bb3-9d73-0c612cd43f33"))(pin "11" (uuid "8fc8c05a-025c-5f58-a41c-119f9d4989fd"))(pin "6" (uuid "14c3a8f8-63b6-5bae-b5be-6a2d6973217c"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "U5") (unit 1)))))
+(label "VFD_IN" (at 91.44 43.18 0) (effects (font (size 1.27 1.27))(justify left bottom)) (uuid "637b5075-58f8-5213-a365-db090afbb89e"))
+(symbol (lib_id "power:PWR_FLAG") (at 99.06 43.18 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "787c942d-c39e-55d0-8ad4-7588493b644c")
+(property "Reference" "#FLG701" (at 99.06 43.18 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Value" "PWR_FLAG" (at 99.06 43.18 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 99.06 43.18 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 99.06 43.18 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 99.06 43.18 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "4d84f604-01fe-5230-b50b-5c1bd1007298"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "#FLG701") (unit 1)))))
+(symbol (lib_id "Device:C") (at 99.06 46.99 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "0ea850ba-a103-53d5-a0c7-7bd2c14f534f")
+(property "Reference" "C31" (at 101.854 44.958 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Value" "4.7 мкФ" (at 101.854 46.99 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Footprint" "Capacitor_SMD:C_1210_3225Metric" (at 99.06 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 99.06 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 99.06 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Rating" "100 В X7S" (at 101.854 49.022 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "MPN" "CGA6M3X7S2A475KT0Y3S" (at 99.06 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C338088" (at 99.06 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "b232a2a8-792b-59ec-94b6-4fa292e4fd2c"))(pin "2" (uuid "21d61275-613e-5988-adb6-7a10dce19029"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "C31") (unit 1)))))
+(symbol (lib_id "power:GND") (at 99.06 50.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "e7146997-3ee2-5be7-b53c-5628f57b2f4a")
+(property "Reference" "#PWR702" (at 99.06 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Value" "GND" (at 99.06 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 99.06 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 99.06 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 99.06 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "18f214d8-3d62-55be-b530-0c3b1d47b36c"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "#PWR702") (unit 1)))))
+(symbol (lib_id "Device:R") (at 134.62 46.99 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "c1c90b6c-8f22-5bac-b4da-bfc723d835cc")
+(property "Reference" "R31" (at 136.779 44.958 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Value" "1 МОм" (at 136.779 46.99 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 134.62 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 134.62 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 134.62 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Rating" "1 %" (at 136.779 49.022 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "MPN" "0603WAF1004T5E" (at 134.62 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C22935" (at 134.62 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "018e6bc6-759e-54fb-ae82-272f58fac6f9"))(pin "2" (uuid "56c9b477-7c2b-5df9-a1d6-2cfbc41f9a10"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "R31") (unit 1)))))
+(label "VFD_UV" (at 139.7 50.8 0) (effects (font (size 1.27 1.27))(justify left bottom)) (uuid "2f7056f4-aa99-5cc5-ba59-04a14fcd3685"))
+(symbol (lib_id "Device:R") (at 116.84 53.34 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "2d800799-a79b-54d3-b457-2cb4814baa8e")
+(property "Reference" "R32" (at 118.999 51.308 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Value" "12.1 кОм" (at 118.999 53.34 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 116.84 53.34 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 116.84 53.34 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 116.84 53.34 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Rating" "0.1 %" (at 118.999 55.372 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "MPN" "RT0603BRD0712K1L" (at 116.84 53.34 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C705723" (at 116.84 53.34 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "482ca388-601e-505b-89e2-bd69fde7bc6d"))(pin "2" (uuid "74ed737b-c293-5dcd-8927-a0cd3b3d1260"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "R32") (unit 1)))))
+(label "VFD_OV" (at 134.62 60.96 0) (effects (font (size 1.27 1.27))(justify left bottom)) (uuid "34066ee6-6868-5f54-8862-3ac7a2235d79"))
+(symbol (lib_id "Device:R") (at 116.84 73.66 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "8a6956e4-4fbc-51a0-8395-a00777f5bfe3")
+(property "Reference" "R33" (at 118.999 71.628 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Value" "1 кОм" (at 118.999 73.66 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 116.84 73.66 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 116.84 73.66 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 116.84 73.66 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Rating" "0.1 %" (at 118.999 75.692 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "MPN" "RT0603BRD071KL" (at 116.84 73.66 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C110776" (at 116.84 73.66 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "bffbf22a-19a0-5cd8-92d9-a621fe91a238"))(pin "2" (uuid "8de3fc20-3e60-55e6-b5d8-a3438b782eec"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "R33") (unit 1)))))
+(label "VFD_RTN" (at 121.92 91.44 0) (effects (font (size 1.27 1.27))(justify left bottom)) (uuid "7adc8805-86cd-54c8-a13d-fd648ebf0897"))
+(no_connect (at 149.86 68.58) (uuid "7ac6bf80-481a-5992-a987-3fe0fa6e071e"))
+(no_connect (at 185.42 50.8) (uuid "72cbc48a-6f51-53de-ad02-14d86d7c46dc"))
+(symbol (lib_id "power:GND") (at 177.8 78.74 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "dbd3664c-fe10-5103-a185-7c4eb1d0f9b0")
+(property "Reference" "#PWR703" (at 177.8 78.74 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Value" "GND" (at 177.8 78.74 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 177.8 78.74 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 177.8 78.74 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 177.8 78.74 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "7cdf86de-e88d-519b-beda-17789f63ee11"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "#PWR703") (unit 1)))))
+(symbol (lib_id "Device:R") (at 205.74 76.2 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "8bbb94ff-52cd-52a4-a2c4-e9f511b26b7b")
+(property "Reference" "R34" (at 207.899 74.168 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Value" "44.2 кОм" (at 207.899 76.2 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 205.74 76.2 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 205.74 76.2 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 205.74 76.2 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Rating" "0.1 %" (at 207.899 78.232 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "MPN" "RT0603BRD0744K2L" (at 205.74 76.2 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C861410" (at 205.74 76.2 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "b6198b5b-5d3f-5d91-858b-d5670e66422a"))(pin "2" (uuid "9d5f954d-9188-5f3c-aa3f-430cc65cde81"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "R34") (unit 1)))))
+(label "VFD_ILIM" (at 187.96 68.58 0) (effects (font (size 1.27 1.27))(justify left bottom)) (uuid "8562ce93-de48-5190-beeb-2141466aad3a"))
+(symbol (lib_id "Device:C") (at 231.14 76.2 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "4203c3eb-252e-586c-8d09-d2978a95ddea")
+(property "Reference" "C33" (at 233.934 74.168 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Value" "470 нФ" (at 233.934 76.2 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 231.14 76.2 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 231.14 76.2 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 231.14 76.2 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Rating" "50 В X7R" (at 233.934 78.232 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "MPN" "CL21B474KBFNNNE" (at 231.14 76.2 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C13967" (at 231.14 76.2 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "f12f8869-9479-5c71-ab1f-d39d247f0e1e"))(pin "2" (uuid "6196d5b0-4fb5-57eb-a9e4-e4d3a576f5a4"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "C33") (unit 1)))))
+(label "VFD_DVDT" (at 187.96 60.96 0) (effects (font (size 1.27 1.27))(justify left bottom)) (uuid "62db98d3-0bca-5e08-b82d-76ec444707fb"))
+(symbol (lib_id "jeep:+12V_VFD") (at 266.7 43.18 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "860c3548-35e0-5357-a72d-71aaab96e258")
+(property "Reference" "#PWR704" (at 266.7 39.624 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Value" "+12V_VFD" (at 266.7 39.624 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 266.7 43.18 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 266.7 43.18 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 266.7 43.18 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "a8c95a78-fff9-5232-bf27-52205aae5f49"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "#PWR704") (unit 1)))))
+(symbol (lib_id "Device:C") (at 223.52 46.99 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "36746f85-6533-5dfa-ba47-5319bd3e421b")
+(property "Reference" "C32" (at 226.314 44.958 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Value" "22 мкФ" (at 226.314 46.99 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Footprint" "Capacitor_SMD:C_1210_3225Metric" (at 223.52 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 223.52 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 223.52 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Rating" "25 В X7R" (at 226.314 49.022 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "MPN" "CL32B226KAJNNNE" (at 223.52 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C309062" (at 223.52 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "15afc47e-f55c-5e97-9bb9-062d1fe28e3f"))(pin "2" (uuid "6057a2cf-a28a-5d93-94c5-7b2f43f35350"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "C32") (unit 1)))))
+(symbol (lib_id "power:GND") (at 223.52 50.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "7bfb05ed-c508-5e9b-a326-0f2187bb2261")
+(property "Reference" "#PWR705" (at 223.52 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Value" "GND" (at 223.52 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 223.52 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 223.52 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 223.52 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "e8ff34df-4013-5649-90e6-0d75f446e283"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "#PWR705") (unit 1)))))
+(symbol (lib_id "Device:C_Polarized") (at 246.38 46.99 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "8e5ec901-8d1b-51cb-9b63-4114b55f5436")
+(property "Reference" "C2" (at 249.174 44.958 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Value" "100 мкФ" (at 249.174 46.99 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "Footprint" "Capacitor_SMD:CP_Elec_8x10.5" (at 246.38 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 246.38 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 246.38 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Rating" "50 В, 105 °C" (at 249.174 49.022 0) (show_name no) (do_not_autoplace no)  (effects (font (size 1.27 1.27))(justify left)))(property "MPN" "FZ100UF50V90RV0066" (at 246.38 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C2992598" (at 246.38 46.99 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "0edfd228-9cc4-513c-877c-5682f8fdd120"))(pin "2" (uuid "9164c8cd-e8fa-544b-b8f7-a1dedce949f3"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "C2") (unit 1)))))
+(symbol (lib_id "power:GND") (at 246.38 50.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "eb9decfb-f045-57ce-9495-603d44f518b2")
+(property "Reference" "#PWR706" (at 246.38 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Value" "GND" (at 246.38 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 246.38 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 246.38 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 246.38 50.8 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "84b03aa7-5feb-5313-8ea6-998ae0bf3356"))(instances (project "jeep-main" (path "/d0a5bde1-51ff-5c4b-8c7f-99e4953522e5/5e41c8c2-f670-564d-b840-57966411b1bb" (reference "#PWR706") (unit 1)))))
+(text "От катода D3, лист 2.\nR29 и R30 ограничивают бросок на C31.\nF2 ограничивает ток при КЗ на входе U5.\nНакал от 5 В идёт отдельно." (exclude_from_sim no) (at 22.86 63.5 0) (effects (font (size 1.6 1.6))(justify left top)) (uuid "358ed048-52dc-55a1-93f5-161afaf7fadf"))
+(rectangle (start 12.7 114.3) (end 139.7 162.56) (stroke (width 0.2) (type dash) (color 30 80 160 1)) (fill (type none)) (uuid "2904f3aa-c5c0-5a7a-bf39-ba83837b0aa9"))
+(text "Проверка без стекла" (exclude_from_sim no) (at 13.97 115.57 0) (effects (font (size 1.6 1.6)(bold yes)(color 30 80 160 1))(justify left top)) (uuid "74d3603e-e3e1-5d1d-8f1d-cae6808b2f1a"))
+(text "Измерять вход на C31 и выход на C32 относительно GND.\nПри 12 В и 50 мА ожидается около 10.6–10.7 В на C32.\nНа IN отсечка около 15.72 В, возврат около 14.67 В.\nПлавный пуск до 13.7 В занимает примерно 0.13 с.\nSHDN подтянут внутри U5. FLT оставлен свободным." (exclude_from_sim no) (at 17.78 124.46 0) (effects (font (size 1.6 1.6))(justify left top)) (uuid "a2d023b0-4cd6-5e10-a875-27e2a231c3f3"))
+(rectangle (start 147.32 114.3) (end 281.94 162.56) (stroke (width 0.2) (type dash) (color 190 40 30 1)) (fill (type none)) (uuid "3db03a57-f32e-5150-937a-d5680b8a8447"))
+(text "Отдельная опора RTN" (exclude_from_sim no) (at 148.59 115.57 0) (effects (font (size 1.6 1.6)(bold yes)(color 190 40 30 1))(justify left top)) (uuid "3e5d3361-36c9-525a-aa66-b742c99009ef"))
+(text "Площадка 11 и вывод 5 образуют островок VFD_RTN.\nНе соединять его с GND или землёй осциллографа.\nДелитель R32/R33, R34 и C33 возвращаются на RTN.\nКонтроль OVP относительно RTN — дифференциальным щупом.\nПредел тока U5 около 152 мА при перепаде 1 В." (exclude_from_sim no) (at 152.4 124.46 0) (effects (font (size 1.6 1.6))(justify left top)) (uuid "d06cc1fd-7599-5ae4-bed5-a4e1019264f4"))
+(wire (pts (xy 22.86 43.18) (xy 39.37 43.18)) (stroke (width 0) (type default)) (uuid "65e76536-391a-514a-9255-3997d1adf00c"))
+(wire (pts (xy 46.99 43.18) (xy 59.69 43.18)) (stroke (width 0) (type default)) (uuid "73be0bed-af7d-54bd-a146-73214adda370"))
+(wire (pts (xy 67.31 43.18) (xy 80.01 43.18)) (stroke (width 0) (type default)) (uuid "32f442fa-ad8d-553c-9681-c697f9d3d6d3"))
+(wire (pts (xy 87.63 43.18) (xy 149.86 43.18)) (stroke (width 0) (type default)) (uuid "683459ae-1c0f-58ae-9a4b-3ab32a7e2d25"))
+(wire (pts (xy 134.62 50.8) (xy 149.86 50.8)) (stroke (width 0) (type default)) (uuid "fb4803b7-0de4-5f73-9982-94f890465026"))
+(wire (pts (xy 116.84 43.18) (xy 116.84 49.53)) (stroke (width 0) (type default)) (uuid "e24f0282-8c75-528f-b5da-a65b03370f1d"))
+(wire (pts (xy 116.84 57.15) (xy 116.84 60.96)) (stroke (width 0) (type default)) (uuid "ac10b9a2-07f8-55b8-876a-a30fe4d9ff10"))
+(wire (pts (xy 116.84 60.96) (xy 149.86 60.96)) (stroke (width 0) (type default)) (uuid "bff374e6-e396-5249-9cbf-cbe4963e8fb9"))
+(wire (pts (xy 116.84 60.96) (xy 116.84 69.85)) (stroke (width 0) (type default)) (uuid "6ccb8897-d5a8-5483-b76a-4b9d070968b1"))
+(wire (pts (xy 116.84 77.47) (xy 116.84 91.44)) (stroke (width 0) (type default)) (uuid "ad99c4a8-79b8-5c1b-85ae-1b86bf1e61f7"))
+(wire (pts (xy 116.84 91.44) (xy 231.14 91.44)) (stroke (width 0) (type default)) (uuid "e15b7805-d694-537b-98a1-4e908725db36"))
+(wire (pts (xy 157.48 78.74) (xy 157.48 91.44)) (stroke (width 0) (type default)) (uuid "7f87bdd1-0978-5e81-8051-ace4034827dd"))
+(wire (pts (xy 165.1 78.74) (xy 165.1 91.44)) (stroke (width 0) (type default)) (uuid "2500efb5-02d3-5364-955b-a97265084b79"))
+(wire (pts (xy 185.42 68.58) (xy 205.74 68.58)) (stroke (width 0) (type default)) (uuid "6708dcb2-27fc-56ff-976c-e57408b3ff57"))
+(wire (pts (xy 205.74 68.58) (xy 205.74 72.39)) (stroke (width 0) (type default)) (uuid "4e061de6-0d3e-5eae-817e-324ced1ec3cb"))
+(wire (pts (xy 205.74 80.01) (xy 205.74 91.44)) (stroke (width 0) (type default)) (uuid "8bd86f5a-66ed-59c1-bf25-1b98a2d47daa"))
+(wire (pts (xy 185.42 60.96) (xy 231.14 60.96)) (stroke (width 0) (type default)) (uuid "8a505755-d31a-5125-a980-0e81695b2eb6"))
+(wire (pts (xy 231.14 60.96) (xy 231.14 72.39)) (stroke (width 0) (type default)) (uuid "e0c713b0-fa95-5707-99ca-8c6259fd83b2"))
+(wire (pts (xy 231.14 80.01) (xy 231.14 91.44)) (stroke (width 0) (type default)) (uuid "83599542-8d46-5a9b-840c-e871759b4e73"))
+(wire (pts (xy 185.42 43.18) (xy 266.7 43.18)) (stroke (width 0) (type default)) (uuid "ae45c2c9-a011-59de-a969-f7192e3f94bc"))
+(junction (at 99.06 43.18) (diameter 0) (color 0 0 0 0) (uuid "465610e4-ef17-5a1e-a4f6-62d6f21147e4"))
+(junction (at 116.84 43.18) (diameter 0) (color 0 0 0 0) (uuid "70b5e65b-94a4-5b58-9b77-be7d9126eea2"))
+(junction (at 116.84 60.96) (diameter 0) (color 0 0 0 0) (uuid "6f4a81d9-dff9-599d-9c01-fee19d4c5986"))
+(junction (at 134.62 43.18) (diameter 0) (color 0 0 0 0) (uuid "033c9efb-a055-5973-a187-2962ad32ab52"))
+(junction (at 157.48 91.44) (diameter 0) (color 0 0 0 0) (uuid "f3ded6e3-e66c-5d65-9a29-e3362542740d"))
+(junction (at 165.1 91.44) (diameter 0) (color 0 0 0 0) (uuid "b49e22fa-17d3-57f6-b328-616add80a96d"))
+(junction (at 205.74 91.44) (diameter 0) (color 0 0 0 0) (uuid "d4a4678b-c56f-583b-b870-160bd89c2c45"))
+(junction (at 223.52 43.18) (diameter 0) (color 0 0 0 0) (uuid "d322595a-607d-506c-900d-608c59328064"))
+(junction (at 246.38 43.18) (diameter 0) (color 0 0 0 0) (uuid "72583aa5-404c-55b2-8d00-8e2c8ba7182e"))
+(embedded_fonts no))

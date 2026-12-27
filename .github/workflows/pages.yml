@@ -1,0 +1,30 @@
+# Собирает сайт и выкладывает на GitHub Pages: https://thebrodyaga.github.io/jeep-vfd/
+name: Сайт
+on:
+  push:
+    branches: [main]
+    paths: [site/**, design/screen/**, enclosure/**, hardware/**, docs/img/schematic.svg, .github/workflows/pages.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # дата модели берётся из истории
+      - run: python3 site/build.py
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/build
+      - id: deploy
+        uses: actions/deploy-pages@v5

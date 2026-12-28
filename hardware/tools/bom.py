@@ -5,7 +5,7 @@ import csv, io, os, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(__file__))
 from jlc import PART, OWN, SOCKET, DATE
 HW = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); CLI = '/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
-def latin(v): return v.replace(' мм', ' mm').replace('мкФ', 'uF').replace('нФ', 'nF').replace('мкГн', 'uH').replace('МОм', 'Mohm').replace('кОм', 'kohm').replace('Ом', 'ohm').replace(' конт.', 'P').replace(', с ключом', '').replace('×', 'x')
+def latin(v): return v.replace(' мм', ' mm').replace('мкФ', 'uF').replace('нФ', 'nF').replace('пФ', 'pF').replace('мкГн', 'uH').replace('МОм', 'Mohm').replace('кОм', 'kohm').replace('Ом', 'ohm').replace(' конт.', 'P').replace(', с ключом', '').replace('×', 'x')
 os.makedirs(f'{HW}/bom', exist_ok=True); bad = 0; seen = set()
 for b in ('main',):
     f = tempfile.mktemp('.csv')

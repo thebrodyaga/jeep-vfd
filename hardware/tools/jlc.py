@@ -17,7 +17,7 @@ D3 D101 D102 | C95872 | M7 | MDD | Basic | 0.0100 | 4803144 |
 D7 | C2481 | SS16 | MDD | Extended | 0.0219 | 285832 |
 D5 D6 | C40919 | BAV199,215 | Nexperia | Extended | 0.0352 | 30902 |
 J3 | C506794 | FH12A-24S-0.5SH(55) | Hirose | Extended | 0.8953 | 2067 | контакты сверху
-L1 | C2047415 | SRP6060FA-150M | Bourns | Extended | 2.11 | 3 | предзаказ, от 5 шт., 28 дней; на две платы хватает склада
+L1 | C19191628 | XAL6060-153MEC | Coilcraft | Extended | 7.1123 | 495 | вместо SRP6060FA-150M: 2026-12-28 на складе остался 1. Номиналы те же, площадки почти те же
 L2 | C83465 | SWPA8040S6R8MT | Sunlord | Extended | 0.1342 | 701 | 3.6 А, насыщение 4.55 А
 L3 | C48427 | SWPA4020S4R7MT | Sunlord | Extended | 0.0577 | 33424 |
 R1 | C190228 | 25121WF360JT4E | UNI-ROYAL | Extended | 0.0355 | 5700 |

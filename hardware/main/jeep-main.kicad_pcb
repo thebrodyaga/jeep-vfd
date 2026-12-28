@@ -9832,7 +9832,7 @@
 				)
 			)
 		)
-		(property "Rating" "5.8 А, 43 мОм"
+		(property "Rating" "5.8 А, 44 мОм"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9843,7 +9843,7 @@
 				)
 			)
 		)
-		(property "MPN" "SRP6060FA-150M"
+		(property "MPN" "XAL6060-153MEC"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9854,7 +9854,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2047415"
+		(property "LCSC" "C19191628"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)

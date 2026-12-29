@@ -206,7 +206,7 @@
 <polyline points="1301,423 1323,423" fill="none" stroke="#333" stroke-width="3"/>
 <polyline points="1312,423 1312,436" fill="none" stroke="#333" stroke-width="2"/>
 <polyline points="1302,436 1322,436" fill="none" stroke="#333" stroke-width="3"/>
-<text x="1268" y="453" class="s" text-anchor="middle">C6–C8 по 22 мкФ, 16 В</text>
+<text x="1268" y="453" class="s" text-anchor="middle">C6–C8 по 22 мкФ, 10 В</text>
 <text x="1268" y="468" class="s" text-anchor="middle">C9 100 нФ, 50 В</text>
 <circle cx="1206" cy="396" r="4" fill="#8a6d00"/>
 <circle cx="1206" cy="396" r="5" fill="#fff" stroke="#8a6d00" stroke-width="2"/>
@@ -285,7 +285,7 @@
 <polyline points="1144,627 1166,627" fill="none" stroke="#333" stroke-width="3"/>
 <polyline points="1155,627 1155,640" fill="none" stroke="#333" stroke-width="2"/>
 <polyline points="1145,640 1165,640" fill="none" stroke="#333" stroke-width="3"/>
-<text x="1130" y="658" class="s" text-anchor="middle">C12, C13 по 22 мкФ, 16 В</text>
+<text x="1130" y="658" class="s" text-anchor="middle">C12, C13 по 22 мкФ, 10 В</text>
 <circle cx="1185" cy="600" r="4" fill="#d35400"/>
 <circle cx="1185" cy="600" r="5" fill="#fff" stroke="#d35400" stroke-width="2"/>
 <text x="1185" y="588" class="s" text-anchor="middle">TP2</text>
@@ -348,7 +348,7 @@
 <polyline points="1079,967 1101,967" fill="none" stroke="#333" stroke-width="3"/>
 <polyline points="1090,967 1090,980" fill="none" stroke="#333" stroke-width="2"/>
 <polyline points="1080,980 1100,980" fill="none" stroke="#333" stroke-width="3"/>
-<text x="1106" y="968" class="s" text-anchor="start">C14 22 мкФ, 16 В</text>
+<text x="1106" y="968" class="s" text-anchor="start">C14 22 мкФ, 10 В</text>
 <text x="1002" y="1038" class="m" text-anchor="end">минус</text>
 <polyline points="1010,1034 1032,1034" fill="none" stroke="#333" stroke-width="2"/>
 <polyline points="1032,1025 1032,1043" fill="none" stroke="#333" stroke-width="3"/>
@@ -674,7 +674,7 @@
 <polyline points="590,1730 610,1730" fill="none" stroke="#333" stroke-width="3"/>
 <text x="600" y="1746" class="s" text-anchor="middle">C18</text>
 <text x="600" y="1761" class="s" text-anchor="middle">22 мкФ</text>
-<text x="600" y="1776" class="s" text-anchor="middle">16 В</text>
+<text x="600" y="1776" class="s" text-anchor="middle">10 В</text>
 <circle cx="665" cy="1690" r="4" fill="#d35400"/>
 <polyline points="665,1690 665,1710" fill="none" stroke="#d35400" stroke-width="2"/>
 <polyline points="654,1710 676,1710" fill="none" stroke="#333" stroke-width="3"/>
@@ -683,7 +683,7 @@
 <polyline points="655,1730 675,1730" fill="none" stroke="#333" stroke-width="3"/>
 <text x="665" y="1746" class="s" text-anchor="middle">C19</text>
 <text x="665" y="1761" class="s" text-anchor="middle">22 мкФ</text>
-<text x="665" y="1776" class="s" text-anchor="middle">16 В</text>
+<text x="665" y="1776" class="s" text-anchor="middle">10 В</text>
 <circle cx="730" cy="1690" r="4" fill="#d35400"/>
 <polyline points="730,1690 730,1710" fill="none" stroke="#d35400" stroke-width="2"/>
 <polyline points="719,1710 741,1710" fill="none" stroke="#333" stroke-width="3"/>
